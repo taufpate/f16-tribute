@@ -1,3 +1,4 @@
+import { DoorList } from '@/components/DoorList';
 import { path, tr, type Lang, type Route, type T } from '@/i18n';
 export interface Door { r: Route; name: string; text: string; img: string }
 const f = (id: string) => `/fotos/${id}-1600.webp`;
@@ -19,5 +20,5 @@ export const doors = (t: T): Door[] => [
 /** Índice de la portada: una foto a sangre que cambia con el nombre señalado. En el móvil, cada nombre lleva la suya. */
 export function Doors({ lang }: { lang: Lang }) {
   const t = tr(lang);
-  return <nav className="doors" id="paginas" aria-label={t('Páginas del sitio', 'Site pages')}><ul>{doors(t).map((d) => <li key={d.r}><a href={path(d.r, lang)}><img src={d.img} srcSet={d.img.startsWith('/fotos') ? `${d.img.replace('-1600', '-800')} 800w, ${d.img} 1600w` : undefined} sizes="100vw" alt="" loading="lazy" /><b>{d.name}</b><span>{d.text}</span></a></li>)}</ul></nav>;
+  return <nav className="doors" id="paginas" aria-label={t('Páginas del sitio', 'Site pages')}><DoorList items={doors(t).map((d) => ({ href: path(d.r, lang), name: d.name, text: d.text, img: d.img }))} /></nav>;
 }
