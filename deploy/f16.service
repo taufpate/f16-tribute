@@ -1,0 +1,13 @@
+[Unit]
+Description=Tributo F-16 (sitio estatico en 127.0.0.1:8416)
+
+[Service]
+ExecStart=/usr/bin/python3 -I %h/f16/serve.py %h/f16/site 8416
+Restart=always
+RestartSec=3
+Nice=5
+MemoryMax=300M
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

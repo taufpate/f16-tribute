@@ -1,0 +1,278 @@
+{
+ "img": {
+  "aim-9": {
+   "w": 751,
+   "h": 123
+  },
+  "aim-120": {
+   "w": 949,
+   "h": 109
+  },
+  "aim-7": {
+   "w": 952,
+   "h": 189
+  },
+  "agm-65": {
+   "w": 647,
+   "h": 138
+  },
+  "agm-88": {
+   "w": 1063,
+   "h": 206
+  },
+  "agm-84": {
+   "w": 980,
+   "h": 142
+  },
+  "penguin": {
+   "w": 827,
+   "h": 190
+  },
+  "jassm": {
+   "w": 1095,
+   "h": 121
+  },
+  "mk-82": {
+   "w": 577,
+   "h": 94
+  },
+  "mk-84": {
+   "w": 853,
+   "h": 154
+  },
+  "gbu-12": {
+   "w": 850,
+   "h": 109
+  },
+  "gbu-24": {
+   "w": 1147,
+   "h": 172
+  },
+  "jdam": {
+   "w": 1009,
+   "h": 149
+  },
+  "jsow": {
+   "w": 1066,
+   "h": 165
+  },
+  "cbu-87": {
+   "w": 606,
+   "h": 114
+  },
+  "tank-370": {
+   "w": 1193,
+   "h": 156
+  },
+  "alq-131": {
+   "w": 790,
+   "h": 185
+  },
+  "lantirn": {
+   "w": 650,
+   "h": 100
+  },
+  "litening": {
+   "w": 582,
+   "h": 105
+  },
+  "sniper": {
+   "w": 655,
+   "h": 118
+  },
+  "hts": {
+   "w": 393,
+   "h": 112
+  }
+ },
+ "loads": {
+  "aire": {
+   "w": 1600,
+   "h": 667
+  },
+  "apoyo": {
+   "w": 1600,
+   "h": 667
+  },
+  "limpio": {
+   "w": 1600,
+   "h": 667
+  },
+  "sead": {
+   "w": 1600,
+   "h": 667
+  },
+  "tierra": {
+   "w": 1600,
+   "h": 667
+  },
+  "traslado": {
+   "w": 1600,
+   "h": 667
+  }
+ },
+ "fotos": {
+  "aim-9": {
+   "title": "AIM 9L Sidewinder (modified) copy",
+   "author": "David Monniaux modified by FOX 52",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:AIM_9L_Sidewinder_(modified)_copy.jpg",
+   "w": 1100,
+   "h": 750
+  },
+  "aim-120": {
+   "title": "20180328 AIM-120 Udvar-Hazy",
+   "author": "Balon Greyjoy",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:20180328_AIM-120_Udvar-Hazy.jpg",
+   "w": 1100,
+   "h": 466
+  },
+  "iris-t": {
+   "title": "IRIS-T expo front",
+   "author": "HaraF",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:IRIS-T_expo_front.JPG",
+   "w": 640,
+   "h": 426
+  },
+  "python-5": {
+   "title": "Python5-missile001",
+   "author": "MathKnight",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Python5-missile001.jpg",
+   "w": 1100,
+   "h": 825
+  },
+  "agm-65": {
+   "title": "AGM-65 Maverick MG 1382",
+   "author": "Rama",
+   "lic": "CC BY-SA 2.0 fr",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:AGM-65_Maverick_MG_1382.jpg",
+   "w": 1100,
+   "h": 731
+  },
+  "agm-88": {
+   "title": "AGM-88 HARM on F-4G",
+   "author": "SSGT. SCOTT STEWART",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:AGM-88_HARM_on_F-4G.jpg",
+   "w": 1100,
+   "h": 736
+  },
+  "agm-84": {
+   "title": "Harpoon asm bowfin museum",
+   "author": "Avriette",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Harpoon_asm_bowfin_museum.jpg",
+   "w": 500,
+   "h": 375
+  },
+  "penguin": {
+   "title": "Pngnsh60",
+   "author": "Original U.S. Navy photo by Photographer’s Mate 2nd Class Lisa Aman. (RELEASED)",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Pngnsh60.jpg",
+   "w": 1000,
+   "h": 800
+  },
+  "jassm": {
+   "title": "Agm-158 JASSM",
+   "author": "U.S. Air Force",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Agm-158_JASSM.jpg",
+   "w": 1047,
+   "h": 764
+  },
+  "som": {
+   "title": "SOM cruise missile mockup on MSPO 2014",
+   "author": "Noblemouse",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SOM_cruise_missile_mockup_on_MSPO_2014.jpeg",
+   "w": 1100,
+   "h": 730
+  },
+  "delilah": {
+   "title": "Delilah missile side",
+   "author": "KGyST",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Delilah_missile_side.jpg",
+   "w": 1100,
+   "h": 527
+  },
+  "sdb": {
+   "title": "SDB3",
+   "author": "Master Sgt. Lance Cheung",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:SDB3.jpg",
+   "w": 1100,
+   "h": 877
+  },
+  "spice": {
+   "title": "Spice bomb front",
+   "author": "KGyST",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Spice_bomb_front.JPG",
+   "w": 1100,
+   "h": 619
+  },
+  "cbu-87": {
+   "title": "Cbu-87 cluster bomb",
+   "author": "Official US military image",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Cbu-87_cluster_bomb.jpg",
+   "w": 1000,
+   "h": 227
+  },
+  "m61": {
+   "title": "Vulcan1",
+   "author": "Thomas Fedor",
+   "lic": "Copyrighted free use",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Vulcan1.jpg",
+   "w": 800,
+   "h": 602
+  },
+  "apkws": {
+   "title": "APKWS",
+   "author": "Vslv",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:APKWS.jpg",
+   "w": 1100,
+   "h": 619
+  },
+  "litening": {
+   "title": "Rafael Litening Pod JAS-39C",
+   "author": "Boevaya mashina",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rafael_Litening_Pod_JAS-39C.jpg",
+   "w": 1024,
+   "h": 768
+  },
+  "sniper": {
+   "title": "Sniper Advanced Targeting Pod",
+   "author": "Staff Sgt. Darnell Cannady",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Sniper_Advanced_Targeting_Pod.jpg",
+   "w": 1100,
+   "h": 730
+  }
+ }
+}

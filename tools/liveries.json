@@ -1,0 +1,293 @@
+[
+ {
+  "id": "standard_gray",
+  "src": "Block50/91-0343",
+  "serial": "91-0343",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "have_glass",
+  "src": "Block50/91-0385",
+  "serial": "91-0385",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "thunderbirds",
+  "src": "Block50/93-0553",
+  "serial": "93-0553",
+  "block": "Block50",
+  "decal": false
+ },
+ {
+  "id": "venom",
+  "src": "Block50/94-0047",
+  "serial": "94-0047",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "viperdemo2024",
+  "src": "Block50/91-0395",
+  "serial": "91-0395",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "wildweasel50",
+  "src": "Block50/92-3920",
+  "serial": "92-3920",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "swampfox911",
+  "src": "Block50/92-3911",
+  "serial": "92-3911",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "aggressor_splinter",
+  "src": "Block30/86-0251",
+  "serial": "86-0251",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "aggressor_flanker",
+  "src": "Block30/86-0271",
+  "serial": "86-0271",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "aggressor_ghost",
+  "src": "Block30/84-1220",
+  "serial": "84-1220",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "aggressor_wraith",
+  "src": "Block30/86-0301",
+  "serial": "86-0301",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "aggressor_arctic",
+  "src": "Block30/86-0314",
+  "serial": "86-0314",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "aggressor_sea",
+  "src": "Block30/86-0286",
+  "serial": "86-0286",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "tuskegee",
+  "src": "Block30/87-0217",
+  "serial": "87-0217",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "makos",
+  "src": "Block30/87-0247",
+  "serial": "87-0247",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "navy_nfws",
+  "src": "Block30/85-1370",
+  "serial": "85-1370",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "gray_1980s",
+  "src": "Block30/85-1412",
+  "serial": "85-1412",
+  "block": "Block30",
+  "decal": false
+ },
+ {
+  "id": "edwards75",
+  "src": "Block40/88-0456",
+  "serial": "88-0456",
+  "block": "Block40",
+  "decal": true
+ },
+ {
+  "id": "heritage_av",
+  "src": "Block40/87-0350",
+  "serial": "87-0350",
+  "block": "Block40",
+  "decal": true
+ },
+ {
+  "id": "yf16_rwb",
+  "src": "yf/75-0745",
+  "serial": "75-0745",
+  "block": "yf",
+  "decal": false
+ },
+ {
+  "id": "yf16_combatgray",
+  "src": "yf/72-1568",
+  "serial": "72-1568",
+  "block": "yf",
+  "decal": true
+ },
+ {
+  "id": "bel",
+  "src": "Block20/90-0025",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "bel_tiger",
+  "src": "Block20/88-0041",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "dnk",
+  "src": "Block20/87-0005",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "dnk_800",
+  "src": "Block20/78-0191",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "nld",
+  "src": "Block20/80-3641",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "nld_lion",
+  "src": "Block20/89-0015",
+  "block": "Block20",
+  "decal": false
+ },
+ {
+  "id": "nor",
+  "src": "Block20/80-3662",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "nor_40",
+  "src": "Block20/80-3664",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "isr",
+  "src": "Block30/86-1602",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "isr_netz",
+  "src": "Block10/78-0351",
+  "block": "Block10",
+  "decal": false
+ },
+ {
+  "id": "ita",
+  "src": "Block20/80-0565",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "grc",
+  "src": "Block50/99-1534",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "tur",
+  "src": "Block50/07-1004",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "tur_solo",
+  "src": "Block30/88-0032",
+  "block": "Block30",
+  "decal": true
+ },
+ {
+  "id": "idn",
+  "src": "Block20/87-0716",
+  "block": "Block20",
+  "decal": false
+ },
+ {
+  "id": "idn_blue",
+  "src": "Block20/87-0713",
+  "block": "Block20",
+  "decal": false
+ },
+ {
+  "id": "prt",
+  "src": "Block20/93-0465",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "twn",
+  "src": "Block20/93-0716",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "rou",
+  "src": "Block20/83-1080",
+  "block": "Block20",
+  "decal": true
+ },
+ {
+  "id": "pol",
+  "src": "Block50/03-0054",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "pol_tiger",
+  "src": "Block50/03-0055",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "chl",
+  "src": "Block50/02-6032",
+  "block": "Block50",
+  "decal": false
+ },
+ {
+  "id": "mar",
+  "src": "Block50/08-8013",
+  "block": "Block50",
+  "decal": true
+ },
+ {
+  "id": "are",
+  "src": "Block60/00-6012",
+  "block": "Block60",
+  "decal": true
+ }
+]

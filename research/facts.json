@@ -1,0 +1,3088 @@
+{
+  "sources": {
+    "af": {
+      "title": "F-16 Fighting Falcon (fact sheet)",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104505/f-16-fighting-falcon/"
+    },
+    "nmusaf_a": {
+      "title": "General Dynamics F-16A Fighting Falcon",
+      "publisher": "National Museum of the U.S. Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196735/general-dynamics-f-16a-fighting-falcon/"
+    },
+    "lm": {
+      "title": "F-16 Fighting Falcon",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/products/f-16.html"
+    },
+    "lm_card": {
+      "title": "F-16 Block 70/72 Product Card (2026)",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/documents/F-16/26-01416_007_F-16_ProductCard.pdf"
+    },
+    "lm_fast": {
+      "title": "F-16 Fast Facts (17 nov 2026)",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/documents/F-16/26-01416_001_F-16FastFacts_11_17_2026.pdf"
+    },
+    "lm_peru": {
+      "title": "Peru Advances F-16 Block 70 Program with 24 Aircraft Fleet",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2026-12-08-Peru-Advances-F-16-Block-70-Program-with-24-Aircraft-Fleet"
+    },
+    "lm_slep": {
+      "title": "U.S. Air Force Authorizes Extended Service Life for F-16",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2017-04-12-U-S-Air-Force-Authorizes-Extended-Service-Life-for-F-16"
+    },
+    "lm_demo50": {
+      "title": "Falcon 50 Paint Scheme",
+      "publisher": "Lockheed Martin",
+      "url": "https://www.lockheedmartin.com/en-us/news/features/2024/Falcon50PaintScheme.html"
+    },
+    "lm_b70": {
+      "title": "Lockheed Martin Announces Successful First Flight of F-16 Block 70 Aircraft",
+      "publisher": "Lockheed Martin",
+      "url": "https://news.lockheedmartin.com/2023-01-24-Lockheed-Martin-Announces-Successful-First-Flight-of-F-16-Block-70-Aircraft"
+    },
+    "asf_f16": {
+      "title": "F-16 Fighting Falcon (Weapons & Platforms)",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/weapons-platforms/f-16/"
+    },
+    "asf_flash50": {
+      "title": "Air Force F-16 50 Years Tail Flash",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/air-force-f-16-50-years-tail-flash"
+    },
+    "asf_lwf": {
+      "title": "Legacy of the Lightweight Fighter Competition",
+      "publisher": "Air & Space Forces Magazine",
+      "url": "https://www.airandspaceforces.com/article/Legacy-of-the-Lightweight-Fighter-Competition"
+    },
+    "aflcmc": {
+      "title": "This Week in AFLCMC History: January 15-21, 2024",
+      "publisher": "Air Force Life Cycle Management Center",
+      "url": "https://www.aflcmc.af.mil/NEWS/Article/3645990/this-week-in-aflcmc-history-january-15-21-2024/"
+    },
+    "codeone": {
+      "title": "F-16 Design Origins",
+      "publisher": "Code One Magazine",
+      "url": "https://www.codeonemagazine.com/f16_article.html?item_id=131"
+    },
+    "flight50": {
+      "title": "Why Lockheed Martin's F-16 remains a prize fighter 50 years after flight debut",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/fixed-wing/2023/12/why-lockheed-martins-f-16-remains-a-prize-fighter-50-years-after-flight-debut/"
+    },
+    "flight_svk": {
+      "title": "Lockheed completes F-16 deliveries for Slovakia and first batch shipments to Bulgaria",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/defence/lockheed-completes-f-16-deliveries-for-slovakia-and-first-batch-shipments-to-bulgaria/165753.article"
+    },
+    "f16net_yf16": {
+      "title": "YF-16",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article25.html"
+    },
+    "f16net_lwf": {
+      "title": "The Birth of a Fighter (LWF)",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article4.html"
+    },
+    "f16net_ab": {
+      "title": "F-16A/B Block 1/5/10/15/20",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article3.html"
+    },
+    "f16net_25": {
+      "title": "F-16C/D Block 25",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article5.html"
+    },
+    "f16net_30": {
+      "title": "F-16C/D Block 30/32",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article6.html"
+    },
+    "f16net_40": {
+      "title": "F-16C/D Block 40/42",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article7.html"
+    },
+    "f16net_50": {
+      "title": "F-16C/D Block 50/52",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article9.html"
+    },
+    "f16net_70": {
+      "title": "F-16C/D Block 70/72",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article30.html"
+    },
+    "f16net_xl": {
+      "title": "F-16XL",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article1.html"
+    },
+    "f16net_afti": {
+      "title": "F-16 AFTI",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article13.html"
+    },
+    "f16net_n": {
+      "title": "F-16N",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_versions_article22.html"
+    },
+    "f16net_u_bel": {
+      "title": "F-16 Users: Belgium",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article2.html"
+    },
+    "f16net_u_egy": {
+      "title": "F-16 Users: Egypt",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article4.html"
+    },
+    "f16net_u_ita": {
+      "title": "F-16 Users: Italy",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article10.html"
+    },
+    "f16net_u_omn": {
+      "title": "F-16 Users: Oman",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article13.html"
+    },
+    "f16net_u_pak": {
+      "title": "F-16 Users: Pakistan",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article14.html"
+    },
+    "f16net_u_prt": {
+      "title": "F-16 Users: Portugal",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article16.html"
+    },
+    "f16net_u_sgp": {
+      "title": "F-16 Users: Singapore",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article17.html"
+    },
+    "f16net_u_kor": {
+      "title": "F-16 Users: South Korea",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article18.html"
+    },
+    "f16net_u_tha": {
+      "title": "F-16 Users: Thailand",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article20.html"
+    },
+    "f16net_u_tur": {
+      "title": "F-16 Users: Turkey",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article21.html"
+    },
+    "f16net_u_are": {
+      "title": "F-16 Users: United Arab Emirates",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/f-16_users_article22.html"
+    },
+    "f16net_100": {
+      "title": "100th Fighter Squadron",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/units_article423.html"
+    },
+    "f16net_553": {
+      "title": "Airframe profile 93-0553",
+      "publisher": "F-16.net",
+      "url": "https://www.f-16.net/aircraft-database/F-16/airframe-profile/4022/"
+    },
+    "ge": {
+      "title": "F110 engine",
+      "publisher": "GE Aerospace",
+      "url": "https://www.geaerospace.com/military-defense/engines/f110"
+    },
+    "nasa_afti": {
+      "title": "F-16 AFTI",
+      "publisher": "NASA",
+      "url": "https://www.nasa.gov/image-article/f-16-afti"
+    },
+    "nasa_xl": {
+      "title": "F-16XL Laminar Flow Research Aircraft (FS-023-DFRC)",
+      "publisher": "NASA Dryden",
+      "url": "https://www.nasa.gov/centers/dryden/pdf/120281main_FS-023-DFRC.pdf"
+    },
+    "dvids_kendall": {
+      "title": "AF Secretary Kendall experiences VISTA of future flight test at Edwards",
+      "publisher": "DVIDS / U.S. Air Force",
+      "url": "https://www.dvidshub.net/news/470244/af-secretary-kendall-experiences-vista-future-flight-test-edwards"
+    },
+    "globalsec": {
+      "title": "F-16 Design",
+      "publisher": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/systems/aircraft/f-16-design.htm"
+    },
+    "fas": {
+      "title": "F-16 Fighting Falcon",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/f-16.htm"
+    },
+    "aerospaceweb": {
+      "title": "F-16 Fighting Falcon",
+      "publisher": "Aerospaceweb.org",
+      "url": "https://aerospaceweb.org/aircraft/fighter/f16/"
+    },
+    "dcs_airdata": {
+      "title": "F-16 pitching up and down (cita del manual de vuelo)",
+      "publisher": "Foro DCS World",
+      "url": "https://forum.dcs.world/topic/257962-f-16-pitching-up-and-down/page/2"
+    },
+    "hoggit": {
+      "title": "F-16 Instrument Panel",
+      "publisher": "Hoggit Wiki",
+      "url": "https://wiki.hoggitworld.com/view/Instrument_Panel"
+    },
+    "migflug": {
+      "title": "F-16 sidestick force-sensing controller explained",
+      "publisher": "MiGFlug",
+      "url": "https://migflug.com/afterburner/f-16-sidestick-force-sensing-controller-explained-yf-16-airbus/"
+    },
+    "tp_viper": {
+      "title": "Air Force rolls out a classic '70s paint job for a 50th anniversary Viper",
+      "publisher": "Task & Purpose",
+      "url": "https://taskandpurpose.com/news/air-force-rolls-outs-a-classic-70s-paint-job-for-a-50th-anniversary-viper"
+    },
+    "afrl_gcas": {
+      "title": "Automatic Ground Collision Avoidance System",
+      "publisher": "Air Force Research Laboratory",
+      "url": "https://afresearchlab.com/success-story-1/"
+    },
+    "dvb_arrest": {
+      "title": "Arresting system stops aircraft safely",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/News/Article-Display/Article/131434/arresting-system-stops-aircraft-safely/"
+    },
+    "twz608": {
+      "title": "608 U.S. Air Force F-16s Are Getting The Type's Largest Combined Upgrade Package Ever",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/44525/608-u-s-air-force-f-16s-are-getting-the-types-largest-combined-upgrade-package-ever"
+    },
+    "ar_1000": {
+      "title": "U.S. F-16 fighter fleets receive 1,000th APG-83 AESA radar",
+      "publisher": "Army Recognition",
+      "url": "https://armyrecognition.com/news/aerospace-news/2026/u-s-f-16-fighter-fleets-receive-1-000th-apg-83-aesa-radar-boosting-air-combat-capability"
+    },
+    "wiki_f16": {
+      "title": "General Dynamics F-16 Fighting Falcon",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+    },
+    "wiki_mafia": {
+      "title": "Fighter Mafia",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fighter_Mafia"
+    },
+    "wiki_var": {
+      "title": "F-16 variants",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_variants"
+    },
+    "wiki_ops": {
+      "title": "F-16 operators",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operators"
+    },
+    "wiki_hist": {
+      "title": "F-16 operational history",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_operational_history"
+    },
+    "wiki_x62": {
+      "title": "General Dynamics X-62 VISTA",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/General_Dynamics_X-62_VISTA"
+    },
+    "wiki_opera": {
+      "title": "Operation Opera",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Operation_Opera"
+    },
+    "wiki_m61": {
+      "title": "M61 Vulcan",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/M61_Vulcan"
+    },
+    "wiki_aces": {
+      "title": "ACES II",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/ACES_II"
+    },
+    "wiki_tb": {
+      "title": "United States Air Force Thunderbirds",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/United_States_Air_Force_Thunderbirds"
+    },
+    "wiki_93": {
+      "title": "93d Fighter Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/93d_Fighter_Squadron"
+    },
+    "wiki_86": {
+      "title": "86th Airlift Wing",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/86th_Airlift_Wing"
+    },
+    "wiki_388": {
+      "title": "388th Fighter Wing",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/388th_Fighter_Wing"
+    },
+    "wiki_354": {
+      "title": "354th Fighter Wing",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/354th_Fighter_Wing"
+    },
+    "wiki_64": {
+      "title": "64th Aggressor Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/64th_Aggressor_Squadron"
+    },
+    "wiki_18": {
+      "title": "18th Fighter Interceptor Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/18th_Fighter_Interceptor_Squadron"
+    },
+    "wiki_77": {
+      "title": "77th Fighter Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/77th_Fighter_Squadron"
+    },
+    "wiki_55": {
+      "title": "55th Fighter Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/55th_Fighter_Squadron"
+    },
+    "wiki_555": {
+      "title": "555th Fighter Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/555th_Fighter_Squadron"
+    },
+    "wiki_510": {
+      "title": "510th Fighter Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/510th_Fighter_Squadron"
+    },
+    "wiki_480": {
+      "title": "480th Fighter Squadron",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/480th_Fighter_Squadron"
+    },
+    "ar_bel": {
+      "title": "US authorizes transfer of eight Belgian F-16 to Ukraine",
+      "publisher": "Army Recognition",
+      "url": "https://www.armyrecognition.com/news/aerospace-news/2026/us-authorizes-transfer-of-eight-belgian-f-16-fighter-jets-to-ukraine-amid-growing-fleet-shortages"
+    },
+    "dp_bgr": {
+      "title": "Bulgaria F-16 delays",
+      "publisher": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/08/19/bulgaria-f-16-delays/"
+    },
+    "dp_arg": {
+      "title": "Argentina: more F-16s from Denmark",
+      "publisher": "The Defense Post",
+      "url": "https://thedefensepost.com/2026/10/05/argentina-more-f16-denmark/"
+    },
+    "focus_twn": {
+      "title": "Taiwan F-16 Block 70 deliveries",
+      "publisher": "Focus Taiwan (CNA)",
+      "url": "https://focustaiwan.tw/politics/202612180007"
+    },
+    "agn_ven": {
+      "title": "Venezuela Air Force F-16, Su-30, drones",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/venezuela-air-force-f16-su30-drones/"
+    },
+    "gmodel": {
+      "title": "Hill Gray camouflage",
+      "publisher": "Global Model Art Forum",
+      "url": "https://forum.gmodelart.com/hill-gray-camouflage/amp"
+    },
+    "luke": {
+      "title": "Luke changes F-16 paint scheme to single color",
+      "publisher": "Air Education and Training Command",
+      "url": "https://www.aetc.af.mil/News/Article-Display/Article/2266952/luke-changes-f-16-paint-scheme-to-single-color/"
+    },
+    "av_hg": {
+      "title": "The 555th Fighter Squadron 'Triple Nickel' has its own Have Glass V F-16C",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2020/10/15/the-555th-fighter-squadron-triple-nickel-has-its-own-have-glass-v-f-16c-aircraft/"
+    },
+    "av_venom": {
+      "title": "Here's 'Venom', the new special painted jet of the F-16 Viper Demo Team",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2020/05/08/heres-venom-the-new-special-painted-jet-of-the-f-16-viper-demo-team"
+    },
+    "av_demo24": {
+      "title": "The F-16 Viper Demo Team unveils new 50th anniversary paint scheme",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/05/15/the-f-16-viper-demo-team-unveils-new-50th-anniversary-paint-scheme/"
+    },
+    "av_wraith": {
+      "title": "57th Fighter Wing completes new 'Wraith' aggressor F-16",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2019/10/30/57th-fighter-wing-at-nellis-afb-completes-new-wraith-aggressor-f-16"
+    },
+    "av_bdu": {
+      "title": "New F-16C aggressor livery (dubbed 'BDU Splinter') unveiled at Eielson",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2017/10/08/new-f-16c-aggressor-color-livery-dubbed-bdu-splinter-unveiled-at-eielson-air-force/"
+    },
+    "av_yf2": {
+      "title": "Second of two YF-16s restored to its former paint scheme and configuration",
+      "publisher": "The Aviationist",
+      "url": "https://theaviationist.com/2024/06/02/second-of-two-yf-16s-restored-to-its-former-paint-scheme-and-configuration/"
+    },
+    "van_yf2": {
+      "title": "Restored YF-16 Prototype #2 unveiled at Fort Worth Aviation Museum",
+      "publisher": "Vintage Aviation News",
+      "url": "https://vintageaviationnews.com/warbird-restorations/restored-yf-16-prototype-2-unveiled-at-fort-worth-aviation-museum.html"
+    },
+    "scramble98": {
+      "title": "Just a nice picture #98",
+      "publisher": "Scramble",
+      "url": "https://www.scramble.nl/military-news/just-a-nice-picture-98"
+    },
+    "sofrep": {
+      "title": "Slapshot: a tail flash is born",
+      "publisher": "SOFREP Fighter Sweep",
+      "url": "https://sofrep.com/fightersweep/slapshot-a-tail-flash-is-born/"
+    },
+    "hobbym": {
+      "title": "HA3849 F-16C 92-3920",
+      "publisher": "Hobby Master Archive",
+      "url": "https://hobbymasterarchive.org/HA3849/"
+    },
+    "nellis_splinter": {
+      "title": "Aggressor's paint scheme gets a makeover",
+      "publisher": "Nellis AFB",
+      "url": "https://www.nellis.af.mil/News/Article/908265/aggressors-paint-scheme-gets-a-makeover"
+    },
+    "cybermod": {
+      "title": "Afterburner Decals 48-085 (F-16 Aggressors)",
+      "publisher": "Cybermodeler",
+      "url": "https://www.cybermodeler.com/hobby/decals/ab/decal_ab_48085.shtml"
+    },
+    "nellis_ghost": {
+      "title": "Ghost-painted F-16 takes to the sky",
+      "publisher": "Nellis AFB",
+      "url": "https://www.nellis.af.mil/News/Article/2232231/ghost-painted-f-16-takes-to-the-sky/"
+    },
+    "afmc_ghost": {
+      "title": "Paint shop at Hill AFB gives F-16 spooky paint scheme",
+      "publisher": "Air Force Materiel Command",
+      "url": "https://www.afmc.af.mil/News/Article-Display/Article/2217114/paint-shop-at-hill-afb-gives-f-16-spooky-paint-scheme/"
+    },
+    "eielson_wraith": {
+      "title": "Making bad look good: 18th AGRS' F-16s receive new paint scheme",
+      "publisher": "Eielson AFB",
+      "url": "https://www.eielson.af.mil/News/Display/Article/3209682/making-bad-look-good-18th-agrs-f-16s-receive-new-paint-scheme/"
+    },
+    "eielson_arctic": {
+      "title": "Kunsan Airmen paint first Arctic F-16 for Eielson",
+      "publisher": "Eielson AFB",
+      "url": "https://www.eielson.af.mil/News/Display/Article/383884/kunsan-airmen-paint-first-arctic-f-16-for-eielson/"
+    },
+    "asf_tusk": {
+      "title": "Tuskegee (diciembre 2005, PDF)",
+      "publisher": "Air Force Magazine",
+      "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2005/December%202005/1205tuskegee.pdf"
+    },
+    "187fw": {
+      "title": "Farewell to over 35 years flying the Viper",
+      "publisher": "187th Fighter Wing",
+      "url": "https://www.187fw.ang.af.mil/News/Article/3378042/farewell-to-over-35-years-flying-the-viper/"
+    },
+    "airhist456": {
+      "title": "Foto 88-0456",
+      "publisher": "AirHistory.net",
+      "url": "https://airhistory.net/photo/652120/88-0456/AF88-456"
+    },
+    "airfighters": {
+      "title": "F-16C 88-0456 (fotos)",
+      "publisher": "AirFighters.com",
+      "url": "https://www.airfighters.com/photosearch.php?con=1C-58"
+    },
+    "homestead": {
+      "title": "F-16 insignia con esquema de tiburón mako",
+      "publisher": "Homestead ARB",
+      "url": "https://www.homestead.afrc.af.mil/News/Photos/igphoto/2000702396"
+    },
+    "169fw": {
+      "title": "Swamp Foxes pay tribute to 9/11 with special aircraft paint job",
+      "publisher": "169th Fighter Wing",
+      "url": "https://www.169fw.ang.af.mil/News/Article-Display/Article/2186720/swamp-foxes-pay-tribute-to-911-with-special-aircraft-paint-job/"
+    },
+    "sdasm": {
+      "title": "F-16N BuNo 163269",
+      "publisher": "San Diego Air & Space Museum (Flickr)",
+      "url": "https://flic.kr/photos/31469080@N07/51197802408"
+    },
+    "twz_f16n": {
+      "title": "What it was like flying and fighting the F-16N Viper",
+      "publisher": "The War Zone",
+      "url": "https://www.twz.com/3383/what-it-was-like-flying-and-fighting-the-f-16n-viper-topguns-legendary-hotrod"
+    },
+    "airhist86": {
+      "title": "512 TFS / 86 TFW (fotos)",
+      "publisher": "AirHistory.net",
+      "url": "https://www.airhistory.net/operator-unit/2438/512-TFS-86-TFW"
+    }
+  },
+  "meta": {
+    "generated": "2026-12-26",
+    "notes": [
+      "Cada cifra de specs vale solo para la variante, el motor y las condiciones de su nota; v = null indica que no se halló fuente fiable.",
+      "Los empujes están en kN calculados desde lbf (1 lbf = 0,00444822 kN).",
+      "Las conversiones métricas impresas en la ficha de la USAF contienen errores (por ejemplo, 37 500 lb figura como 16 875 kg); aquí se recalcularon desde las unidades originales.",
+      "g_neg y length_no_probe_m quedan casi siempre en null. El -3 g de Aerospaceweb es general y solo se asigna a F-16C/D Block 25 con esa advertencia.",
+      "Algunas páginas .mil y de fotografía bloquearon la lectura directa y se usaron resúmenes de búsqueda: nellis_splinter, nellis_ghost, afmc_ghost, eielson_arctic, cybermod, sofrep, scramble98, airhist456, airfighters, homestead, dvids_kendall y nasa_xl."
+    ]
+  },
+  "variants": [
+    {
+      "id": "yf16",
+      "name": "YF-16",
+      "year_first_flight": 1974,
+      "year_service": null,
+      "role_line": "Demostrador tecnológico del programa de caza ligero estadounidense.",
+      "description": "El YF-16 fue la propuesta de General Dynamics para el programa Lightweight Fighter. Se construyeron dos prototipos, 72-1567 y 72-1568, para probar en vuelo ideas que hasta entonces parecían arriesgadas: control totalmente eléctrico, estabilidad relajada, ala fundida con el fuselaje y asiento muy reclinado. El primero salió de la planta de Fort Worth el 13 de diciembre de 1973. En la evaluación frente al YF-17 acumuló 330 misiones y 417 horas, y su diseño ganó la competencia en enero de 1975.",
+      "distinctive": [
+        "Solo dos ejemplares construidos",
+        "Primer vuelo no planificado, el 20 de enero de 1974",
+        "Ala de 280 ft², menor que la de serie",
+        "Vencedor frente al Northrop YF-17"
+      ],
+      "tech": [
+        "Mando eléctrico sin respaldo mecánico",
+        "Estabilidad estática relajada",
+        "Palanca lateral sensible a la fuerza",
+        "Flaps de borde de ataque automáticos"
+      ],
+      "visual": [
+        "Nariz más fina que la del F-16A, que se agrandó para el radar APG-66",
+        "Esquema rojo, blanco y azul del primer prototipo",
+        "Fuselaje más corto y ala más pequeña que en la serie"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 14.76,
+          "src": "wiki_var",
+          "note": "48 ft 5 in. Otra crónica consultada cita 49 ft 6 in, medida que coincide con la del F-16A de serie."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 9.45,
+          "src": "wiki_var",
+          "note": "31 ft 0 in."
+        },
+        "height_m": {
+          "v": 4.95,
+          "src": "wiki_var",
+          "note": "16 ft 3 in."
+        },
+        "wing_area_m2": {
+          "v": 26.0,
+          "src": "wiki_f16",
+          "note": "280 ft²."
+        },
+        "empty_kg": {
+          "v": 6170,
+          "src": "wiki_var",
+          "note": "13 600 lb. Code One da 17 050 lb como peso en misión, que es otra magnitud."
+        },
+        "mtow_kg": {
+          "v": null,
+          "src": null,
+          "note": "Sin fuente fiable."
+        },
+        "engine": {
+          "v": "1 × Pratt & Whitney F100 (turbofán con poscombustión)",
+          "src": "wiki_var",
+          "note": "Wikipedia lo designa F100-PW-200; la subversión exacta de los prototipos no quedó verificada."
+        },
+        "thrust_dry_kn": {
+          "v": null,
+          "src": null,
+          "note": "Sin fuente."
+        },
+        "thrust_ab_kn": {
+          "v": 105.9,
+          "src": "wiki_var",
+          "note": "23 800 lbf con poscombustión."
+        },
+        "max_speed": {
+          "v": "Mach 2,0",
+          "src": "wiki_var",
+          "note": "Condiciones de altitud no indicadas."
+        },
+        "mach": {
+          "v": 2.0,
+          "src": "wiki_var"
+        },
+        "ceiling_m": {
+          "v": null,
+          "src": null,
+          "note": "Sin fuente."
+        },
+        "range": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra absoluta; Code One indica que su radio de misión superó en 200 nmi al del YF-17."
+        },
+        "ferry_km": {
+          "v": null,
+          "src": null,
+          "note": "Sin fuente."
+        },
+        "fuel_internal_kg": {
+          "v": null,
+          "src": null,
+          "note": "Sin fuente."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "codeone",
+          "note": "Diseño para 9 g con combustible interno completo."
+        },
+        "g_neg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra atribuible a esta variante; Aerospaceweb da -3 g para el F-16 en general."
+        },
+        "radar": {
+          "v": null,
+          "src": null,
+          "note": "No se encontró una fuente sólida sobre el radar instalado en los prototipos."
+        },
+        "hardpoints": {
+          "v": 6,
+          "src": "f16net_lwf",
+          "note": "Dos lanzadores de punta de ala y dos soportes bajo cada ala, según la descripción de F-16.net."
+        }
+      },
+      "src": [
+        "codeone",
+        "f16net_yf16",
+        "f16net_lwf",
+        "wiki_var",
+        "asf_flash50"
+      ],
+      "notes": "Nunca entró en servicio operativo: year_service es null."
+    },
+    {
+      "id": "a",
+      "name": "F-16A",
+      "year_first_flight": 1976,
+      "year_service": 1979,
+      "role_line": "Primer caza monoplaza de serie de la familia, ágil y de precio contenido.",
+      "description": "El F-16A llevó las ideas del prototipo a la producción. Recibió un ala de 300 ft², una nariz mayor para el radar APG-66 y soportes adicionales. El primer ejemplar de desarrollo voló el 8 de diciembre de 1976, y el Ala 388 de Hill recibió el primer avión operativo en enero de 1979. Se fabricó en los bloques 1, 5, 10, 15 y 20, tanto en Estados Unidos como en líneas europeas de Bélgica y Países Bajos. El Block 15, con 983 unidades, fue el más numeroso.",
+      "distinctive": [
+        "Radar APG-66 y cañón interno M61A1",
+        "Producción simultánea en tres países",
+        "Block 15: estabilizador agrandado y dos estaciones en la toma de aire"
+      ],
+      "tech": [
+        "Mando eléctrico analógico de cuatro canales",
+        "Navegación inercial SKN-2400",
+        "Receptor de alerta ALR-69",
+        "Asiento ACES II"
+      ],
+      "visual": [
+        "Radomo negro en el Block 1; gris desde el Block 5",
+        "Base de la deriva estrecha, sin la «isla» triangular del F-16C",
+        "Estabilizadores más pequeños antes del Block 15"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.02,
+          "src": "f16net_ab",
+          "note": "49 ft 3,5 in. El museo de la USAF publica 49 ft 6 in (15,09 m)."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 10.0,
+          "src": "f16net_ab",
+          "note": "32 ft 9,5 in, con lanzadores de punta de ala. El museo de la USAF publica 32 ft 10 in (10,01 m)."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "f16net_ab",
+          "note": "16 ft 8,5 in. El museo de la USAF publica 16 ft 5 in (5,00 m)."
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_ab",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": 7387,
+          "src": "f16net_ab",
+          "note": "16 285 lb. Aerospaceweb da 15 585 lb (7 069 kg)."
+        },
+        "mtow_kg": {
+          "v": 17010,
+          "src": "f16net_ab",
+          "note": "37 500 lb, asociado al Block 15 OCU. Aerospaceweb da 35 400 lb (16 057 kg) para el F-16A."
+        },
+        "engine": {
+          "v": "1 × Pratt & Whitney F100-PW-200",
+          "src": "f16net_ab"
+        },
+        "thrust_dry_kn": {
+          "v": 65.3,
+          "src": "f16net_ab",
+          "note": "14 670 lbf en potencia militar; la misma página lista 12 240 lbf (54,4 kN) como empuje seco."
+        },
+        "thrust_ab_kn": {
+          "v": 106.0,
+          "src": "nmusaf_a",
+          "note": "23 830 lbf con poscombustión, F100-PW-200."
+        },
+        "max_speed": {
+          "v": "Mach 2,05 a 40 000 ft (12 190 m)",
+          "src": "f16net_ab",
+          "note": "El museo de la USAF publica 1 345 mph como máxima."
+        },
+        "mach": {
+          "v": 2.05,
+          "src": "f16net_ab"
+        },
+        "ceiling_m": {
+          "v": 16764,
+          "src": "nmusaf_a",
+          "note": "55 000 ft, F-16A."
+        },
+        "range": {
+          "v": "Alcance de 2 264 km (1 407 mi) según el museo de la USAF; alcance máximo de 3 862 km (2 400 mi) según F-16.net. No se indica un radio de combate.",
+          "src": "nmusaf_a",
+          "note": "La cifra máxima procede de f16net_ab."
+        },
+        "ferry_km": {
+          "v": 3862,
+          "src": "f16net_ab",
+          "note": "2 400 mi, publicado como alcance máximo; no se detalla la configuración."
+        },
+        "fuel_internal_kg": {
+          "v": 3162,
+          "src": "aerospaceweb",
+          "note": "6 970 lb, F-16A."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "codeone",
+          "note": "9 g con combustible interno completo."
+        },
+        "g_neg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra atribuible a esta variante; Aerospaceweb da -3 g para el F-16 en general."
+        },
+        "radar": {
+          "v": "Westinghouse AN/APG-66",
+          "src": "f16net_ab"
+        },
+        "hardpoints": {
+          "v": 9,
+          "src": "f16net_yf16",
+          "note": "9 en los primeros; 11 desde el Block 15 con las dos estaciones de la toma de aire."
+        }
+      },
+      "src": [
+        "af",
+        "nmusaf_a",
+        "f16net_ab",
+        "f16net_yf16",
+        "wiki_f16"
+      ],
+      "notes": "La capacidad operativa inicial se declaró en octubre de 1980; 1979 es el año de la primera entrega operativa."
+    },
+    {
+      "id": "b",
+      "name": "F-16B",
+      "year_first_flight": 1977,
+      "year_service": 1979,
+      "role_line": "Versión biplaza del F-16A para conversión e instrucción, con capacidad de combate.",
+      "description": "El F-16B añade un segundo puesto en tándem dentro de un fuselaje de las mismas dimensiones. Para ganar ese espacio se extendió la cubierta y se redujeron el depósito delantero de combustible y el volumen de reserva para aviónica. El primer ejemplar voló el 8 de agosto de 1977. Conserva la envolvente de vuelo y el armamento del monoplaza, por lo que sirvió para formar pilotos sin renunciar a misiones reales. La Fuerza Aérea de Estados Unidos recibió 121 unidades de esta versión.",
+      "distinctive": [
+        "Dos puestos en tándem",
+        "Mismas dimensiones exteriores que el F-16A",
+        "Menos combustible interno que el monoplaza"
+      ],
+      "tech": [
+        "Radar APG-66",
+        "Motor F100-PW-200",
+        "Mandos eléctricos analógicos de cuatro canales"
+      ],
+      "visual": [
+        "Cubierta de burbuja alargada sobre los dos asientos",
+        "Base de la deriva estrecha, como en el F-16A"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.02,
+          "src": "f16net_ab",
+          "note": "49 ft 3,5 in. El museo de la USAF publica 49 ft 6 in (15,09 m)."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 10.0,
+          "src": "f16net_ab",
+          "note": "32 ft 9,5 in, con lanzadores de punta de ala. El museo de la USAF publica 32 ft 10 in (10,01 m)."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "f16net_ab",
+          "note": "16 ft 8,5 in. El museo de la USAF publica 16 ft 5 in (5,00 m)."
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_ab",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": 7375,
+          "src": "aerospaceweb",
+          "note": "16 260 lb, F-16B. No procede de la misma fuente que el peso del F-16A."
+        },
+        "mtow_kg": {
+          "v": 17010,
+          "src": "f16net_ab",
+          "note": "37 500 lb, asociado al Block 15 OCU. Aerospaceweb da 35 400 lb (16 057 kg) para el F-16A."
+        },
+        "engine": {
+          "v": "1 × Pratt & Whitney F100-PW-200",
+          "src": "f16net_ab"
+        },
+        "thrust_dry_kn": {
+          "v": 65.3,
+          "src": "f16net_ab",
+          "note": "14 670 lbf en potencia militar; la misma página lista 12 240 lbf (54,4 kN) como empuje seco."
+        },
+        "thrust_ab_kn": {
+          "v": 106.0,
+          "src": "nmusaf_a",
+          "note": "23 830 lbf con poscombustión, F100-PW-200."
+        },
+        "max_speed": {
+          "v": "Mach 2,05 a 40 000 ft (12 190 m)",
+          "src": "f16net_ab",
+          "note": "El museo de la USAF publica 1 345 mph como máxima."
+        },
+        "mach": {
+          "v": 2.05,
+          "src": "f16net_ab"
+        },
+        "ceiling_m": {
+          "v": 16764,
+          "src": "nmusaf_a",
+          "note": "55 000 ft, F-16A."
+        },
+        "range": {
+          "v": "Alcance de 2 264 km (1 407 mi) según el museo de la USAF; alcance máximo de 3 862 km (2 400 mi) según F-16.net. No se indica un radio de combate.",
+          "src": "nmusaf_a",
+          "note": "La cifra máxima procede de f16net_ab."
+        },
+        "ferry_km": {
+          "v": 3862,
+          "src": "f16net_ab",
+          "note": "2 400 mi, publicado como alcance máximo; no se detalla la configuración."
+        },
+        "fuel_internal_kg": {
+          "v": 2624,
+          "src": "aerospaceweb",
+          "note": "5 785 lb, F-16B."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "codeone",
+          "note": "9 g con combustible interno completo."
+        },
+        "g_neg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra atribuible a esta variante; Aerospaceweb da -3 g para el F-16 en general."
+        },
+        "radar": {
+          "v": "Westinghouse AN/APG-66",
+          "src": "f16net_ab"
+        },
+        "hardpoints": {
+          "v": 9,
+          "src": "f16net_yf16",
+          "note": "9 en los primeros; 11 desde el Block 15 con las dos estaciones de la toma de aire."
+        }
+      },
+      "src": [
+        "af",
+        "f16net_ab",
+        "asf_f16",
+        "aerospaceweb"
+      ],
+      "notes": "Dimensiones y prestaciones: F-16.net las publica en conjunto para F-16A/B; el alcance real del biplaza es menor por su combustible, sin cifra propia encontrada."
+    },
+    {
+      "id": "c",
+      "name": "F-16C (Block 25)",
+      "year_first_flight": 1984,
+      "year_service": 1984,
+      "role_line": "Monoplaza polivalente de segunda generación, base de casi toda la familia posterior.",
+      "description": "El F-16C nació de la segunda etapa del programa de mejoras escalonadas MSIP. El primer ejemplar, 83-1118, voló el 19 de junio de 1984. Su radar APG-68, las dos pantallas multifunción y el visor frontal de gran ángulo cambiaron la forma de trabajar en cabina y abrieron la puerta al combate más allá del alcance visual y con mal tiempo. Las cifras de esta ficha corresponden al Block 25, del que se fabricaron 209 monoplazas, todos con motor Pratt & Whitney.",
+      "distinctive": [
+        "Radar APG-68 en lugar del APG-66",
+        "Cabina con dos pantallas multifunción",
+        "Preparado para el misil AIM-120",
+        "209 F-16C Block 25"
+      ],
+      "tech": [
+        "Visor frontal holográfico de gran ángulo",
+        "Controles frontales agrupados",
+        "Interfaz de armamento MIL-STD-1760"
+      ],
+      "visual": [
+        "Base de la deriva ensanchada en forma de triángulo, con una pequeña antena de hoja",
+        "Cubierta de un solo puesto"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.04,
+          "src": "f16net_25",
+          "note": "49 ft 4 in. La USAF publica 49 ft 5 in (15,06 m) para F-16C/D."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 9.45,
+          "src": "f16net_25",
+          "note": "31 ft 0 in, sin misiles ni lanzadores. La USAF publica 32 ft 8 in (9,96 m) para F-16C/D."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "f16net_25",
+          "note": "16 ft 8,5 in. La USAF redondea a 16 ft."
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_25",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": 8273,
+          "src": "f16net_25",
+          "note": "18 238 lb según F-16.net, cifra repetida para varios bloques. La USAF publica 19 700 lb (8 936 kg) para F-16C/D y Wikipedia 8 573 kg para Block 50."
+        },
+        "mtow_kg": {
+          "v": 19187,
+          "src": "f16net_25",
+          "note": "42 300 lb. La misma página menciona también 43 300 lb y la USAF publica 37 500 lb (17 010 kg)."
+        },
+        "engine": {
+          "v": "1 × Pratt & Whitney F100-PW-220 (Block 25)",
+          "src": "f16net_25"
+        },
+        "thrust_dry_kn": {
+          "v": 64.9,
+          "src": "f16net_25",
+          "note": "14 590 lbf, F100-PW-220."
+        },
+        "thrust_ab_kn": {
+          "v": 105.7,
+          "src": "f16net_25",
+          "note": "23 770 lbf, F100-PW-220."
+        },
+        "max_speed": {
+          "v": "Mach 2,02 a 40 000 ft (12 190 m), velocidad máxima de corta duración",
+          "src": "f16net_25",
+          "note": "La USAF publica Mach 2 en altitud para F-16C/D."
+        },
+        "mach": {
+          "v": 2.02,
+          "src": "f16net_25"
+        },
+        "ceiling_m": {
+          "v": 15240,
+          "src": "af",
+          "note": "«Más de 50 000 ft» para F-16C/D según la USAF; mínimo publicado, no techo exacto. F-16.net y otras fuentes citan 55 000 ft (16 764 m)."
+        },
+        "range": {
+          "v": "Radio táctico hi-lo-hi de 579 km (360 mi) con combustible interno y seis bombas de 500 lb; alcance de traslado de 3 943 km (2 450 mi) con tanques externos.",
+          "src": "f16net_25"
+        },
+        "ferry_km": {
+          "v": 3943,
+          "src": "f16net_25",
+          "note": "2 450 mi con máximo combustible externo. La USAF publica más de 1 740 nmi (3 222 km) para F-16C/D."
+        },
+        "fuel_internal_kg": {
+          "v": 3248,
+          "src": "aerospaceweb",
+          "note": "7 160 lb, F-16C. La USAF redondea a 7 000 lb (3 175 kg) para F-16C/D."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "af",
+          "note": "Hasta 9 g con combustible interno completo."
+        },
+        "g_neg": {
+          "v": -3,
+          "src": "aerospaceweb",
+          "note": "Límite general publicado para el F-16, sin precisar bloque."
+        },
+        "radar": {
+          "v": "Westinghouse AN/APG-68(V)",
+          "src": "f16net_25"
+        },
+        "hardpoints": {
+          "v": 11,
+          "src": "wiki_f16",
+          "note": "2 en puntas de ala, 6 bajo las alas y 3 bajo el fuselaje (2 de ellas para sensores)."
+        }
+      },
+      "src": [
+        "f16net_25",
+        "asf_f16",
+        "af",
+        "wiki_var"
+      ]
+    },
+    {
+      "id": "d",
+      "name": "F-16D (Block 25)",
+      "year_first_flight": null,
+      "year_service": 1984,
+      "role_line": "Biplaza del F-16C, usado en instrucción avanzada y en misiones de dos tripulantes.",
+      "description": "El F-16D reúne la aviónica del F-16C con una cabina en tándem. En el Block 25 se construyeron 35 para la Fuerza Aérea de Estados Unidos. Se emplea sobre todo en conversión y entrenamiento, aunque mantiene el armamento del monoplaza. Durante la guerra del Golfo, los F-16D del Ala 388 actuaron como aviones de observación para localizar objetivos. Algunos clientes pidieron versiones con un gran carenado dorsal para equipos adicionales; esa configuración sirvió de base al avión experimental NF-16D VISTA.",
+      "distinctive": [
+        "Dos puestos con doble mando",
+        "Aviónica equivalente a la del F-16C",
+        "35 F-16D Block 25"
+      ],
+      "tech": [
+        "Radar APG-68",
+        "Dos pantallas multifunción",
+        "Motor F100-PW-220 en el Block 25"
+      ],
+      "visual": [
+        "Cubierta larga para dos tripulantes",
+        "Base de la deriva ensanchada, como en el F-16C",
+        "Carenado dorsal en algunas versiones de exportación"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.04,
+          "src": "f16net_25",
+          "note": "49 ft 4 in. La USAF publica 49 ft 5 in (15,06 m) para F-16C/D."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 9.45,
+          "src": "f16net_25",
+          "note": "31 ft 0 in, sin misiles ni lanzadores. La USAF publica 32 ft 8 in (9,96 m) para F-16C/D."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "f16net_25",
+          "note": "16 ft 8,5 in. La USAF redondea a 16 ft."
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_25",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": null,
+          "src": null,
+          "note": "F-16.net publica 18 238 lb (8 273 kg) para F-16C/D en conjunto; sin cifra propia del biplaza."
+        },
+        "mtow_kg": {
+          "v": 19187,
+          "src": "f16net_25",
+          "note": "42 300 lb. La misma página menciona también 43 300 lb y la USAF publica 37 500 lb (17 010 kg)."
+        },
+        "engine": {
+          "v": "1 × Pratt & Whitney F100-PW-220 (Block 25)",
+          "src": "f16net_25"
+        },
+        "thrust_dry_kn": {
+          "v": 64.9,
+          "src": "f16net_25",
+          "note": "14 590 lbf, F100-PW-220."
+        },
+        "thrust_ab_kn": {
+          "v": 105.7,
+          "src": "f16net_25",
+          "note": "23 770 lbf, F100-PW-220."
+        },
+        "max_speed": {
+          "v": "Mach 2,02 a 40 000 ft (12 190 m), velocidad máxima de corta duración",
+          "src": "f16net_25",
+          "note": "La USAF publica Mach 2 en altitud para F-16C/D."
+        },
+        "mach": {
+          "v": 2.02,
+          "src": "f16net_25"
+        },
+        "ceiling_m": {
+          "v": 15240,
+          "src": "af",
+          "note": "«Más de 50 000 ft» para F-16C/D según la USAF; mínimo publicado, no techo exacto. F-16.net y otras fuentes citan 55 000 ft (16 764 m)."
+        },
+        "range": {
+          "v": "Radio táctico hi-lo-hi de 579 km (360 mi) con combustible interno y seis bombas de 500 lb; alcance de traslado de 3 943 km (2 450 mi) con tanques externos.",
+          "src": "f16net_25"
+        },
+        "ferry_km": {
+          "v": 3943,
+          "src": "f16net_25",
+          "note": "2 450 mi con máximo combustible externo. La USAF publica más de 1 740 nmi (3 222 km) para F-16C/D."
+        },
+        "fuel_internal_kg": {
+          "v": 2647,
+          "src": "aerospaceweb",
+          "note": "5 835 lb, F-16D. La página imprime 3 255 kg, conversión errónea; aquí se recalculó desde las libras."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "af",
+          "note": "Hasta 9 g con combustible interno completo."
+        },
+        "g_neg": {
+          "v": -3,
+          "src": "aerospaceweb",
+          "note": "Límite general publicado para el F-16, sin precisar bloque."
+        },
+        "radar": {
+          "v": "Westinghouse AN/APG-68(V)",
+          "src": "f16net_25"
+        },
+        "hardpoints": {
+          "v": 11,
+          "src": "wiki_f16",
+          "note": "2 en puntas de ala, 6 bajo las alas y 3 bajo el fuselaje (2 de ellas para sensores)."
+        }
+      },
+      "src": [
+        "f16net_25",
+        "wiki_hist",
+        "wiki_x62",
+        "aerospaceweb"
+      ],
+      "notes": "No se halló fecha de primer vuelo del F-16D. Prestaciones publicadas en conjunto para F-16C/D Block 25."
+    },
+    {
+      "id": "block3032",
+      "name": "F-16C/D Block 30/32",
+      "year_first_flight": null,
+      "year_service": 1987,
+      "role_line": "Los primeros F-16 con motor a elegir entre General Electric y Pratt & Whitney.",
+      "description": "El Block 30/32 introdujo un compartimento de motor común capaz de alojar dos turbofanes distintos. Desde entonces, los bloques terminados en 0 llevan motor General Electric y los terminados en 2, Pratt & Whitney. El F110 pedía más caudal de aire, así que a partir del Block 30D se montó una toma más ancha. Se fabricaron 733 aviones y las entregas empezaron en julio de 1987. Muchos volaron con la Guardia Aérea Nacional, la reserva y los escuadrones agresores de Estados Unidos.",
+      "distinctive": [
+        "Motor F110 (Block 30) o F100 (Block 32)",
+        "Toma de aire ancha en el Block 30 desde el 86-0262",
+        "733 unidades"
+      ],
+      "tech": [
+        "Compartimento de motor común",
+        "Capacidad para el misil antirradar HARM desde agosto de 1987",
+        "Radar APG-68"
+      ],
+      "visual": [
+        "Toma ancha en la mayoría de los Block 30; estrecha en los Block 32",
+        "Antenas de alerta en forma de «lata» en los flaps de borde de ataque"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.04,
+          "src": "f16net_30",
+          "note": "49 ft 4 in. La USAF publica 49 ft 5 in (15,06 m) para F-16C/D."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 9.45,
+          "src": "f16net_30",
+          "note": "31 ft 0 in, sin misiles ni lanzadores. La USAF publica 32 ft 8 in (9,96 m) para F-16C/D."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "f16net_30",
+          "note": "16 ft 8,5 in. La USAF redondea a 16 ft."
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_30",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": 8273,
+          "src": "f16net_30",
+          "note": "18 238 lb según F-16.net, cifra repetida para varios bloques. La USAF publica 19 700 lb (8 936 kg) para F-16C/D y Wikipedia 8 573 kg para Block 50."
+        },
+        "mtow_kg": {
+          "v": 19187,
+          "src": "f16net_30",
+          "note": "42 300 lb. La USAF publica 37 500 lb (17 010 kg) para F-16C/D."
+        },
+        "engine": {
+          "v": "Block 30: 1 × GE F110-GE-100; Block 32: 1 × P&W F100-PW-220",
+          "src": "f16net_30"
+        },
+        "thrust_dry_kn": {
+          "v": 76.3,
+          "src": "f16net_30",
+          "note": "Solo Block 30 (F110-GE-100): 17 155 lbf. Block 32 (F100-PW-220): 14 590 lbf = 64,9 kN."
+        },
+        "thrust_ab_kn": {
+          "v": 128.9,
+          "src": "f16net_30",
+          "note": "Solo Block 30 (F110-GE-100): 28 984 lbf. Block 32 (F100-PW-220): 23 770 lbf = 105,7 kN."
+        },
+        "max_speed": {
+          "v": "Mach 2,02 a 40 000 ft (12 190 m), velocidad máxima de corta duración",
+          "src": "f16net_30",
+          "note": "La USAF publica Mach 2 en altitud para F-16C/D."
+        },
+        "mach": {
+          "v": 2.02,
+          "src": "f16net_30"
+        },
+        "ceiling_m": {
+          "v": 15240,
+          "src": "af",
+          "note": "«Más de 50 000 ft» para F-16C/D según la USAF; mínimo publicado, no techo exacto. F-16.net y otras fuentes citan 55 000 ft (16 764 m)."
+        },
+        "range": {
+          "v": "Radio táctico hi-lo-hi de 579 km (360 mi) con combustible interno y seis bombas de 500 lb; alcance de traslado de 3 943 km (2 450 mi) con tanques externos.",
+          "src": "f16net_30"
+        },
+        "ferry_km": {
+          "v": 3943,
+          "src": "f16net_30",
+          "note": "2 450 mi con máximo combustible externo. La USAF publica más de 1 740 nmi (3 222 km) para F-16C/D."
+        },
+        "fuel_internal_kg": {
+          "v": 3175,
+          "src": "af",
+          "note": "7 000 lb de combustible interno, dato USAF para F-16C/D sin distinguir bloque ni monoplaza/biplaza."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "af",
+          "note": "Hasta 9 g con combustible interno completo."
+        },
+        "g_neg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra atribuible a esta variante; Aerospaceweb da -3 g para el F-16 en general."
+        },
+        "radar": {
+          "v": "Westinghouse AN/APG-68",
+          "src": "asf_f16"
+        },
+        "hardpoints": {
+          "v": 11,
+          "src": "wiki_f16",
+          "note": "2 en puntas de ala, 6 bajo las alas y 3 bajo el fuselaje (2 de ellas para sensores)."
+        }
+      },
+      "src": [
+        "f16net_30",
+        "wiki_var",
+        "asf_f16"
+      ],
+      "notes": "Sin fecha verificada de primer vuelo; las entregas comenzaron en julio de 1987. Los Block 30 iniciales de toma estrecha tienen menos empuje útil (25 735 lbf según Wikipedia)."
+    },
+    {
+      "id": "block4042",
+      "name": "F-16C/D Block 40/42 «Night Falcon»",
+      "year_first_flight": null,
+      "year_service": 1988,
+      "role_line": "Variante especializada en ataque de precisión nocturno y con mal tiempo.",
+      "description": "El Block 40/42 se diseñó para atacar de noche y a baja altura. Su equipo distintivo fue el sistema LANTIRN: una barquilla de navegación y otra de designación, montadas a los lados de la toma de aire, con imágenes proyectadas en un visor holográfico de gran ángulo. El peso extra obligó a reforzar el tren de aterrizaje y a abultar sus compuertas. También estrenó mandos de vuelo digitales y navegación por GPS. El primer avión salió de fábrica en diciembre de 1988 y se construyeron 615.",
+      "distinctive": [
+        "Barquillas LANTIRN AAQ-13 y AAQ-14",
+        "Tren de aterrizaje reforzado",
+        "Mandos de vuelo digitales",
+        "615 unidades"
+      ],
+      "tech": [
+        "Visor frontal holográfico",
+        "Navegación con GPS",
+        "Radar APG-68(V)5",
+        "9 g hasta 28 500 lb de peso, antes 26 900 lb"
+      ],
+      "visual": [
+        "Compuertas del tren principal abultadas",
+        "Luces de aterrizaje en las compuertas del tren delantero",
+        "Toma ancha en el Block 40 y estrecha en el Block 42"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.04,
+          "src": "f16net_40",
+          "note": "49 ft 4 in. La USAF publica 49 ft 5 in (15,06 m) para F-16C/D."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 9.45,
+          "src": "f16net_40",
+          "note": "31 ft 0 in, sin misiles ni lanzadores. La USAF publica 32 ft 8 in (9,96 m) para F-16C/D."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "f16net_40",
+          "note": "16 ft 8,5 in. La USAF redondea a 16 ft."
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_40",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": 8273,
+          "src": "f16net_40",
+          "note": "18 238 lb según F-16.net, cifra repetida para varios bloques. La USAF publica 19 700 lb (8 936 kg) para F-16C/D y Wikipedia 8 573 kg para Block 50."
+        },
+        "mtow_kg": {
+          "v": 19187,
+          "src": "f16net_40",
+          "note": "42 300 lb. La USAF publica 37 500 lb (17 010 kg) para F-16C/D."
+        },
+        "engine": {
+          "v": "Block 40: 1 × GE F110-GE-100; Block 42: 1 × P&W F100-PW-220",
+          "src": "f16net_40"
+        },
+        "thrust_dry_kn": {
+          "v": 76.3,
+          "src": "f16net_40",
+          "note": "Solo Block 40 (F110-GE-100): 17 155 lbf. Block 42 (F100-PW-220): 14 590 lbf = 64,9 kN."
+        },
+        "thrust_ab_kn": {
+          "v": 128.9,
+          "src": "f16net_40",
+          "note": "Solo Block 40 (F110-GE-100): 28 984 lbf. Block 42 (F100-PW-220): 23 770 lbf = 105,7 kN."
+        },
+        "max_speed": {
+          "v": "Mach 2,02 a 40 000 ft (12 190 m), velocidad máxima de corta duración",
+          "src": "f16net_40",
+          "note": "La USAF publica Mach 2 en altitud para F-16C/D."
+        },
+        "mach": {
+          "v": 2.02,
+          "src": "f16net_40"
+        },
+        "ceiling_m": {
+          "v": 15240,
+          "src": "af",
+          "note": "«Más de 50 000 ft» para F-16C/D según la USAF; mínimo publicado, no techo exacto. F-16.net y otras fuentes citan 55 000 ft (16 764 m)."
+        },
+        "range": {
+          "v": "Radio táctico hi-lo-hi de 579 km (360 mi) con combustible interno y seis bombas de 500 lb; alcance de traslado de 3 943 km (2 450 mi) con tanques externos.",
+          "src": "f16net_40"
+        },
+        "ferry_km": {
+          "v": 3943,
+          "src": "f16net_40",
+          "note": "2 450 mi con máximo combustible externo. La USAF publica más de 1 740 nmi (3 222 km) para F-16C/D."
+        },
+        "fuel_internal_kg": {
+          "v": 3175,
+          "src": "af",
+          "note": "7 000 lb de combustible interno, dato USAF para F-16C/D sin distinguir bloque ni monoplaza/biplaza."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "f16net_40",
+          "note": "9 g hasta 28 500 lb de peso."
+        },
+        "g_neg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra atribuible a esta variante; Aerospaceweb da -3 g para el F-16 en general."
+        },
+        "radar": {
+          "v": "Westinghouse AN/APG-68(V)5",
+          "src": "f16net_40"
+        },
+        "hardpoints": {
+          "v": 11,
+          "src": "wiki_f16",
+          "note": "2 en puntas de ala, 6 bajo las alas y 3 bajo el fuselaje (2 de ellas para sensores)."
+        }
+      },
+      "src": [
+        "f16net_40",
+        "asf_f16",
+        "wiki_var"
+      ],
+      "notes": "Sin fecha verificada de primer vuelo; salida de fábrica y primera entrega en diciembre de 1988. La USAF fecha su capacidad inicial en 1989."
+    },
+    {
+      "id": "block5052",
+      "name": "F-16C/D Block 50/52",
+      "year_first_flight": null,
+      "year_service": 1991,
+      "role_line": "Polivalente de motor potenciado, referente en supresión de defensas aéreas.",
+      "description": "El Block 50/52 combinó motores de mayor empuje con mejor navegación y autoprotección. La primera célula salió de Fort Worth el 31 de octubre de 1991. Las versiones 50D y 52D, entregadas desde mayo de 1993, incorporaron la barquilla HTS para localizar radares y dirigir misiles HARM, y relevaron al F-4G Wild Weasel. Para exportación surgieron los Block 50+ y 52+, con depósitos conformados opcionales sobre el fuselaje, un radar APG-68(V)9 de mayor alcance y generación de oxígeno a bordo.",
+      "distinctive": [
+        "Motores F110-GE-129 o F100-PW-229",
+        "Misión de supresión de defensas con HARM",
+        "Depósitos conformados en las versiones «plus»"
+      ],
+      "tech": [
+        "Inercial de giróscopo láser y GPS",
+        "Módem de datos mejorado (IDM)",
+        "Alerta radar ALR-56M y dispensador ALE-47",
+        "Barquilla HTS AN/ASQ-213"
+      ],
+      "visual": [
+        "Barquilla HTS a estribor de la toma de aire",
+        "Toma ancha en el Block 50 y estrecha en el Block 52",
+        "Jorobas de los depósitos conformados en los 50+/52+"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.04,
+          "src": "f16net_50",
+          "note": "49 ft 4 in. La USAF publica 49 ft 5 in (15,06 m) para F-16C/D."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 9.45,
+          "src": "f16net_50",
+          "note": "31 ft 0 in, sin misiles ni lanzadores. La USAF publica 32 ft 8 in (9,96 m) para F-16C/D."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "f16net_50",
+          "note": "16 ft 8,5 in. La USAF redondea a 16 ft."
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_50",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": 8273,
+          "src": "f16net_50",
+          "note": "18 238 lb según F-16.net, cifra repetida para varios bloques. La USAF publica 19 700 lb (8 936 kg) para F-16C/D y Wikipedia 8 573 kg para Block 50."
+        },
+        "mtow_kg": {
+          "v": 19187,
+          "src": "f16net_50",
+          "note": "42 300 lb. La USAF publica 37 500 lb (17 010 kg) para F-16C/D."
+        },
+        "engine": {
+          "v": "Block 50: 1 × GE F110-GE-129; Block 52: 1 × P&W F100-PW-229",
+          "src": "f16net_50"
+        },
+        "thrust_dry_kn": {
+          "v": 76.3,
+          "src": "f16net_50",
+          "note": "Solo Block 50 (F110-GE-129): 17 155 lbf. Block 52 (F100-PW-229): 17 800 lbf = 79,2 kN según f16net_70; esta página da 17 000 lbf (75,6 kN)."
+        },
+        "thrust_ab_kn": {
+          "v": 131.2,
+          "src": "f16net_70",
+          "note": "Solo Block 50 (F110-GE-129): 29 500 lbf; f16net_50 da 28 984 lbf (128,9 kN) y GE lo cataloga en la clase de 29 000 lbf (129,0 kN). Block 52 (F100-PW-229): 29 160 lbf = 129,7 kN; f16net_50 da 28 500 lbf (126,8 kN)."
+        },
+        "max_speed": {
+          "v": "Mach 2,05 a 40 000 ft (12 190 m), velocidad máxima de corta duración",
+          "src": "f16net_50",
+          "note": "La USAF publica Mach 2 en altitud para F-16C/D."
+        },
+        "mach": {
+          "v": 2.05,
+          "src": "f16net_50"
+        },
+        "ceiling_m": {
+          "v": 15240,
+          "src": "af",
+          "note": "«Más de 50 000 ft» para F-16C/D según la USAF; mínimo publicado, no techo exacto. F-16.net y otras fuentes citan 55 000 ft (16 764 m)."
+        },
+        "range": {
+          "v": "Radio táctico hi-lo-hi de 579 km (360 mi) con combustible interno y seis bombas de 500 lb; alcance de traslado de 3 943 km (2 450 mi) con tanques externos.",
+          "src": "f16net_50"
+        },
+        "ferry_km": {
+          "v": 3943,
+          "src": "f16net_50",
+          "note": "2 450 mi. Wikipedia da 4 217 km para Block 50 con tres tanques externos; la USAF, más de 3 222 km."
+        },
+        "fuel_internal_kg": {
+          "v": 3175,
+          "src": "af",
+          "note": "7 000 lb de combustible interno, dato USAF para F-16C/D sin distinguir bloque ni monoplaza/biplaza."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "af",
+          "note": "Hasta 9 g con combustible interno completo."
+        },
+        "g_neg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra atribuible a esta variante; Aerospaceweb da -3 g para el F-16 en general."
+        },
+        "radar": {
+          "v": "AN/APG-68; (V)9 en Block 50+/52+",
+          "src": "f16net_50"
+        },
+        "hardpoints": {
+          "v": 11,
+          "src": "wiki_f16",
+          "note": "2 en puntas de ala, 6 bajo las alas y 3 bajo el fuselaje (2 de ellas para sensores)."
+        }
+      },
+      "src": [
+        "f16net_50",
+        "f16net_70",
+        "asf_f16",
+        "ge"
+      ],
+      "notes": "Sin fecha verificada de primer vuelo; salida de fábrica el 31 de octubre de 1991 y entregas desde noviembre."
+    },
+    {
+      "id": "block7072",
+      "name": "F-16C/D Block 70/72",
+      "year_first_flight": 2023,
+      "year_service": 2023,
+      "role_line": "La versión de producción más moderna, con radar AESA y célula de 12 000 horas.",
+      "description": "El Block 70/72 es el F-16 que hoy se fabrica en Greenville, Carolina del Sur. Conserva la silueta clásica, pero renueva casi todo lo demás: radar de barrido electrónico APG-83, computadora de misión nueva, una pantalla central de 6 por 8 pulgadas y mandos de vuelo digitales con acelerador automático. Incluye de serie el sistema que evita el choque contra el terreno. Su estructura está prevista para 12 000 horas. El primer ejemplar, destinado a Baréin, voló el 24 de enero de 2023.",
+      "distinctive": [
+        "Radar AESA APG-83",
+        "Vida estructural de 12 000 horas",
+        "Auto GCAS integrado",
+        "Depósitos conformados"
+      ],
+      "tech": [
+        "Pantalla de pedestal central de 6 × 8 pulgadas",
+        "Alerta radar digital y guerra electrónica interna",
+        "Búsqueda y seguimiento infrarrojo (IRST)",
+        "Asiento Martin-Baker US18E"
+      ],
+      "visual": [
+        "Depósitos conformados a ambos lados del lomo",
+        "Gran pantalla central visible en cabina"
+      ],
+      "specs": {
+        "length_m": {
+          "v": 15.03,
+          "src": "lm_card",
+          "note": "49,3 ft (15,027 m)."
+        },
+        "length_no_probe_m": {
+          "v": null,
+          "src": null,
+          "note": "Ninguna fuente fiable separa la longitud con y sin sonda."
+        },
+        "span_m": {
+          "v": 9.45,
+          "src": "lm_card",
+          "note": "9,449 m."
+        },
+        "height_m": {
+          "v": 5.09,
+          "src": "lm_card"
+        },
+        "wing_area_m2": {
+          "v": 27.87,
+          "src": "f16net_70",
+          "note": "300 ft²."
+        },
+        "empty_kg": {
+          "v": 9207,
+          "src": "lm_card",
+          "note": "20 300 lb."
+        },
+        "mtow_kg": {
+          "v": 21772,
+          "src": "lm_card",
+          "note": "48 000 lb."
+        },
+        "engine": {
+          "v": "Block 70: 1 × GE F110-GE-129; Block 72: 1 × P&W F100-PW-229EEP",
+          "src": "f16net_70"
+        },
+        "thrust_dry_kn": {
+          "v": 76.3,
+          "src": "f16net_70",
+          "note": "Solo Block 70 (F110-GE-129): 17 155 lbf. Block 72 (F100-PW-229EEP): 17 800 lbf = 79,2 kN."
+        },
+        "thrust_ab_kn": {
+          "v": 129.0,
+          "src": "lm_card",
+          "note": "Clase de 29 000 lbf según el fabricante. F-16.net: 29 500 lbf (131,2 kN) para Block 70 y 29 160 lbf (129,7 kN) para Block 72."
+        },
+        "max_speed": {
+          "v": "Mach 2+ (1 500 mph) según el fabricante",
+          "src": "lm_card",
+          "note": "F-16.net da Mach 2,05 a 40 000 ft."
+        },
+        "mach": {
+          "v": 2.0,
+          "src": "lm_card",
+          "note": "Publicado como «Mach 2+»."
+        },
+        "ceiling_m": {
+          "v": null,
+          "src": null,
+          "note": "El fabricante no publica techo para esta versión."
+        },
+        "range": {
+          "v": "Radio táctico hi-lo-hi de 579 km (360 mi) con combustible interno y seis bombas de 500 lb; alcance de traslado de 3 943 km (2 450 mi) con tanques externos. Cifras sin depósitos conformados.",
+          "src": "f16net_70"
+        },
+        "ferry_km": {
+          "v": 3943,
+          "src": "f16net_70",
+          "note": "2 450 mi, sin contar depósitos conformados ni tanques de 600 galones."
+        },
+        "fuel_internal_kg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra específica."
+        },
+        "g_pos": {
+          "v": 9,
+          "src": "lm_card"
+        },
+        "g_neg": {
+          "v": null,
+          "src": null,
+          "note": "Sin cifra atribuible a esta variante; Aerospaceweb da -3 g para el F-16 en general."
+        },
+        "radar": {
+          "v": "Northrop Grumman AN/APG-83 SABR (AESA)",
+          "src": "lm"
+        },
+        "hardpoints": {
+          "v": null,
+          "src": null,
+          "note": "No figura en la ficha del fabricante consultada."
+        }
+      },
+      "src": [
+        "lm",
+        "lm_card",
+        "lm_b70",
+        "f16net_70"
+      ],
+      "notes": "2023 corresponde al primer vuelo y a la ceremonia de entrega a Baréin; el avión pasó antes por ensayos en Edwards."
+    }
+  ],
+  "systems": {
+    "fbw": {
+      "title": "Mandos de vuelo eléctricos",
+      "text": "En el F-16 no hay cables ni varillas entre el piloto y las superficies de control: la palanca y los pedales envían señales a una computadora de cuatro canales, que mueve los actuadores hidráulicos. Esa computadora corrige de forma continua un avión diseñado con estabilidad relajada y limita el ángulo de ataque y la carga a 9 g. El sistema fue analógico en los F-16A/B y pasó a ser digital desde el Block 40.",
+      "src": [
+        "wiki_f16",
+        "codeone",
+        "globalsec"
+      ]
+    },
+    "radar": {
+      "title": "Radar de control de tiro",
+      "text": "Cada generación tiene su radar. Los F-16A/B montaron el APG-66, de impulsos Doppler; los F-16C/D pasaron al APG-68, con más modos y capacidad para seguir diez blancos mientras explora. El Block 70/72 estrena el APG-83, cuya antena orienta el haz electrónicamente, sin moverse, y puede seguir más de veinte blancos. Northrop Grumman anunció la entrega de su radar APG-83 número mil en mayo de 2026.",
+      "src": [
+        "f16net_ab",
+        "wiki_f16",
+        "f16net_70",
+        "ar_1000"
+      ]
+    },
+    "navigation": {
+      "title": "Navegación",
+      "text": "Los primeros F-16 dependían de una plataforma inercial SKN-2400, apoyada por radioayudas TACAN y el sistema de aterrizaje por instrumentos. El Block 40/42 sumó el GPS y el Block 50/52 un inercial de giróscopo láser, más preciso. La ficha de la Fuerza Aérea de Estados Unidos describe un sistema que integra GPS e inercial en un mismo equipo y entrega al piloto información de rumbo y guiado.",
+      "src": [
+        "f16net_ab",
+        "f16net_40",
+        "f16net_50",
+        "af"
+      ]
+    },
+    "avionics": {
+      "title": "Aviónica y guerra electrónica",
+      "text": "Los equipos del F-16 se comunican por un bus de datos digital 1553B y una computadora de misión modular. Alrededor de ella trabajan radios UHF y VHF, receptores de alerta radar como el ALR-69 o el ALR-56M y el dispensador de señuelos ALE-47. La flota estadounidense añadió el enlace de datos Link 16. El Block 70/72 concentra armamento y aviónica en una computadora nueva, con alerta radar digital integrada.",
+      "src": [
+        "aerospaceweb",
+        "f16net_50",
+        "asf_f16",
+        "lm_card"
+      ]
+    },
+    "engine": {
+      "title": "Motor",
+      "text": "Un único turbofán con poscombustión impulsa al F-16. El F-16A usó el F100-PW-200, de 106,0 kN. Desde el Block 30/32 conviven dos familias: General Electric F110 en los bloques terminados en 0 y Pratt & Whitney F100 en los terminados en 2. El F110-GE-129 pertenece a la clase de 29 000 libras, unos 129,0 kN. GE Aerospace indica que ha entregado más de 3 800 motores F110 para distintos aviones.",
+      "src": [
+        "nmusaf_a",
+        "wiki_var",
+        "ge"
+      ],
+      "notes": "Cada cifra se refiere solo al motor citado y con poscombustión."
+    },
+    "hud": {
+      "title": "Visor frontal (HUD)",
+      "text": "El visor frontal proyecta datos de vuelo y de puntería sobre un cristal situado delante del piloto, que así no necesita bajar la vista. Los F-16A/B llevaban un modelo de GEC Marconi. El F-16C lo cambió por uno de gran ángulo y el Block 40/42 usó una versión holográfica capaz de mostrar la imagen infrarroja de la barquilla LANTIRN, clave para volar bajo durante la noche.",
+      "src": [
+        "f16net_ab",
+        "f16net_25",
+        "f16net_40"
+      ]
+    },
+    "mfd": {
+      "title": "Pantallas multifunción",
+      "text": "El F-16C introdujo dos pantallas multifunción a los lados del panel. De forma habitual, la izquierda muestra radar o mapa y la derecha, sistemas, armamento y navegación, aunque el piloto puede elegir otras páginas. Los tubos monocromos originales dieron paso a pantallas de color en versiones posteriores. El Block 70/72 añade una tercera pantalla central de 6 por 8 pulgadas con mapa móvil e imágenes de alta resolución.",
+      "src": [
+        "f16net_25",
+        "wiki_f16",
+        "lm_card"
+      ]
+    },
+    "hotas": {
+      "title": "HOTAS: manos en gases y palanca",
+      "text": "El concepto HOTAS reúne en la palanca lateral y en la palanca de gases los interruptores que más se usan en combate. El piloto puede manejar radar, armamento y comunicaciones sin soltar los mandos ni buscar botones en el panel. La idea resulta especialmente útil en un avión que alcanza 9 g, cuando levantar un brazo exige un gran esfuerzo. Después se volvió habitual en los cazas modernos.",
+      "src": [
+        "codeone",
+        "wiki_f16"
+      ]
+    },
+    "sidestick": {
+      "title": "Palanca lateral",
+      "text": "La palanca de mando se encuentra en la consola derecha, junto a un apoyabrazos, y no entre las piernas. Mide la fuerza de la mano más que el desplazamiento. Al principio era totalmente rígida; a los pilotos les costaba dosificar el mando y se le dio un pequeño recorrido. Las fuentes consultadas no coinciden en la medida exacta de ese juego, que ronda unos pocos milímetros.",
+      "src": [
+        "globalsec",
+        "wiki_f16",
+        "migflug"
+      ],
+      "notes": "Recorrido: entre unos 3 mm y unos 6 mm según la fuente."
+    },
+    "seat_acesii": {
+      "title": "Asiento eyectable ACES II",
+      "text": "El asiento ACES II está reclinado 30 grados, frente a los 13 habituales de su época, para ayudar a tolerar las cargas altas. Es de tipo cero-cero: puede salvar al piloto con el avión detenido en tierra. Su envolvente publicada llega a 600 nudos y 50 000 pies. En el F-16, la cubierta completa sale despedida antes que el asiento. El Block 70/72 emplea en cambio un Martin-Baker US18E.",
+      "src": [
+        "af",
+        "wiki_aces",
+        "wiki_f16",
+        "lm"
+      ]
+    },
+    "icp_ded": {
+      "title": "Panel ICP y pantalla DED",
+      "text": "Bajo el visor frontal hay un teclado compacto, el ICP, con el que se introducen frecuencias, puntos de ruta y otros datos. La respuesta aparece en la DED, una pequeña pantalla de texto situada a la derecha del panel. Ambos forman, con el visor, los llamados controles frontales, que llegaron con el F-16C y evitan que el piloto tenga que inclinarse para manejar equipos en las consolas laterales.",
+      "src": [
+        "hoggit",
+        "f16net_25"
+      ],
+      "notes": "La descripción del ICP/DED procede de una guía de simulación comunitaria, fuente de autoridad baja; F-16.net confirma los controles frontales del Block 25."
+    },
+    "hmcs": {
+      "title": "Mira integrada en el casco",
+      "text": "El sistema JHMCS proyecta información en la visera del casco y permite apuntar sensores o misiles con solo mirar al blanco, incluso fuera del campo del visor frontal. Se incorporó en los F-16 desde el Block 40 en adelante. Parte de la flota estadounidense usa también el sistema Scorpion, en color. Para el Block 70/72, Lockheed Martin ofrece un visor de casco en color apto para uso nocturno.",
+      "src": [
+        "wiki_f16",
+        "asf_f16",
+        "lm"
+      ]
+    },
+    "canopy": {
+      "title": "Cubierta de burbuja",
+      "text": "La cubierta de policarbonato, de una sola pieza en su parte delantera, carece de arco frontal que interrumpa la vista. Ofrece visión completa sobre el horizonte, 15 grados hacia abajo por encima de la nariz y 40 grados a los costados. A cambio, el material debe ser grueso para resistir el choque con aves. Por ese grosor, en una emergencia se expulsa la cubierta entera en lugar de atravesarla.",
+      "src": [
+        "codeone",
+        "wiki_f16",
+        "fas"
+      ]
+    }
+  },
+  "airframe": {
+    "radome": {
+      "title": "Radomo",
+      "text": "La nariz es un cono que protege la antena del radar y deja pasar sus ondas. Se agrandó respecto al YF-16 para alojar el APG-66. Los F-16 Block 1 lo llevaban negro; desde el Block 5 se pintó de gris porque el contraste delataba al avión.",
+      "src": [
+        "f16net_yf16",
+        "f16net_ab"
+      ]
+    },
+    "intake": {
+      "title": "Toma de aire",
+      "text": "La entrada ventral tiene geometría fija, sin rampas móviles, y basta para llegar a Mach 2. El fuselaje la protege: con 20 grados de ángulo de ataque, el flujo le llega a unos 10 grados. Su boca es más ancha en los aviones con motor F110 desde el Block 30D.",
+      "src": [
+        "codeone",
+        "f16net_lwf",
+        "f16net_30"
+      ]
+    },
+    "strakes_lerx": {
+      "title": "Extensiones del borde de ataque",
+      "text": "Las aletas afiladas que unen el ala con los costados de la nariz generan torbellinos a gran ángulo de ataque. Ese flujo recorre la parte superior del ala, retrasa la pérdida y añade sustentación, además de mejorar la estabilidad direccional en maniobra.",
+      "src": [
+        "codeone",
+        "wiki_f16",
+        "globalsec"
+      ]
+    },
+    "wing_blended_body": {
+      "title": "Ala fundida con el fuselaje",
+      "text": "El ala se engrosa poco a poco hasta confundirse con el fuselaje. La solución ahorró unos 113 kg de estructura, aporta sustentación y crea volumen para combustible. El ala mide 27,87 m² en los aviones de serie y tiene 40 grados de flecha en el borde de ataque.",
+      "src": [
+        "codeone",
+        "f16net_ab"
+      ]
+    },
+    "leading_edge_flaps": {
+      "title": "Flaps de borde de ataque",
+      "text": "Ocupan el borde delantero del ala y se mueven solos según el número de Mach y el ángulo de ataque, de modo que cambian la curvatura en plena maniobra. En vuelo supersónico suben dos grados para reducir resistencia; con el tren abajo quedan en posición fija.",
+      "src": [
+        "codeone"
+      ]
+    },
+    "flaperons": {
+      "title": "Flaperones",
+      "text": "Las superficies del borde de salida cumplen dos tareas: bajan juntas como flaps en despegue y aterrizaje, y se mueven en sentidos opuestos como alerones para girar. En el diseño original, las piezas izquierda y derecha eran intercambiables, lo que simplificaba los repuestos.",
+      "src": [
+        "globalsec",
+        "f16net_lwf"
+      ]
+    },
+    "stabilators": {
+      "title": "Estabilizadores",
+      "text": "Las dos superficies horizontales de cola giran completas para controlar el cabeceo. Tienen un ligero diedro negativo. El Block 15 las agrandó para mejorar la estabilidad tras añadir dos estaciones en la toma de aire. Las fuentes difieren en el aumento: 25 % según Wikipedia y 30 % según F-16.net.",
+      "src": [
+        "globalsec",
+        "f16net_ab",
+        "wiki_f16"
+      ]
+    },
+    "vertical_tail": {
+      "title": "Deriva y timón",
+      "text": "Una sola deriva con timón móvil fue la opción de menor peso y resistencia con buena estabilidad direccional. Desde el F-16C, su base se ensancha en una «isla» triangular. El carenado situado bajo el timón puede alojar equipos de guerra electrónica o un paracaídas de frenado.",
+      "src": [
+        "codeone",
+        "f16net_25",
+        "wiki_f16"
+      ]
+    },
+    "ventral_fins": {
+      "title": "Aletas ventrales",
+      "text": "Dos aletas fijas cuelgan bajo la parte trasera del fuselaje, detrás del borde de salida del ala. No son móviles: a diferencia de los estabilizadores, no intervienen en el mando. Se fabrican con núcleo de panal de aluminio y su tamaño aumentó al pasar del YF-16 al F-16A de serie.",
+      "src": [
+        "wiki_f16",
+        "aerospaceweb"
+      ]
+    },
+    "airbrakes": {
+      "title": "Aerofrenos",
+      "text": "Van en el extremo trasero del carenado que une ala y fuselaje, uno a cada lado de la tobera y por delante de los estabilizadores. Cada uno se abre en dos mitades, hacia arriba y hacia abajo, con un recorrido publicado de 60 grados.",
+      "src": [
+        "wiki_f16",
+        "aerospaceweb"
+      ]
+    },
+    "nozzle": {
+      "title": "Tobera",
+      "text": "La tobera de sección variable se abre o se cierra según el régimen del motor. Tuvo un papel en el despegue accidental de 1974: por un cableado incorrecto se cerró al aligerarse las ruedas y duplicó, en la práctica, el empuje al ralentí. En los F100-PW-229, los pétalos exteriores pueden ser de material compuesto negro.",
+      "src": [
+        "av_yf2",
+        "flight50",
+        "wiki_f16"
+      ],
+      "notes": "El dato de los pétalos del PW-229 procede de un resumen de búsqueda sobre el F100 y no se leyó en la página original."
+    },
+    "main_gear": {
+      "title": "Tren principal",
+      "text": "Cada pata lleva una sola rueda y se guarda en el fuselaje, porque el ala es demasiado delgada para alojarla. La vía mide 2,37 m. En el Block 40/42 se reforzó para soportar más peso, con compuertas abultadas que dejan sitio a ruedas mayores.",
+      "src": [
+        "f16net_lwf",
+        "aerospaceweb",
+        "f16net_40"
+      ],
+      "notes": "No se verificó con fuente el sentido exacto de retracción del tren principal."
+    },
+    "nose_gear": {
+      "title": "Tren delantero",
+      "text": "La pata delantera, de una sola rueda orientable, se despliega poco detrás del labio de la toma de aire y se pliega hacia atrás. Esa ubicación reduce el riesgo de que la rueda lance objetos al motor. Los Block 40/42 llevan las luces de aterrizaje en su compuerta.",
+      "src": [
+        "wiki_f16",
+        "codeone",
+        "f16net_40"
+      ],
+      "notes": "El giro de 90 grados de la rueda al guardarse no se pudo confirmar con una fuente."
+    },
+    "canopy": {
+      "title": "Cubierta",
+      "text": "La burbuja transparente es de policarbonato y no tiene marco delantero. El piloto se sienta alto, con 40 grados de visión hacia abajo por los costados. En los biplazas se alarga para cubrir ambos puestos sin aumentar la longitud total del avión.",
+      "src": [
+        "codeone",
+        "wiki_f16",
+        "af"
+      ]
+    },
+    "gun_m61": {
+      "title": "Cañón M61A1",
+      "text": "El cañón rotativo de seis tubos y 20 mm va dentro del fuselaje, a la izquierda de la cabina, junto a la raíz del ala. Su cadencia típica es de 6 000 disparos por minuto. La USAF publica 500 proyectiles; otras fuentes citan 511.",
+      "src": [
+        "af",
+        "wiki_f16",
+        "wiki_m61",
+        "aerospaceweb"
+      ]
+    },
+    "wingtip_rails": {
+      "title": "Lanzadores de punta de ala",
+      "text": "Cada extremo del ala termina en un riel para un misil aire-aire. Al principio llevaban el AIM-9 Sidewinder; los aviones estadounidenses suelen montar allí el AIM-120, cuyo peso ayuda a reducir la vibración del ala. Con los lanzadores, la envergadura ronda los 10 metros.",
+      "src": [
+        "wiki_f16",
+        "f16net_ab"
+      ]
+    },
+    "tailhook": {
+      "title": "Gancho de frenado",
+      "text": "Bajo el fuselaje trasero hay un gancho para emergencias en tierra, como fallos de frenos o de dirección. El piloto lo baja antes de tocar tierra y atrapa un cable tendido en la pista, conectado a un sistema de frenado que detiene el avión.",
+      "src": [
+        "wiki_f16",
+        "dvb_arrest"
+      ]
+    },
+    "refuel_receptacle": {
+      "title": "Receptáculo de reabastecimiento",
+      "text": "Está en el lomo, detrás de la cubierta, sobre la línea central. Recibe la pértiga rígida que maneja un operador desde el avión cisterna, método habitual de la Fuerza Aérea de Estados Unidos. El piloto mantiene la posición debajo mientras se transfiere el combustible.",
+      "src": [
+        "wiki_f16",
+        "aerospaceweb"
+      ]
+    },
+    "pitot": {
+      "title": "Sonda pitot y datos de aire",
+      "text": "La sonda de la punta de la nariz mide presión total y estática. Una segunda sonda lateral aporta otra lectura, y dos sensores cónicos, uno por costado, miden el ángulo de ataque. Esa redundancia es vital porque la computadora de vuelo depende de estos datos.",
+      "src": [
+        "dcs_airdata"
+      ],
+      "notes": "Única fuente hallada: un foro que cita el manual de vuelo. Autoridad baja; conviene confirmarlo."
+    }
+  },
+  "history": [
+    {
+      "id": "lwf",
+      "date": "1972-01",
+      "year": 1972,
+      "title": "Un caza pequeño contra la corriente",
+      "text": "A fines de los años sesenta, un grupo conocido como la «Fighter Mafia», con John Boyd, Pierre Sprey y Everest Riccioni entre sus voces, defendió un caza ligero, barato y muy maniobrable frente a la tendencia a aviones cada vez más grandes. En enero de 1972 la Fuerza Aérea de Estados Unidos pidió propuestas para el programa Lightweight Fighter, con un peso cercano a 20 000 libras y un precio objetivo de tres millones de dólares por avión. General Dynamics, con Harry Hillaker al frente del diseño, y Northrop recibieron contratos para construir prototipos en abril.",
+      "src": [
+        "codeone",
+        "asf_lwf",
+        "f16net_lwf",
+        "wiki_mafia"
+      ]
+    },
+    {
+      "id": "first_flight",
+      "date": "1974-01-20",
+      "year": 1974,
+      "title": "Un primer vuelo que nadie había programado",
+      "text": "El 20 de enero de 1974, Phil Oestricher hacía un rodaje rápido con el primer YF-16 en la base Edwards. El avión empezó a oscilar de lado a lado y rozó la pista con el estabilizador derecho. Oestricher decidió que lo más seguro era despegar. Dio una vuelta amplia y aterrizó seis minutos después. Había demasiada sensibilidad en el mando lateral y un error en el cableado de la tobera. El vuelo oficial llegó el 2 de febrero y duró noventa minutos.",
+      "src": [
+        "aflcmc",
+        "av_yf2",
+        "flight50",
+        "lm_demo50"
+      ],
+      "notes": "F-16.net fecha el vuelo accidental el 21 de enero; la USAF y Lockheed Martin indican el 20."
+    },
+    {
+      "id": "yf17",
+      "date": "1975-01-13",
+      "year": 1975,
+      "title": "Victoria sobre el YF-17",
+      "text": "Durante 1974 los prototipos de General Dynamics y Northrop volaron cientos de misiones de evaluación. El 13 de enero de 1975, el secretario de la Fuerza Aérea, John McLucas, anunció al YF-16 como ganador. Pesaron su menor costo de operación, su mayor alcance, su maniobrabilidad y el uso del motor F100, común con el F-15. El primer contrato cubría quince aviones de desarrollo, cifra que luego bajó a ocho. El diseño creció: más ala, fuselaje más largo y una nariz capaz de alojar un radar.",
+      "src": [
+        "f16net_yf16",
+        "codeone",
+        "wiki_f16"
+      ]
+    },
+    {
+      "id": "europe",
+      "date": "1975-06-07",
+      "year": 1975,
+      "title": "El pedido europeo",
+      "text": "El 7 de junio de 1975, Bélgica, Dinamarca, Noruega y Países Bajos eligieron el F-16 para renovar sus flotas. El acuerdo inicial cubría 348 aviones y repartía la fabricación entre los socios. Se abrieron líneas de montaje en Bélgica y Países Bajos en 1978, y el primer F-16 armado en Europa voló el 11 de diciembre de ese año. El programa dejó de ser solo estadounidense antes de que el avión entrara en servicio, y ese modelo de cooperación marcó su éxito de exportación.",
+      "src": [
+        "f16net_yf16",
+        "af"
+      ]
+    },
+    {
+      "id": "service",
+      "date": "1979-01",
+      "year": 1979,
+      "title": "Hill recibe los primeros aviones",
+      "text": "En enero de 1979, el Ala de Caza Táctica 388 de la base Hill, en Utah, recibió el primer F-16A operativo y comenzó a dejar atrás el F-4. La unidad formó a los primeros instructores mientras aprendía a sacar partido del nuevo caza. La capacidad operativa inicial se declaró en octubre de 1980. Pocos meses antes, en julio, se había adoptado el nombre oficial Fighting Falcon, aunque los pilotos ya preferían llamarlo Viper. El apodo sobrevivió y hoy es el más usado en la comunidad.",
+      "src": [
+        "af",
+        "wiki_388",
+        "asf_f16",
+        "f16net_yf16",
+        "aflcmc"
+      ]
+    },
+    {
+      "id": "combat",
+      "date": "1981 / 1991",
+      "year": 1981,
+      "title": "El avión en la guerra",
+      "text": "El F-16 entró en combate con Israel. El 7 de junio de 1981, ocho F-16A escoltados por F-15 atacaron el reactor iraquí Osirak; el Consejo de Seguridad de la ONU condenó la operación en su Resolución 487. Diez años después, en la guerra del Golfo de 1991, 249 F-16 estadounidenses volaron 13 340 salidas, más que cualquier otro avión de la coalición. Atacaron aeródromos, industria militar y emplazamientos de misiles Scud, y también hubo aviones perdidos. Son hechos de guerra, con costos humanos en todos los bandos.",
+      "src": [
+        "wiki_opera",
+        "wiki_hist",
+        "af"
+      ]
+    },
+    {
+      "id": "msip",
+      "date": "1984-06-19",
+      "year": 1984,
+      "title": "F-16C/D: crecer por etapas",
+      "text": "El programa de mejoras escalonadas MSIP permitió modernizar el avión sin rediseñarlo. Los F-16A/B fabricados desde noviembre de 1981 ya incluían previsiones para crecer. El primer F-16C, un Block 25, voló el 19 de junio de 1984 con radar APG-68, pantallas multifunción y un visor frontal más amplio. Después llegaron la elección de motor en el Block 30/32, el ataque nocturno en el Block 40/42 y la supresión de defensas en el Block 50/52. El caza diurno ligero se había convertido en un avión polivalente.",
+      "src": [
+        "f16net_25",
+        "af",
+        "wiki_var",
+        "asf_f16"
+      ]
+    },
+    {
+      "id": "thunderbirds",
+      "date": "1983",
+      "year": 1983,
+      "title": "Los Thunderbirds cambian de avión",
+      "text": "En enero de 1982, cuatro pilotos de los Thunderbirds murieron durante un entrenamiento con aviones T-38, tragedia recordada como el accidente del diamante. El equipo no hizo exhibiciones esa temporada y se preparó para volar el F-16A, con el que volvió al público en 1983. En 1992 pasó al F-16C y desde 2009 usa el Block 52. Los aviones cambian el cañón por un generador de humo y llevan pintura brillante roja, blanca y azul. Más de cuatro décadas después, el F-16 sigue siendo su montura.",
+      "src": [
+        "wiki_tb",
+        "nmusaf_a"
+      ]
+    },
+    {
+      "id": "research",
+      "date": "1982-2024",
+      "year": 1982,
+      "title": "Laboratorios con alas",
+      "text": "El F-16 también sirvió a la ciencia. El AFTI, con dos aletas bajo la toma de aire, voló en 1982 y probó mandos digitales, órdenes por voz y avisos contra el choque con el terreno. El F-16XL, de gran ala en doble delta, perdió ante el F-15E y terminó en la NASA, que lo usó para estudiar flujo laminar supersónico. El NF-16D VISTA, hoy X-62A, simula otros aviones. En mayo de 2024 llevó a bordo al secretario Frank Kendall mientras lo pilotaban agentes de inteligencia artificial.",
+      "src": [
+        "f16net_afti",
+        "nasa_afti",
+        "f16net_xl",
+        "nasa_xl",
+        "wiki_x62",
+        "dvids_kendall"
+      ]
+    },
+    {
+      "id": "greenville",
+      "date": "2023-01-24",
+      "year": 2023,
+      "title": "De Fort Worth a Greenville",
+      "text": "Durante más de cuatro décadas, la planta de Fort Worth, en Texas, fue el hogar del F-16. El último avión fabricado allí se entregó a Irak el 14 de noviembre de 2017. Lockheed Martin trasladó la línea a Greenville, en Carolina del Sur, donde el primer Block 70 voló el 24 de enero de 2023 con destino a Baréin. Esta versión combina radar AESA, depósitos conformados y una estructura para 12 000 horas. En noviembre de 2026, la empresa informaba 50 entregas y 110 aviones pendientes.",
+      "src": [
+        "wiki_f16",
+        "lm_b70",
+        "lm_card",
+        "lm_fast"
+      ]
+    },
+    {
+      "id": "future",
+      "date": "2017-2060",
+      "year": 2026,
+      "title": "Un veterano con futuro",
+      "text": "En 2017 la Fuerza Aérea de Estados Unidos autorizó extender la vida de sus F-16 de 8 000 a 12 000 horas equivalentes, con refuerzos estructurales para los Block 40 a 52. En 2022 anunció además 22 modificaciones para 608 aviones, entre ellas el radar APG-83, nueva guerra electrónica y otra computadora de misión. El servicio prevé operarlos hasta la década de 2040 o más allá, y Lockheed Martin habla de 2060 para la flota mundial. Cincuenta años después de su vuelo accidental, el Viper todavía recibe pedidos nuevos.",
+      "src": [
+        "lm_slep",
+        "twz608",
+        "asf_f16",
+        "lm",
+        "lm_peru"
+      ],
+      "notes": "El SLEP se anunció para hasta 300 aviones Block 40-52 y hoy la revista Air & Space Forces habla de unas 450 células."
+    }
+  ],
+  "milestones": [
+    {
+      "date": "1972-04-13",
+      "text": "General Dynamics recibe el contrato para construir dos prototipos YF-16.",
+      "src": "codeone"
+    },
+    {
+      "date": "1973-12-13",
+      "text": "El primer YF-16 se presenta en Fort Worth.",
+      "src": "codeone"
+    },
+    {
+      "date": "1974-01-20",
+      "text": "Phil Oestricher despega sin haberlo previsto durante un rodaje rápido.",
+      "src": "aflcmc"
+    },
+    {
+      "date": "1974-02-02",
+      "text": "Primer vuelo oficial del YF-16, de noventa minutos.",
+      "src": "aflcmc"
+    },
+    {
+      "date": "1974-05-09",
+      "text": "Vuela el segundo prototipo, con Neil Anderson a los mandos.",
+      "src": "av_yf2"
+    },
+    {
+      "date": "1975-01-13",
+      "text": "El YF-16 gana la competencia frente al YF-17.",
+      "src": "f16net_yf16"
+    },
+    {
+      "date": "1975-06-07",
+      "text": "Cuatro países europeos eligen el F-16.",
+      "src": "f16net_yf16"
+    },
+    {
+      "date": "1976-12-08",
+      "text": "Primer vuelo de un F-16A de desarrollo.",
+      "src": "asf_f16"
+    },
+    {
+      "date": "1977-08-08",
+      "text": "Primer vuelo del biplaza F-16B.",
+      "src": "asf_f16"
+    },
+    {
+      "date": "1979-01",
+      "text": "El Ala 388 de Hill recibe el primer F-16A operativo.",
+      "src": "af"
+    },
+    {
+      "date": "1980-07",
+      "text": "Se adopta el nombre Fighting Falcon.",
+      "src": "f16net_yf16"
+    },
+    {
+      "date": "1983",
+      "text": "Los Thunderbirds vuelven a las exhibiciones con el F-16A.",
+      "src": "wiki_tb"
+    },
+    {
+      "date": "1984-06-19",
+      "text": "Vuela el primer F-16C, un Block 25.",
+      "src": "f16net_25"
+    },
+    {
+      "date": "1991-10-31",
+      "text": "Sale de fábrica el primer Block 50/52.",
+      "src": "f16net_50"
+    },
+    {
+      "date": "1992-12-27",
+      "text": "Primer derribo aire-aire de un F-16 estadounidense, sobre el sur de Irak.",
+      "src": "asf_f16"
+    },
+    {
+      "date": "2015-10-21",
+      "text": "Primer vuelo del F-16V con radar AESA.",
+      "src": "wiki_f16"
+    },
+    {
+      "date": "2023-01-24",
+      "text": "Vuela en Greenville el primer F-16 Block 70.",
+      "src": "lm_b70"
+    },
+    {
+      "date": "2024-05-02",
+      "text": "El secretario Frank Kendall vuela en el X-62A controlado por inteligencia artificial.",
+      "src": "dvids_kendall"
+    }
+  ],
+  "operators": [
+    {
+      "iso3": "USA",
+      "country": "Estados Unidos",
+      "status": "current",
+      "since": 1979,
+      "variants": "F-16C/D (A/B retirados)",
+      "note": "Mayor operador: recibió más de 2 200 aviones. La flota de la USAF rondaba 900 en enero de 2024. La Armada también usa F-16 como adversarios.",
+      "src": [
+        "af",
+        "wiki_ops",
+        "asf_flash50"
+      ]
+    },
+    {
+      "iso3": "BEL",
+      "country": "Bélgica",
+      "status": "current",
+      "since": 1979,
+      "variants": "F-16AM/BM",
+      "note": "Compró 160 F-16A/B. En reemplazo por el F-35A; cede aviones a Ucrania por etapas, con una transferencia de ocho notificada en noviembre de 2026.",
+      "src": [
+        "wiki_ops",
+        "f16net_u_bel",
+        "ar_bel"
+      ]
+    },
+    {
+      "iso3": "DNK",
+      "country": "Dinamarca",
+      "status": "former",
+      "since": 1980,
+      "variants": "F-16AM/BM",
+      "note": "Retiró el tipo el 18 de enero de 2026. Destinó 19 aviones a Ucrania y 24 a Argentina.",
+      "src": [
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "NLD",
+      "country": "Países Bajos",
+      "status": "former",
+      "since": 1979,
+      "variants": "F-16AM/BM",
+      "note": "Recibió 213. Retirado el 27 de septiembre de 2024; 24 pasaron a Ucrania y 18 al centro de formación en Rumania.",
+      "src": [
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "NOR",
+      "country": "Noruega",
+      "status": "former",
+      "since": 1980,
+      "variants": "F-16AM/BM",
+      "note": "Recibió 74. Retirado el 6 de enero de 2022; 32 aviones se vendieron a Rumania.",
+      "src": [
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "ISR",
+      "country": "Israel",
+      "status": "current",
+      "since": 1980,
+      "variants": "F-16C/D «Barak», F-16I «Sufa»",
+      "note": "Los F-16A/B «Netz» se retiraron en 2015 y los Barak I monoplaza en julio de 2024. Recibió 102 F-16I.",
+      "src": [
+        "wiki_ops",
+        "wiki_hist"
+      ]
+    },
+    {
+      "iso3": "EGY",
+      "country": "Egipto",
+      "status": "current",
+      "since": 1982,
+      "variants": "F-16A/B Block 15; F-16C/D Block 32, 40 y 52",
+      "note": "Primeros aviones llegados en marzo de 1982. Alrededor de 220 adquiridos en varios lotes.",
+      "src": [
+        "f16net_u_egy",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "PAK",
+      "country": "Pakistán",
+      "status": "current",
+      "since": 1983,
+      "variants": "F-16A/B (modernizados), F-16C/D Block 52",
+      "note": "Primer avión en Sargodha el 15 de enero de 1983. Sumó 18 Block 52 y 13 aviones usados de Jordania.",
+      "src": [
+        "f16net_u_pak",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "VEN",
+      "country": "Venezuela",
+      "status": "current",
+      "since": 1983,
+      "variants": "F-16A/B Block 15",
+      "note": "Recibió 24. Quedan muy pocos operativos (FlightGlobal contaba 4) y el inventario posterior a los sucesos de enero de 2026 no está verificado.",
+      "src": [
+        "wiki_ops",
+        "agn_ven"
+      ]
+    },
+    {
+      "iso3": "KOR",
+      "country": "Corea del Sur",
+      "status": "current",
+      "since": 1986,
+      "variants": "F-16C/D Block 32, KF-16C/D Block 52",
+      "note": "Primer usuario extranjero del F-16C/D. Fabricó bajo licencia la mayoría de sus KF-16. El año corresponde al inicio de entregas del primer lote (1986-1992).",
+      "src": [
+        "f16net_u_kor",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "TUR",
+      "country": "Turquía",
+      "status": "current",
+      "since": 1987,
+      "variants": "F-16C/D Block 30, 40, 50 y 50+",
+      "note": "270 aviones, casi todos montados en Turquía. La compra de 40 Block 70 fue aprobada en enero de 2024; sin contrato de producción firme conocido a junio de 2026.",
+      "src": [
+        "f16net_u_tur",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "SGP",
+      "country": "Singapur",
+      "status": "current",
+      "since": 1988,
+      "variants": "F-16C/D Block 52",
+      "note": "Primer avión recibido en febrero de 1988 en Estados Unidos; llegaron a Singapur en 1990. Los F-16A/B se cedieron a Tailandia.",
+      "src": [
+        "f16net_u_sgp",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "THA",
+      "country": "Tailandia",
+      "status": "current",
+      "since": 1988,
+      "variants": "F-16A/B Block 15 OCU y ADF",
+      "note": "Pedido inicial de diciembre de 1987; después sumó aviones ADF usados y ejemplares de Singapur.",
+      "src": [
+        "f16net_u_tha",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "GRC",
+      "country": "Grecia",
+      "status": "current",
+      "since": 1989,
+      "variants": "F-16C/D Block 30, 50, 52+ y 52+ Advanced; F-16V",
+      "note": "Compró 170. Moderniza parte de la flota al estándar Viper. Algunas fuentes sitúan las primeras entregas en 1988.",
+      "src": [
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "IDN",
+      "country": "Indonesia",
+      "status": "current",
+      "since": 1989,
+      "variants": "F-16A/B; F-16C/D Block 25 modernizados",
+      "note": "12 aviones nuevos desde diciembre de 1989 y 24 F-16C/D usados y renovados.",
+      "src": [
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "BHR",
+      "country": "Baréin",
+      "status": "current",
+      "since": 1990,
+      "variants": "F-16C/D Block 40; Block 70",
+      "note": "Encargados en 1987 y llegados antes de la guerra del Golfo de 1991: el año 1990 es aproximado. Primer cliente del Block 70 nuevo, con 16.",
+      "src": [
+        "wiki_ops",
+        "lm_b70"
+      ]
+    },
+    {
+      "iso3": "PRT",
+      "country": "Portugal",
+      "status": "current",
+      "since": 1994,
+      "variants": "F-16AM/BM",
+      "note": "Primeras entregas en 1994. Vendió aviones a Rumania.",
+      "src": [
+        "f16net_u_prt",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "TWN",
+      "country": "Taiwán",
+      "status": "current",
+      "since": 1997,
+      "variants": "F-16A/B Block 20 (F-16V); Block 70",
+      "note": "150 Block 20 modernizados a F-16V. De los 66 Block 70 pedidos, los dos primeros llegaron el 2 de octubre de 2026 y ocho se habían entregado al 18 de diciembre.",
+      "src": [
+        "wiki_ops",
+        "focus_twn"
+      ]
+    },
+    {
+      "iso3": "JOR",
+      "country": "Jordania",
+      "status": "current",
+      "since": 1997,
+      "variants": "F-16A/B ADF, F-16AM/BM",
+      "note": "Primeros aviones cedidos en 1997. Tiene 12 Block 70 encargados.",
+      "src": [
+        "wiki_ops",
+        "lm_b70"
+      ]
+    },
+    {
+      "iso3": "ITA",
+      "country": "Italia",
+      "status": "former",
+      "since": 2003,
+      "variants": "F-16A/B ADF (arrendados)",
+      "note": "Arrendó 34 como solución temporal hasta contar con el Eurofighter. Los retiró en mayo de 2012.",
+      "src": [
+        "f16net_u_ita",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "ARE",
+      "country": "Emiratos Árabes Unidos",
+      "status": "current",
+      "since": 2004,
+      "variants": "F-16E/F Block 60",
+      "note": "Único usuario del Block 60, con radar APG-80. El año corresponde al inicio de entregas previsto por F-16.net.",
+      "src": [
+        "f16net_u_are",
+        "aerospaceweb"
+      ]
+    },
+    {
+      "iso3": "OMN",
+      "country": "Omán",
+      "status": "current",
+      "since": 2005,
+      "variants": "F-16C/D Block 50",
+      "note": "Primer avión aceptado en 2005. Dos pedidos de 12 aviones.",
+      "src": [
+        "f16net_u_omn",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "POL",
+      "country": "Polonia",
+      "status": "current",
+      "since": 2006,
+      "variants": "F-16C/D Block 52+ «Jastrząb»",
+      "note": "Compró 48. Perdió uno en agosto de 2025.",
+      "src": [
+        "wiki_ops",
+        "wiki_var"
+      ]
+    },
+    {
+      "iso3": "CHL",
+      "country": "Chile",
+      "status": "current",
+      "since": 2006,
+      "variants": "F-16C/D Block 50; F-16AM/BM",
+      "note": "10 nuevos desde enero de 2006 y 36 ex neerlandeses.",
+      "src": [
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "MAR",
+      "country": "Marruecos",
+      "status": "current",
+      "since": 2011,
+      "variants": "F-16C/D Block 52+; Block 72 encargado",
+      "note": "Compró 24. De sus 25 Block 72, el primero voló el 6 de octubre de 2026.",
+      "src": [
+        "wiki_ops",
+        "lm_fast"
+      ]
+    },
+    {
+      "iso3": "IRQ",
+      "country": "Irak",
+      "status": "current",
+      "since": 2014,
+      "variants": "F-16C/D Block 52 (F-16IQ)",
+      "note": "36 aviones; el primero se entregó en junio de 2014 y llegaron al país en julio de 2015.",
+      "src": [
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "ROU",
+      "country": "Rumania",
+      "status": "current",
+      "since": 2016,
+      "variants": "F-16AM/BM",
+      "note": "Aviones procedentes de Portugal y Noruega, más los neerlandeses del centro de formación. Participa en la policía aérea aliada.",
+      "src": [
+        "wiki_ops",
+        "lm_fast"
+      ]
+    },
+    {
+      "iso3": "SVK",
+      "country": "Eslovaquia",
+      "status": "current",
+      "since": 2024,
+      "variants": "F-16C/D Block 70",
+      "note": "14 aviones, entrega completa. Asumió su policía aérea el 28 de octubre de 2026.",
+      "src": [
+        "flight_svk",
+        "lm_fast",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "UKR",
+      "country": "Ucrania",
+      "status": "current",
+      "since": 2024,
+      "variants": "F-16AM/BM",
+      "note": "Aviones donados por Países Bajos, Dinamarca, Noruega y Bélgica desde agosto de 2024. Las estimaciones de flota (35 a 39 en septiembre de 2026) no son oficiales.",
+      "src": [
+        "wiki_ops",
+        "ar_bel"
+      ]
+    },
+    {
+      "iso3": "BGR",
+      "country": "Bulgaria",
+      "status": "current",
+      "since": 2025,
+      "variants": "F-16C/D Block 70",
+      "note": "Primer lote de ocho completo en diciembre de 2025. Otros ocho podrían retrasarse hasta 2030.",
+      "src": [
+        "flight_svk",
+        "dp_bgr"
+      ]
+    },
+    {
+      "iso3": "ARG",
+      "country": "Argentina",
+      "status": "current",
+      "since": 2025,
+      "variants": "F-16AM/BM (ex Dinamarca)",
+      "note": "24 aviones comprados. Los seis primeros llegaron en diciembre de 2025 y otros seis en septiembre de 2026.",
+      "src": [
+        "dp_arg",
+        "wiki_ops"
+      ]
+    },
+    {
+      "iso3": "PER",
+      "country": "Perú",
+      "status": "ordered",
+      "since": 2026,
+      "variants": "F-16C/D Block 70",
+      "note": "24 aviones: 12 contratados en abril de 2026 y 12 en diciembre. Sin entregas todavía; el año es el del pedido.",
+      "src": [
+        "lm_peru",
+        "lm_fast"
+      ]
+    }
+  ],
+  "production": {
+    "total_built": 4604,
+    "in_service": 2800,
+    "src": [
+      "wiki_f16",
+      "asf_flash50",
+      "lm_fast"
+    ],
+    "notes": "Total: 4 604 según Wikipedia, con cita de hacia 2018, antes del Block 70 de Greenville; Air & Space Forces Magazine dice «más de 4 600» (enero de 2024). En servicio: alrededor de 2 800 en 29 países según Lockheed Martin (noviembre de 2026). El directorio citado por Wikipedia da unos 2 102 operativos; la diferencia puede deberse al criterio de conteo. Conviene mostrar ambas cifras como aproximadas."
+  },
+  "liveries": [
+    {
+      "id": "standard_gray",
+      "title": "Gris estándar de dos y tres tonos",
+      "unit": "Fuerza Aérea de Estados Unidos",
+      "base": null,
+      "year": 1978,
+      "text": "El F-16 entró en servicio con tres grises: FS 36118 en la parte superior, FS 36270 en la nariz, la cola y los costados, y FS 36375 por debajo. La idea era confundirse con el cielo a distintas alturas. Después de la guerra del Golfo se simplificó a dos tonos, con FS 36270 en lugar del gris más claro. Desde 2020, Luke prueba un solo gris medio.",
+      "src": [
+        "gmodel",
+        "luke"
+      ],
+      "notes": "«Hill Gray» es nombre popular; en rigor pertenece a esquemas del F-4. La correspondencia FS procede de una fuente de modelismo."
+    },
+    {
+      "id": "have_glass",
+      "title": "Have Glass V",
+      "unit": "Unidades con F-16CM, entre ellas 555.º y 510.º escuadrones",
+      "base": "Aviano, Italia (ejemplos 88-0535 y 90-0709)",
+      "year": 2012,
+      "text": "Es un acabado oscuro de un solo tono, FS 36170, con partículas metálicas y propiedades de absorción de radar. Apareció en 2012 en los F-16 Block 50 y luego se extendió a otras unidades. Comparte color de base con el F-35. El 555.º y el 510.º escuadrones de Aviano mostraron sus primeros ejemplares en 2020.",
+      "src": [
+        "av_hg"
+      ],
+      "notes": "Se omiten cifras de reducción de firma radar porque las publicadas se contradicen."
+    },
+    {
+      "id": "thunderbirds",
+      "title": "Thunderbirds",
+      "unit": "Escuadrón de Demostración Aérea de la USAF",
+      "base": "Nellis, Nevada",
+      "year": 2009,
+      "text": "Rojo, blanco y azul brillantes: es una de las libreas más reconocibles del F-16. El equipo vuela este avión desde la temporada de 1983 y adoptó el Block 52 en 2009. La pintura es de poliuretano de alto brillo, muy distinta del gris mate de los aviones de combate. En lugar del cañón, cada avión lleva un sistema que genera humo blanco.",
+      "src": [
+        "wiki_tb",
+        "f16net_553"
+      ],
+      "notes": "93-0553 verificado como Block 52 del equipo; una foto lo muestra como n.º 6 en 2022, pero el número cambia con el tiempo."
+    },
+    {
+      "id": "venom",
+      "title": "Venom",
+      "unit": "F-16 Viper Demonstration Team, Ala de Caza 20",
+      "base": "Shaw, Carolina del Sur",
+      "year": 2020,
+      "text": "«Venom» fue la primera librea especial del equipo de demostración del F-16. Una serpiente de escamas negras y amarillas envuelve el fuselaje, en alusión al apodo Viper. El trabajo empezó en diciembre de 2019 y se detuvo en marzo por la pandemia. Se presentó en mayo de 2020, con Garret «Toro» Schmitz como piloto y comandante del equipo.",
+      "src": [
+        "av_venom"
+      ],
+      "notes": "Matrícula 94-0047 según un pie de imagen de The Aviationist."
+    },
+    {
+      "id": "viperdemo2024",
+      "title": "50 años del F-16",
+      "unit": "F-16 Viper Demonstration Team, Ala de Caza 20",
+      "base": "Shaw, Carolina del Sur",
+      "year": 2024,
+      "text": "Reproduce el rojo, blanco y azul del primer YF-16 para celebrar medio siglo de vuelo. Se presentó el 15 de mayo de 2024 en Edwards, donde había volado el prototipo. El Ala de Pruebas 412 ayudó a pintarlo en menos de ocho semanas, cuando lo normal son unos tres meses. En la deriva, «20th Fighter Wing» ocupa el lugar de «General Dynamics».",
+      "src": [
+        "lm_demo50",
+        "av_demo24",
+        "scramble98"
+      ],
+      "notes": "Matrícula 91-0395 según Scramble, leída solo en un resumen de búsqueda."
+    },
+    {
+      "id": "wildweasel50",
+      "title": "50 años de Wild Weasel",
+      "unit": "Ala de Caza 20 / 77.º Escuadrón de Caza",
+      "base": "Shaw, Carolina del Sur",
+      "year": 2015,
+      "text": "En 2015 se cumplieron cincuenta años de los Wild Weasel, las tripulaciones dedicadas a localizar y neutralizar radares antiaéreos. Shaw lo celebró con una cola especial: una comadreja que sujeta un rayo. Cinco integrantes de la base completaron la decoración en cinco días y se mostró el 5 de junio, durante una reunión de veteranos y tripulaciones de esa misión.",
+      "src": [
+        "sofrep",
+        "hobbym"
+      ],
+      "notes": "Hobby Master atribuye el 92-3920 al 77.º como avión insignia; otras fuentes lo describen como avión del comandante del Ala 20. SOFREP no se pudo leer completo."
+    },
+    {
+      "id": "aggressor_splinter",
+      "title": "Agresor «splinter»",
+      "unit": "64.º Escuadrón Agresor",
+      "base": "Nellis, Nevada",
+      "year": 2016,
+      "text": "El esquema «splinter» corta la silueta con polígonos de bordes rectos en lugar de manchas suaves, como algunos cazas rusos recientes. El 64.º lo presentó en Nellis el 5 de agosto de 2016. Forma parte de su misión: que los pilotos en entrenamiento vean colores parecidos a los de un posible adversario y aprendan a reconocerlo a primera vista.",
+      "src": [
+        "nellis_splinter",
+        "av_bdu"
+      ],
+      "notes": "No se verificó el splinter en el 86-0251: una hoja de calcas de 2012 lo muestra en azul «Flanker» y TWZ lo vio con marcas «926 OG» en 2019."
+    },
+    {
+      "id": "aggressor_flanker",
+      "title": "Agresor «Blue Flanker»",
+      "unit": "64.º Escuadrón Agresor",
+      "base": "Nellis, Nevada",
+      "year": 2012,
+      "text": "Este esquema de azules y grises imita el de los cazas de la familia Sukhoi Su-27, llamada «Flanker» por la OTAN. El 86-0271, un Block 32, aparece con el código «Red 71» en una hoja de calcas de 2012. El objetivo es práctico: que el rival de entrenamiento se parezca, a simple vista, al avión que representa en los ejercicios.",
+      "src": [
+        "cybermod",
+        "wiki_64"
+      ],
+      "notes": "El año es el de la referencia, no el de aplicación. La página se consultó a través de un resumen de búsqueda; la descripción de tonos es genérica."
+    },
+    {
+      "id": "aggressor_ghost",
+      "title": "Agresor «Ghost»",
+      "unit": "Ala 57 / 64.º Escuadrón Agresor",
+      "base": "Nellis, Nevada",
+      "year": 2020,
+      "text": "El diseño «Ghost» se eligió con ayuda del público en redes sociales. Lo pintó el taller de la base Hill, en Utah, con azul, negro, dos grises y detalles rojos. El trabajo exigió 18 días, frente a los 11 de un pintado normal, y doce personas repartidas en tres turnos. Nellis difundió su vuelo con el nuevo aspecto a mediados de 2020.",
+      "src": [
+        "nellis_ghost",
+        "afmc_ghost"
+      ],
+      "notes": "Año probable: los artículos oficiales parecen de junio de 2020, pero TWZ ya mencionaba un «Ghost» en julio de 2019. No se verificó el 84-1220, que figura en 2012 con otro esquema."
+    },
+    {
+      "id": "aggressor_wraith",
+      "title": "Agresor «Wraith»",
+      "unit": "64.º Escuadrón Agresor (luego también el 18.º)",
+      "base": "Nellis, Nevada; Eielson, Alaska",
+      "year": 2019,
+      "text": "Negro casi total con marcas rojas de adversario: así se presentó «Wraith» el 29 de octubre de 2019. El esquema salió de una votación en la página del general Robert Novotny, entonces comandante del Ala 57. El primer avión fue un F-16C Block 42 del 64.º escuadrón. Eielson mostró su primer ejemplar en octubre de 2022, como reflejo de amenazas más modernas en el Indo-Pacífico.",
+      "src": [
+        "av_wraith",
+        "eielson_wraith"
+      ],
+      "notes": "Sin número de serie verificado."
+    },
+    {
+      "id": "aggressor_arctic",
+      "title": "Agresor ártico",
+      "unit": "18.º Escuadrón Agresor",
+      "base": "Eielson, Alaska",
+      "year": null,
+      "text": "Blanco, negro y gris para confundirse con la nieve y la roca de Alaska. El primer F-16 de la Fuerza Aérea de Estados Unidos con este esquema lo pintó el taller de corrosión de la base Kunsan, en Corea del Sur, para la unidad de Eielson. Su destino eran los ejercicios Red Flag-Alaska, donde el escuadrón hace el papel de adversario.",
+      "src": [
+        "eielson_arctic"
+      ],
+      "notes": "Año no confirmado (hacia 2007). No se verificó el 86-0314."
+    },
+    {
+      "id": "aggressor_sea",
+      "title": "Agresor verde de inspiración SEA",
+      "unit": "18.º Escuadrón Agresor",
+      "base": "Eielson, Alaska",
+      "year": 2017,
+      "text": "En octubre de 2017 Eielson mostró un F-16C Block 30 en verdes, marrón claro y negro. Los colores recordaban el camuflaje del Sudeste Asiático usado en la guerra de Vietnam y el posterior «European One», pero con polígonos de bordes rectos. Por su parecido con la tela de los uniformes de campaña se lo apodó «BDU Splinter».",
+      "src": [
+        "av_bdu"
+      ],
+      "notes": "No se halló fuente de un camuflaje SEA auténtico ni del 86-0286 en el 18.º; se describe el esquema verificado más cercano."
+    },
+    {
+      "id": "tuskegee",
+      "title": "Cola roja de Tuskegee",
+      "unit": "100.º Escuadrón de Caza, Ala de Caza 187",
+      "base": "Montgomery, Alabama",
+      "year": 2007,
+      "text": "La cola roja honra a los aviadores de Tuskegee, los pilotos afroamericanos que en la Segunda Guerra Mundial volaron cazas con ese color. En 2007 el 160.º escuadrón pasó a llamarse 100.º para recuperar aquel linaje, y el 87-0217 voló en formación con un P-51 el 12 de septiembre. El ala despidió al F-16 en abril de 2023, antes de recibir el F-35.",
+      "src": [
+        "f16net_100",
+        "asf_tusk",
+        "187fw"
+      ],
+      "notes": "El nombre «City of Tuskegee» aparece en un F-16C de cola roja en 2005, pero no se verificó que fuera el 87-0217."
+    },
+    {
+      "id": "edwards75",
+      "title": "75 años de vuelo supersónico",
+      "unit": "416.º Escuadrón de Pruebas, Ala de Pruebas 412",
+      "base": "Edwards, California",
+      "year": 2022,
+      "text": "El 14 de octubre de 1947 el Bell X-1 superó la velocidad del sonido sobre el desierto de California. Setenta y cinco años después, Edwards decoró este F-16C para recordarlo y lo expuso en su jornada de puertas abiertas de octubre de 2022. El avión pertenece al 416.º, escuadrón que ensaya las mejoras del F-16.",
+      "src": [
+        "airfighters",
+        "airhist456"
+      ],
+      "notes": "88-0456 identificado por páginas de fotografía, leídas mediante resumen de búsqueda. Recibió otro esquema por los 50 años del F-16 en 2024."
+    },
+    {
+      "id": "heritage_av",
+      "title": "Avión insignia de homenaje de Aviano",
+      "unit": "555.º Escuadrón de Caza, Ala de Caza 31",
+      "base": "Aviano, Italia",
+      "year": null,
+      "text": "El 555.º, conocido como «Triple Nickel», lleva una banda verde en la cola y el código AV de Aviano. La unidad acreditó 39 derribos de MiG durante la guerra de Vietnam y opera en Italia desde abril de 1994. Hoy vuela el F-16CM Block 40. Este texto solo recoge esa historia, porque el esquema concreto de homenaje no pudo documentarse.",
+      "src": [
+        "wiki_555"
+      ],
+      "notes": "Sin fuente para la librea de 2023-24 ni para los números 87-0350 u 89-2009. No publicar serial ni año sin comprobar."
+    },
+    {
+      "id": "makos",
+      "title": "Makos",
+      "unit": "93.º Escuadrón de Caza, Ala de Caza 482 (Reserva)",
+      "base": "Homestead, Florida",
+      "year": null,
+      "text": "El escuadrón de reserva de Homestead se apoda Makos, por el tiburón mako. Su avión insignia convirtió el apodo en pintura: el animal recorre el F-16 de la nariz a la cola. Lo realizó el propio escuadrón de mantenimiento del ala. La unidad opera el tipo desde noviembre de 1989 y sus aviones llevan el código de cola FM.",
+      "src": [
+        "homestead",
+        "wiki_93"
+      ],
+      "notes": "Año no confirmado (hacia 2013-2016) y serial sin verificar. La página de Homestead se leyó mediante resumen."
+    },
+    {
+      "id": "swampfox911",
+      "title": "Homenaje al 11 de septiembre",
+      "unit": "157.º Escuadrón de Caza, Ala de Caza 169",
+      "base": "McEntire, Carolina del Sur",
+      "year": 2020,
+      "text": "El Grupo de Mantenimiento 169 decoró la cola del 92-3911 en memoria de las víctimas del 11 de septiembre de 2001. La elección tiene un motivo: su número termina en 911. Incluye una bandera estilizada y emblemas de los bomberos y la policía de Nueva York. Se completó en abril de 2020. Antes, el avión llevaba una cola dedicada a la misión Wild Weasel. La unidad se apoda Swamp Foxes.",
+      "src": [
+        "169fw"
+      ]
+    },
+    {
+      "id": "navy_nfws",
+      "title": "F-16N de Topgun",
+      "unit": "Escuela de Armas de Caza de la Armada (NFWS)",
+      "base": "Miramar, California",
+      "year": null,
+      "text": "La Armada de Estados Unidos compró 26 F-16N para hacer de adversarios. Eran Block 30 de toma estrecha, con motor F110, radar APG-66 y sin cañón. El 163269, equivalente al 85-1370, probó un camuflaje de polígonos inspirado en el Viggen sueco. Hoy pertenece al Museo del Aire y el Espacio de San Diego.",
+      "src": [
+        "f16net_n",
+        "sdasm",
+        "twz_f16n"
+      ],
+      "notes": "Fecha del esquema sin confirmar. El retiro del F-16N se fecha en 1994-95 o en 1998 según la fuente."
+    },
+    {
+      "id": "yf16_rwb",
+      "title": "YF-16 rojo, blanco y azul",
+      "unit": "General Dynamics / programa Lightweight Fighter",
+      "base": "Edwards, California",
+      "year": 1974,
+      "text": "Con estos colores se presentó el futuro F-16: rojo, blanco y azul, muy lejos de los grises que llevaría después en servicio. Es el aspecto del primer prototipo, el 72-1567, que despegó por accidente el 20 de enero de 1974. En 2024 el equipo de demostración lo recuperó para celebrar el medio siglo del avión.",
+      "src": [
+        "lm_demo50",
+        "av_demo24",
+        "f16net_yf16"
+      ]
+    },
+    {
+      "id": "yf16_combatgray",
+      "title": "YF-16 n.º 2",
+      "unit": "General Dynamics",
+      "base": "Fort Worth, Texas",
+      "year": 1974,
+      "text": "El segundo prototipo, 72-1568, voló por primera vez el 9 de mayo de 1974 con Neil Anderson. Estaba equipado para llevar armamento y tanques externos, y pasó por varios esquemas de pintura durante los ensayos, incluido uno de camuflaje azul y blanco. Tras años como modelo para probar antenas, el museo de aviación de Fort Worth lo restauró y lo mostró el 1 de junio de 2024.",
+      "src": [
+        "av_yf2",
+        "van_yf2",
+        "f16net_yf16"
+      ],
+      "notes": "No se verificó un esquema llamado «combat gray». Las fuentes discrepan sobre la fecha que representa la restauración (1974 o 1979)."
+    },
+    {
+      "id": "gray_1980s",
+      "title": "Grises de los ochenta en Ramstein",
+      "unit": "Ala de Caza Táctica 86",
+      "base": "Ramstein, Alemania",
+      "year": 1985,
+      "text": "En plena Guerra Fría, Ramstein cambió el F-4E por el F-16C. El primero llegó el 20 de septiembre de 1985 para el 512.º escuadrón, y el 526.º siguió en 1986. Los aviones lucían los grises de la época y el código de cola RS. Las fotografías de 1987 muestran ya aviones Block 30 en la base alemana.",
+      "src": [
+        "wiki_86",
+        "airhist86",
+        "gmodel"
+      ],
+      "notes": "Wikipedia dice Block 25; fotos de 1987 muestran Block 30 como 85-1412 y 85-1517. El tono exacto no está documentado por unidad."
+    }
+  ],
+  "squadrons": [
+    {
+      "name": "64th Aggressor Squadron",
+      "nickname": "Gomers",
+      "wing": "57th Wing",
+      "base": "Nellis, Nevada",
+      "tail_code": "WA",
+      "founded": 1940,
+      "text": "Hace de enemigo para que otros aprendan. Estudia tácticas de posibles adversarios y las reproduce en los ejercicios de Nellis. Es unidad agresora desde octubre de 1972: empezó con el T-38, siguió con el F-5E y adoptó el F-16 en 1988. Se reactivó en 2003.",
+      "src": [
+        "wiki_64"
+      ]
+    },
+    {
+      "name": "18th Fighter Interceptor Squadron",
+      "nickname": "Blue Foxes",
+      "wing": "354th Fighter Wing",
+      "base": "Eielson, Alaska",
+      "tail_code": "AK",
+      "founded": 1939,
+      "text": "Fue el 18.º Escuadrón Agresor hasta el 2 de febrero de 2024, cuando recuperó el nombre de escuadrón interceptor. Vuela F-16 Block 30 desde Alaska. En su etapa agresora, iniciada en 2007, dio vida a los adversarios de Red Flag-Alaska con esquemas de pintura muy llamativos.",
+      "src": [
+        "wiki_18",
+        "wiki_354"
+      ]
+    },
+    {
+      "name": "USAF Air Demonstration Squadron",
+      "nickname": "Thunderbirds",
+      "wing": "57th Wing",
+      "base": "Nellis, Nevada",
+      "tail_code": null,
+      "founded": 1953,
+      "text": "El equipo acrobático de la Fuerza Aérea de Estados Unidos vuela F-16 desde la temporada de 1983. Usa seis monoplazas en la exhibición y dos biplazas de apoyo. Sus Block 52 conservan casi todo el equipo original, salvo el cañón, reemplazado por el generador de humo.",
+      "src": [
+        "wiki_tb"
+      ],
+      "notes": "Sus aviones no llevan código de cola convencional."
+    },
+    {
+      "name": "77th Fighter Squadron",
+      "nickname": "Gamblers",
+      "wing": "20th Fighter Wing",
+      "base": "Shaw, Carolina del Sur",
+      "tail_code": "SW",
+      "founded": 1918,
+      "text": "Nació en febrero de 1918 y pasó por muchos aviones, entre ellos el P-38 y el P-51. Forma parte del ala de Shaw y vuela F-16 desde enero de 1994. En 2015 decoró su avión insignia por los cincuenta años de los Wild Weasel, dedicados a neutralizar radares.",
+      "src": [
+        "wiki_77",
+        "hobbym"
+      ]
+    },
+    {
+      "name": "55th Fighter Squadron",
+      "nickname": "Shooters",
+      "wing": "20th Fighter Wing",
+      "base": "Shaw, Carolina del Sur",
+      "tail_code": "SW",
+      "founded": 1917,
+      "text": "Se organizó en agosto de 1917 en Kelly Field, Texas, y también se la conoce como Fighting Fifty-Fifth. Recibió el F-16 en julio de 1997. Seis de sus pilotos recibieron la Cruz de Vuelo Distinguido por su participación en la operación Midnight Hammer.",
+      "src": [
+        "wiki_55"
+      ]
+    },
+    {
+      "name": "555th Fighter Squadron",
+      "nickname": "Triple Nickel",
+      "wing": "31st Fighter Wing",
+      "base": "Aviano, Italia",
+      "tail_code": "AV",
+      "founded": 1942,
+      "text": "El apodo alude a los tres cincos de su número. Se constituyó en noviembre de 1942. En la guerra de Vietnam se le acreditaron 39 derribos de MiG. Desde abril de 1994 tiene su sede en Aviano, al norte de Italia, donde vuela el F-16CM Block 40.",
+      "src": [
+        "wiki_555"
+      ]
+    },
+    {
+      "name": "510th Fighter Squadron",
+      "nickname": "Buzzards",
+      "wing": "31st Fighter Wing",
+      "base": "Aviano, Italia",
+      "tail_code": "AV",
+      "founded": 1943,
+      "text": "Es el otro escuadrón de F-16 de Aviano, reactivado allí en julio de 1994. En la operación Allied Force de 1999 fue el escuadrón de F-16 con más misiones de combate. Uno de sus aviones, el 90-0709, recibió en 2020 el acabado oscuro Have Glass V.",
+      "src": [
+        "wiki_510",
+        "av_hg"
+      ]
+    },
+    {
+      "name": "480th Fighter Squadron",
+      "nickname": "Warhawks",
+      "wing": "52nd Fighter Wing",
+      "base": "Spangdahlem, Alemania",
+      "tail_code": "SP",
+      "founded": 1957,
+      "text": "Es la única unidad de la Fuerza Aérea de Estados Unidos en Europa dedicada a suprimir defensas aéreas. En junio de 1993 recibió sus primeros F-16 Block 50 y se convirtió en el primer escuadrón estadounidense con esa versión. Tiene su base en Spangdahlem, al oeste de Alemania.",
+      "src": [
+        "wiki_480"
+      ],
+      "notes": "Activado el 25 de septiembre de 1957; un predecesor consolidado data de 1951."
+    }
+  ],
+  "trivia": [
+    {
+      "title": "Despegó sin permiso del calendario",
+      "text": "El primer vuelo del YF-16 fue una decisión de emergencia. Durante un rodaje rápido el avión empezó a oscilar y Phil Oestricher prefirió despegar antes que perderlo. Aterrizó a los seis minutos. El estreno oficial fue trece días más tarde.",
+      "src": [
+        "aflcmc",
+        "asf_flash50"
+      ]
+    },
+    {
+      "title": "Un asiento para soportar 9 g",
+      "text": "El asiento va reclinado 30 grados, cuando lo habitual eran 13. Al reducir la distancia vertical entre corazón y cabeza, se buscaba ayudar al piloto a tolerar las aceleraciones fuertes de un giro cerrado.",
+      "src": [
+        "af",
+        "fas"
+      ]
+    },
+    {
+      "title": "La palanca que no se movía",
+      "text": "La primera palanca lateral solo medía la fuerza de la mano: no se desplazaba. A los pilotos les resultaba incómoda y a veces levantaban demasiado la nariz al despegar. La solución fue darle un pequeño juego.",
+      "src": [
+        "wiki_f16",
+        "migflug"
+      ]
+    },
+    {
+      "title": "Fighting Falcon solo en los papeles",
+      "text": "El nombre oficial llegó en 1980, pero los pilotos ya decían Viper. Se atribuye a su silueta de serpiente y a las naves Colonial Viper de la serie Battlestar Galactica, muy popular en aquellos años.",
+      "src": [
+        "aflcmc",
+        "tp_viper"
+      ],
+      "notes": "El peso de cada origen varía según la fuente."
+    },
+    {
+      "title": "Un secretario a bordo de una IA",
+      "text": "El 2 de mayo de 2024, Frank Kendall, secretario de la Fuerza Aérea de Estados Unidos, voló en el asiento delantero del X-62A, un F-16D modificado. Agentes de inteligencia artificial controlaron las maniobras, con un piloto de seguridad detrás.",
+      "src": [
+        "dvids_kendall",
+        "wiki_x62"
+      ]
+    },
+    {
+      "title": "El avión que salva a su piloto",
+      "text": "El sistema Auto GCAS detecta que el avión va a chocar con el terreno y toma el mando para evitarlo. En servicio desde 2014 en los F-16 estadounidenses, el laboratorio de la Fuerza Aérea le atribuye doce pilotos salvados.",
+      "src": [
+        "afrl_gcas",
+        "lm"
+      ],
+      "notes": "AFRL: 12 pilotos y 11 aviones. Lockheed Martin publicaba 11 pilotos y 10 aviones a junio de 2022. La cifra puede haber aumentado."
+    },
+    {
+      "title": "El número del bloque delata el motor",
+      "text": "Desde el Block 30, la última cifra es una pista: si termina en 0, el motor es General Electric; si termina en 2, Pratt & Whitney. Así, un Block 50 y un Block 52 son casi gemelos con distinto corazón.",
+      "src": [
+        "wiki_var"
+      ]
+    },
+    {
+      "title": "Un F-16 con alas de flecha doble",
+      "text": "El F-16XL tenía un ala enorme en doble delta, de 633 pies cuadrados, más del doble que la normal. Solo hubo dos. Perdió la competencia ante el F-15E y siguió volando en la NASA.",
+      "src": [
+        "f16net_xl",
+        "nasa_xl"
+      ]
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Fighting Falcon is a perfectly silly name. There's no punch to it.",
+      "text_es": "«Fighting Falcon» es un nombre perfectamente tonto. No tiene fuerza.",
+      "attribution": "Phil Oestricher, piloto de pruebas del YF-16",
+      "src": [
+        "aflcmc"
+      ]
+    }
+  ]
+}

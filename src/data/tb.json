@@ -1,0 +1,1115 @@
+{
+ "sources": {
+  "wiki": {
+   "title": "United States Air Force Thunderbirds",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/United_States_Air_Force_Thunderbirds"
+  },
+  "wiki82": {
+   "title": "1982 Thunderbirds Indian Springs diamond crash",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1982_Thunderbirds_Indian_Springs_Diamond_Crash"
+  },
+  "faa": {
+   "title": "2021 Thunderbirds Maneuvers Package",
+   "publisher": "USAF Air Demonstration Squadron / FAA",
+   "url": "https://www.faa.gov/sites/faa.gov/files/about/initiatives/airshow/Thunderbirds_Maneuvers_Package.pdf"
+  },
+  "manual": {
+   "title": "2026 Thunderbirds Support Manual",
+   "publisher": "U.S. Air Force",
+   "url": "https://www.airforce.com/content/dam/airforce/en/pdf/2026_Thunderbirds_Support_Manual.pdf"
+  },
+  "overview": {
+   "title": "Thunderbirds: Overview",
+   "publisher": "U.S. Air Force",
+   "url": "https://www.airforce.com/thunderbirds/overview"
+  },
+  "afm50": {
+   "title": "Thunderbirds at 50 (June 2003)",
+   "publisher": "Air Force Magazine",
+   "url": "https://www.airandspaceforces.com/PDF/MagazineArchive/Magazine%20Documents/2003/June%202003/0603Tbirds.pdf"
+  },
+  "jets": {
+   "title": "A Brief History of the Aircraft of the USAF Thunderbirds",
+   "publisher": "The Aviationist",
+   "url": "https://theaviationist.com/2025/02/05/usaf-thunderbirds-aircraft-history/"
+  },
+  "five": {
+   "title": "Thunderbirds opposing solos perfect symmetry",
+   "publisher": "The Aviationist",
+   "url": "https://theaviationist.com/2011/06/17/thunderbirds-opposing-solos-perfect-symmetry-its-also-a-matter-of-observers-point-of-view"
+  },
+  "tampa": {
+   "title": "Tampa Bay AirFest 24",
+   "publisher": "DVIDS",
+   "url": "https://www.dvidshub.net/image/8312989/tampa-bay-airfest-24"
+  },
+  "block52": {
+   "title": "Ogden Delivers Last Two Upgraded T-Birds",
+   "publisher": "Air & Space Forces Magazine",
+   "url": "https://airandspaceforces.com/ogdendeliverslasttwoupgradedt-birds"
+  },
+  "first52": {
+   "title": "Thunderbirds receive first upgraded F-16 (AFPN, 2007)",
+   "publisher": "GlobalSecurity.org",
+   "url": "https://www.globalsecurity.org/military/library/news/2007/11/mil-071105-afpn03.htm"
+  },
+  "convert": {
+   "title": "How the Air Force turns a combat-ready F-16 into a Thunderbird",
+   "publisher": "Task & Purpose",
+   "url": "https://taskandpurpose.com/news/air-force-thunderbird-f-16-conversion/"
+  },
+  "aiaa": {
+   "title": "A Day in the Life of the Thunderbird Crew",
+   "publisher": "Aerospace America (AIAA)",
+   "url": "https://aerospaceamerica.aiaa.org/institute/a-day-in-the-life-of-the-thunderbird-crew/"
+  },
+  "winter": {
+   "title": "Thunderbirds kick off 2026 winter training",
+   "publisher": "DVIDS",
+   "url": "https://www.dvidshub.net/news/555921/thunderbirds-kick-off-2026-winter-training"
+  },
+  "cert": {
+   "title": "Thunderbirds earn final certification for 2026 show season",
+   "publisher": "DVIDS",
+   "url": "https://www.dvidshub.net/news/559595/thunderbirds-earn-final-certification-2026-show-season"
+  },
+  "edwards": {
+   "title": "Thunderbirds practice at Edwards AFB",
+   "publisher": "DVIDS",
+   "url": "https://www.dvidshub.net/image/8245613/thunderbirds-practice-edwards-afb"
+  },
+  "woman": {
+   "title": "First Woman Thunderbird Pilot Proud to Serve",
+   "publisher": "DVIDS",
+   "url": "https://www.dvidshub.net/news/541180/first-woman-thunderbird-pilot-proud-serve"
+  },
+  "gloc": {
+   "title": "Investigation: G-Induced Loss of Consciousness Caused Fatal April Thunderbirds Crash",
+   "publisher": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/investigation-g-induced-loss-of-consciousness-caused-fatal-april-thunderbirds-crash/"
+  },
+  "netflix": {
+   "title": "Former Thunderbirds Pilots Applaud New Netflix Documentary",
+   "publisher": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/air-force-thunderbirds-netflix-documentary/"
+  },
+  "tudum": {
+   "title": "Air Force Elite: Thunderbirds",
+   "publisher": "Netflix Tudum",
+   "url": "https://www.netflix.com/tudum/articles/thunderbirds-air-force-elite-release-date-news"
+  }
+ },
+ "photos": {},
+ "numbers": [
+  {
+   "value": "45 cm",
+   "label": {
+    "es": "Separación entre aviones en las formaciones más cerradas: unas 18 pulgadas",
+    "en": "Gap between jets in the tightest formations: about 18 inches"
+   },
+   "src": [
+    "faa",
+    "aiaa"
+   ]
+  },
+  {
+   "value": "800 km/h",
+   "label": {
+    "es": "Velocidad que superan las formaciones durante la exhibición (500 mph)",
+    "en": "Speed the formations exceed during the show (500 mph)"
+   },
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "value": "~130",
+   "label": {
+    "es": "Personas en el escuadrón, de las que 12 son oficiales",
+    "en": "People in the squadron, 12 of them officers"
+   },
+   "src": [
+    "faa",
+    "wiki"
+   ]
+  },
+  {
+   "value": "30",
+   "label": {
+    "es": "Especialidades distintas dentro del equipo",
+    "en": "Different career fields within the team"
+   },
+   "src": [
+    "edwards",
+    "aiaa"
+   ]
+  },
+  {
+   "value": "72 h",
+   "label": {
+    "es": "Tiempo para devolver uno de sus F-16 al combate",
+    "en": "Time needed to return one of their F-16s to combat"
+   },
+   "src": [
+    "first52"
+   ]
+  },
+  {
+   "value": "60+",
+   "label": {
+    "es": "Exhibiciones programadas para la temporada 2026",
+    "en": "Demonstrations scheduled for the 2026 season"
+   },
+   "src": [
+    "winter",
+    "cert"
+   ]
+  }
+ ],
+ "history": [
+  {
+   "date": "1953",
+   "title": {
+    "es": "Nace el equipo en Luke",
+    "en": "The team is born at Luke"
+   },
+   "text": {
+    "es": "El equipo se activa en la base Luke, Arizona, como 3600.º Equipo de Demostración Aérea. Las fuentes dan dos fechas: 25 de mayo y 1 de junio. En sus seis primeras exhibiciones se llamó Stardusters; después tomó el nombre del pájaro del trueno de las tradiciones nativas de Norteamérica.",
+    "en": "The team is activated at Luke AFB, Arizona, as the 3600th Air Demonstration Team. Sources give two dates: May 25 and June 1. For its first six shows it was called the Stardusters; it then took the name of the thunderbird of Native American tradition."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "jets",
+    "afm50"
+   ]
+  },
+  {
+   "date": "1954",
+   "title": {
+    "es": "Primera gira al extranjero",
+    "en": "First tour abroad"
+   },
+   "text": {
+    "es": "El equipo viaja por Sudamérica y Centroamérica. Ese año también incorpora un solista permanente a la rutina.",
+    "en": "The team tours South and Central America. That year it also adds a permanent solo to the routine."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "afm50"
+   ]
+  },
+  {
+   "date": "1956",
+   "title": {
+    "es": "F-100 y mudanza a Nellis",
+    "en": "The F-100 and the move to Nellis"
+   },
+   "text": {
+    "es": "Con el F-100C, los Thunderbirds son el primer equipo acrobático del mundo con un avión supersónico. En junio se mudan a la base Nellis, Nevada, que sigue siendo su casa.",
+    "en": "With the F-100C, the Thunderbirds become the world's first aerobatic team to fly a supersonic aircraft. In June they move to Nellis AFB, Nevada, still their home today."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "wiki",
+    "afm50"
+   ]
+  },
+  {
+   "date": "1958-10-09",
+   "title": {
+    "es": "Accidente del avión de apoyo",
+    "en": "Loss of the support aircraft"
+   },
+   "text": {
+    "es": "El C-123 que llevaba al personal de apoyo se estrella en Idaho, camino al estado de Washington. Mueren 19 de las 21 personas a bordo.",
+    "en": "The C-123 carrying support personnel crashes in Idaho on the way to Washington State. Nineteen of the 21 people on board are killed."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "jets"
+   ]
+  },
+  {
+   "date": "1964-05-09",
+   "title": {
+    "es": "El F-105 dura seis exhibiciones",
+    "en": "The F-105 lasts six shows"
+   },
+   "text": {
+    "es": "Un F-105B se parte en el aire al llegar a la base Hamilton, California, y muere el capitán Gene Devlin. El equipo vuelve al F-100, ahora en versión D.",
+    "en": "An F-105B breaks up in the air on arrival at Hamilton AFB, California, killing Capt. Gene Devlin. The team returns to the F-100, now the D model."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "jets",
+    "afm50"
+   ]
+  },
+  {
+   "date": "1969-06-04",
+   "title": {
+    "es": "Debut del F-4E Phantom II",
+    "en": "The F-4E Phantom II debuts"
+   },
+   "text": {
+    "es": "El Phantom se presenta en Colorado Springs con el presidente Nixon entre el público. Es el primer avión del equipo pintado con base blanca en lugar de metal desnudo.",
+    "en": "The Phantom is introduced in Colorado Springs with President Nixon in attendance. It is the team's first aircraft with a white base coat instead of bare metal."
+   },
+   "photo": null,
+   "src": [
+    "jets"
+   ]
+  },
+  {
+   "date": "1974",
+   "title": {
+    "es": "La crisis del petróleo trae el T-38",
+    "en": "The oil crisis brings the T-38"
+   },
+   "text": {
+    "es": "El equipo cambia el F-4 por el T-38 Talon, un entrenador supersónico mucho más económico. Cinco T-38 gastaban el mismo combustible que un F-4.",
+    "en": "The team swaps the F-4 for the T-38 Talon, a far more economical supersonic trainer. Five T-38s used the same fuel as one F-4."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "jets",
+    "afm50"
+   ]
+  },
+  {
+   "date": "1982-01-18",
+   "title": {
+    "es": "Accidente de Indian Springs",
+    "en": "The Indian Springs accident"
+   },
+   "text": {
+    "es": "Cuatro T-38 chocan contra el desierto de Nevada mientras practican un rizo en línea. Mueren Norman Lowry, Willie Mays, Joseph Peterson y Mark Melancon. La Fuerza Aérea atribuyó la causa a un fallo en el estabilizador del avión líder.",
+    "en": "Four T-38s strike the Nevada desert while practising a line abreast loop. Norman Lowry, Willie Mays, Joseph Peterson and Mark Melancon are killed. The Air Force attributed the cause to a stabilizer malfunction in the lead aircraft."
+   },
+   "photo": null,
+   "src": [
+    "wiki82",
+    "wiki"
+   ]
+  },
+  {
+   "date": "1983",
+   "title": {
+    "es": "Regreso con el F-16",
+    "en": "Return with the F-16"
+   },
+   "text": {
+    "es": "Tras una temporada sin exhibiciones, el equipo se reconstruye con el F-16A. Empezó con vuelos de dos aviones y fue sumando uno a uno hasta llegar a seis.",
+    "en": "After a season without shows, the team is rebuilt on the F-16A. Training began with two aircraft and added one at a time until all six were flying."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "jets",
+    "afm50"
+   ]
+  },
+  {
+   "date": "1987",
+   "title": {
+    "es": "Exhibición en Pekín",
+    "en": "A show in Beijing"
+   },
+   "text": {
+    "es": "Los Thunderbirds vuelan en China. Es la primera exhibición militar estadounidense en un país comunista.",
+    "en": "The Thunderbirds fly in China. It is the first American military flight demonstration in a communist country."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "wiki"
+   ]
+  },
+  {
+   "date": "2003-09-14",
+   "title": {
+    "es": "Eyección en Mountain Home",
+    "en": "Ejection at Mountain Home"
+   },
+   "text": {
+    "es": "El F-16 número 6 se estrella en Idaho por un error al calcular la altitud de una maniobra tras el despegue. El piloto se eyecta menos de un segundo antes del impacto y sobrevive. Después se cambió el procedimiento.",
+    "en": "F-16 number 6 crashes in Idaho after an altitude miscalculation in a manoeuvre following takeoff. The pilot ejects less than a second before impact and survives. The procedure was changed afterwards."
+   },
+   "photo": null,
+   "src": [
+    "wiki"
+   ]
+  },
+  {
+   "date": "2006",
+   "title": {
+    "es": "Primera mujer piloto de demostración",
+    "en": "First woman demonstration pilot"
+   },
+   "text": {
+    "es": "Nicole Malachowski, seleccionada en junio de 2005, vuela el avión número 3, ala derecha. Antes había volado el F-15E, también en Irak.",
+    "en": "Nicole Malachowski, selected in June 2005, flies jet number 3, right wing. She had previously flown the F-15E, including a tour in Iraq."
+   },
+   "photo": null,
+   "src": [
+    "woman",
+    "wiki"
+   ]
+  },
+  {
+   "date": "2009",
+   "title": {
+    "es": "Cambio al Block 52",
+    "en": "Switch to the Block 52"
+   },
+   "text": {
+    "es": "El equipo estrena diez F-16 Block 52, que sustituyen a los Block 32. Traen aviónica más moderna y un motor Pratt & Whitney más potente. Llegaron un año antes de lo previsto.",
+    "en": "The team begins the season with ten Block 52 F-16s, replacing its Block 32s. They bring newer avionics and a more powerful Pratt & Whitney engine. They arrived a year ahead of schedule."
+   },
+   "photo": null,
+   "src": [
+    "block52",
+    "wiki"
+   ]
+  },
+  {
+   "date": "2018-04-04",
+   "title": {
+    "es": "Muere el número 4 en un entrenamiento",
+    "en": "Number 4 is lost in training"
+   },
+   "text": {
+    "es": "El mayor Stephen Del Bagno muere durante un vuelo de práctica en Nevada. La investigación concluyó que perdió el conocimiento por la fuerza G. El equipo volvió a presentarse en público el 19 de mayo.",
+    "en": "Maj. Stephen Del Bagno is killed on a practice flight in Nevada. The investigation found that he lost consciousness because of G-forces. The team returned to public shows on May 19."
+   },
+   "photo": null,
+   "src": [
+    "gloc"
+   ]
+  },
+  {
+   "date": "2025-05-23",
+   "title": {
+    "es": "Documental en Netflix",
+    "en": "A Netflix documentary"
+   },
+   "text": {
+    "es": "Se estrena «Air Force Elite: Thunderbirds». Sigue el entrenamiento de invierno del equipo de 2023, con tres pilotos recién llegados.",
+    "en": "\"Air Force Elite: Thunderbirds\" is released. It follows the 2023 team through winter training, with three pilots new to the team."
+   },
+   "photo": null,
+   "src": [
+    "tudum",
+    "netflix"
+   ]
+  }
+ ],
+ "jets": [
+  {
+   "name": "F-84G Thunderjet",
+   "from": 1953,
+   "to": 1954,
+   "text": {
+    "es": "El primer avión del equipo, un caza de ala recta que había combatido en Corea. Como era monoplaza, el narrador volaba en un T-33 biplaza.",
+    "en": "The team's first aircraft, a straight-wing fighter that had seen combat in Korea. Because it was a single-seater, the narrator flew a two-seat T-33."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "wiki"
+   ]
+  },
+  {
+   "name": "F-84F Thunderstreak",
+   "from": 1955,
+   "to": 1956,
+   "text": {
+    "es": "La versión de ala en flecha. Se le añadieron depósitos de humo y paracaídas de frenado rojos, blancos y azules.",
+    "en": "The swept-wing version. It was fitted with smoke tanks and red, white and blue drag parachutes."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "jets"
+   ]
+  },
+  {
+   "name": "F-100C Super Sabre",
+   "from": 1956,
+   "to": 1963,
+   "text": {
+    "es": "El primer avión supersónico de un equipo acrobático. Al principio incluían pasadas supersónicas, hasta que la FAA las prohibió.",
+    "en": "The first supersonic aircraft flown by an aerobatic team. Early shows included supersonic passes, until the FAA banned them."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "wiki"
+   ]
+  },
+  {
+   "name": "F-105B Thunderchief",
+   "from": 1964,
+   "to": 1964,
+   "text": {
+    "es": "Solo voló seis exhibiciones. Es el único avión del equipo que soltó humo rojo y azul.",
+    "en": "It flew only six shows. It is the only team aircraft to have released red and blue smoke."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "afm50"
+   ]
+  },
+  {
+   "name": "F-100D Super Sabre",
+   "from": 1964,
+   "to": 1968,
+   "text": {
+    "es": "El regreso al Super Sabre tras el accidente del F-105. Entre las versiones C y D, el F-100 acompañó al equipo unos 13 años.",
+    "en": "The return to the Super Sabre after the F-105 accident. Between the C and D models, the F-100 stayed with the team for about 13 years."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "afm50",
+    "wiki"
+   ]
+  },
+  {
+   "name": "F-4E Phantom II",
+   "from": 1969,
+   "to": 1973,
+   "text": {
+    "es": "Hizo 518 exhibiciones. Fue la única época en que los Thunderbirds y los Blue Angels volaron el mismo tipo de avión.",
+    "en": "It flew 518 demonstrations. This was the only period when the Thunderbirds and the Blue Angels flew the same type of aircraft."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "afm50"
+   ]
+  },
+  {
+   "name": "T-38A Talon",
+   "from": 1974,
+   "to": 1981,
+   "text": {
+    "es": "Un entrenador supersónico, más ligero y barato de operar. No podía repostar en vuelo, así que no hubo giras a otros continentes.",
+    "en": "A supersonic trainer, lighter and cheaper to run. It could not refuel in flight, which ruled out overseas shows."
+   },
+   "photo": null,
+   "src": [
+    "jets",
+    "wiki"
+   ]
+  },
+  {
+   "name": "F-16A Fighting Falcon",
+   "from": 1983,
+   "to": 1991,
+   "text": {
+    "es": "Devolvió al equipo a un caza de primera línea. Eran aviones Block 15, con algún F-16B biplaza para instrucción e invitados.",
+    "en": "It put the team back in a front-line fighter. These were Block 15 jets, with two-seat F-16Bs for training and guests."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "afm50"
+   ]
+  },
+  {
+   "name": "F-16C Block 32",
+   "from": 1992,
+   "to": 2008,
+   "text": {
+    "es": "Aviones fabricados en 1986 y 1987. Al retirarse estaban entre los F-16 en activo más antiguos de la Fuerza Aérea.",
+    "en": "Aircraft built in 1986 and 1987. When they were retired they were among the oldest operational F-16s in the Air Force."
+   },
+   "photo": null,
+   "src": [
+    "wiki"
+   ]
+  },
+  {
+   "name": "F-16C Block 52",
+   "from": 2009,
+   "to": null,
+   "text": {
+    "es": "El avión actual, con motor F100-PW-229. Con el empuje extra, el rombo puede enlazar el despegue con un rizo.",
+    "en": "The current aircraft, with the F100-PW-229 engine. The extra thrust lets the diamond go straight from takeoff into a loop."
+   },
+   "photo": null,
+   "src": [
+    "wiki",
+    "aiaa",
+    "block52"
+   ]
+  }
+ ],
+ "positions": [
+  {
+   "n": 1,
+   "name": {
+    "es": "Líder",
+    "en": "Leader"
+   },
+   "text": {
+    "es": "Es el comandante del escuadrón y dirige todas las formaciones. Los demás toman su avión como referencia.",
+    "en": "Commands the squadron and leads every formation. The others use this jet as their reference."
+   },
+   "src": [
+    "faa",
+    "netflix"
+   ]
+  },
+  {
+   "n": 2,
+   "name": {
+    "es": "Ala izquierda",
+    "en": "Left wing"
+   },
+   "text": {
+    "es": "Vuela a la izquierda del líder en el rombo.",
+    "en": "Flies on the leader's left in the diamond."
+   },
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "n": 3,
+   "name": {
+    "es": "Ala derecha",
+    "en": "Right wing"
+   },
+   "text": {
+    "es": "Vuela a la derecha del líder. Tras abrirse la bomba alta, tiene que volver a unirse a la formación casi a 7 G.",
+    "en": "Flies on the leader's right. After the high bomb burst, this pilot has to rejoin the formation at almost 7 G."
+   },
+   "src": [
+    "faa",
+    "netflix"
+   ]
+  },
+  {
+   "n": 4,
+   "name": {
+    "es": "Cola del rombo",
+    "en": "Slot"
+   },
+   "text": {
+    "es": "Vuela justo detrás del líder y cierra el rombo.",
+    "en": "Flies directly behind the leader and closes the diamond."
+   },
+   "src": [
+    "faa",
+    "wiki"
+   ]
+  },
+  {
+   "n": 5,
+   "name": {
+    "es": "Solista principal",
+    "en": "Lead solo"
+   },
+   "text": {
+    "es": "Muestra lo que el F-16 puede hacer por sí solo. En las pasadas en espejo es quien vuela invertido.",
+    "en": "Shows what the F-16 can do on its own. In the mirror passes, this is the pilot who flies inverted."
+   },
+   "src": [
+    "faa",
+    "five"
+   ]
+  },
+  {
+   "n": 6,
+   "name": {
+    "es": "Solista opuesto",
+    "en": "Opposing solo"
+   },
+   "text": {
+    "es": "Vuela frente al número 5 en los cruces y se une al resto para formar el delta.",
+    "en": "Flies against number 5 in the opposing passes and joins the others to form the delta."
+   },
+   "src": [
+    "faa",
+    "wiki"
+   ]
+  },
+  {
+   "n": 7,
+   "name": {
+    "es": "Oficial de operaciones",
+    "en": "Operations officer"
+   },
+   "text": {
+    "es": "Dirige la sección de operaciones: comunicaciones, entrenamiento, evaluación, equipo de vuelo y transporte aéreo.",
+    "en": "Leads the operations section: communications, training, evaluation, flight equipment and airlift."
+   },
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "n": 8,
+   "name": {
+    "es": "Piloto de avanzada y narrador",
+    "en": "Advance pilot and narrator"
+   },
+   "text": {
+    "es": "Llega antes que el equipo para preparar cada sede y narra la exhibición. También hace vuelos con invitados.",
+    "en": "Arrives ahead of the team to prepare each site and narrates the show. Also flies orientation rides for guests."
+   },
+   "src": [
+    "faa",
+    "manual"
+   ]
+  },
+  {
+   "n": 9,
+   "name": {
+    "es": "Médico de vuelo",
+    "en": "Flight surgeon"
+   },
+   "text": {
+    "es": "Atiende la salud de todo el escuadrón y cuida la condición física de los pilotos.",
+    "en": "Looks after the health of the whole squadron and the fitness of its pilots."
+   },
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "n": 10,
+   "name": {
+    "es": "Oficial ejecutivo",
+    "en": "Executive officer"
+   },
+   "text": {
+    "es": "Dirige el equipo de apoyo del comandante: presupuesto, sistemas de información, formación y personal.",
+    "en": "Leads the commander's support staff: budget, information systems, training and personnel."
+   },
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "n": 11,
+   "name": {
+    "es": "Oficial de mantenimiento",
+    "en": "Maintenance officer"
+   },
+   "text": {
+    "es": "Dirige a unas 90 personas que mantienen los F-16 y su equipo de apoyo.",
+    "en": "Leads about 90 people who maintain the F-16s and their support equipment."
+   },
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "n": 12,
+   "name": {
+    "es": "Oficial de asuntos públicos",
+    "en": "Public affairs officer"
+   },
+   "text": {
+    "es": "Dirige la publicidad, la imagen y las relaciones con la comunidad.",
+    "en": "Leads publicity, marketing and community relations."
+   },
+   "src": [
+    "faa",
+    "manual"
+   ]
+  }
+ ],
+ "crew": [
+  {
+   "title": {
+    "es": "Treinta oficios",
+    "en": "Thirty trades"
+   },
+   "text": {
+    "es": "La mayoría del equipo no vuela. Hay jefes de avión, mecánicos de motor, técnicos de aviónica, chapistas, y gente de comunicaciones y protocolo. En total suman unas 30 especialidades.",
+    "en": "Most of the team does not fly. There are crew chiefs, engine mechanics, avionics technicians, sheet metal specialists, and people in communications and protocol. In all, about 30 specialties."
+   },
+   "src": [
+    "aiaa",
+    "edwards"
+   ]
+  },
+  {
+   "title": {
+    "es": "El jefe de avión",
+    "en": "The dedicated crew chief"
+   },
+   "text": {
+    "es": "Cada avión tiene un jefe de avión con su nombre pintado en el fuselaje. Deja lista la cabina, interruptor por interruptor, antes de que llegue el piloto.",
+    "en": "Each jet has a dedicated crew chief whose name is painted on it. The crew chief sets every switch in the cockpit before the pilot arrives."
+   },
+   "src": [
+    "convert",
+    "aiaa"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cómo se entra",
+    "en": "How people get in"
+   },
+   "text": {
+    "es": "El personal de mantenimiento se presenta con la recomendación de su comandante y pasa por un panel de entrevistas. En 2003, a los pilotos se les pedía un mínimo de 1.000 horas en reactores militares.",
+    "en": "Maintainers apply with their commander's recommendation and go before an interview panel. In 2003, pilots needed at least 1,000 hours in military jets."
+   },
+   "src": [
+    "aiaa",
+    "afm50"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cuánto tiempo se quedan",
+    "en": "How long they stay"
+   },
+   "text": {
+    "es": "Los oficiales sirven dos años. El personal de mantenimiento, tres, con un cuarto opcional. Cada año se renueva cerca de la mitad del equipo.",
+    "en": "Officers serve two years. Maintainers serve three, with an optional fourth. About half the team is replaced each year."
+   },
+   "src": [
+    "wiki",
+    "afm50",
+    "aiaa"
+   ]
+  },
+  {
+   "title": {
+    "es": "Entrenamiento de invierno",
+    "en": "Winter training"
+   },
+   "text": {
+    "es": "Para la temporada 2026 fueron cuatro meses: dos en Nellis y después en Nuevo México y California. Suelen volar dos veces al día. Empiezan lejos del suelo y de dos en dos, y se van acercando poco a poco.",
+    "en": "For the 2026 season it lasted four months: two at Nellis, then New Mexico and California. They usually fly twice a day. They start high and in pairs, and close in gradually."
+   },
+   "src": [
+    "cert",
+    "winter",
+    "netflix"
+   ]
+  },
+  {
+   "title": {
+    "es": "El examen final",
+    "en": "The final check"
+   },
+   "text": {
+    "es": "Antes de la primera exhibición necesitan dos aprobaciones: la de la FAA y la del general al mando del Air Combat Command, que ve la rutina completa.",
+    "en": "Before the first show they need two approvals: one from the FAA and one from the general commanding Air Combat Command, who watches the full routine."
+   },
+   "src": [
+    "cert"
+   ]
+  },
+  {
+   "title": {
+    "es": "La ceremonia en tierra",
+    "en": "The ground ceremony"
+   },
+   "text": {
+    "es": "La exhibición empieza unos 20 minutos antes del despegue, con música, narración y el equipo de tierra frente al público. Del arranque al rodaje pueden pasar solo cinco minutos.",
+    "en": "The show begins about 20 minutes before takeoff, with music, narration and the ground crew in front of the crowd. Engine start to taxi can take just five minutes."
+   },
+   "src": [
+    "manual",
+    "aiaa"
+   ]
+  },
+  {
+   "title": {
+    "es": "Un fin de semana de exhibición",
+    "en": "A show weekend"
+   },
+   "text": {
+    "es": "El número 8 llega el miércoles. El jueves aterriza un C-17 con el equipo de apoyo y, una hora después, los demás F-16. Viajan unas 70 personas y ocho aviones, dos de ellos de reserva.",
+    "en": "Number 8 arrives on Wednesday. On Thursday a C-17 lands with the support team and, an hour later, the rest of the F-16s. About 70 people and eight jets travel, two of them spares."
+   },
+   "src": [
+    "manual"
+   ]
+  },
+  {
+   "title": {
+    "es": "El año del equipo",
+    "en": "The team's year"
+   },
+   "text": {
+    "es": "La temporada va de marzo a noviembre y el invierno se dedica a entrenar. El personal pasa más de 220 días al año de viaje.",
+    "en": "The season runs from March to November, and winter is for training. Team members spend more than 220 days a year on the road."
+   },
+   "src": [
+    "afm50",
+    "aiaa"
+   ]
+  },
+  {
+   "title": {
+    "es": "Autógrafos",
+    "en": "Autographs"
+   },
+   "text": {
+    "es": "Al terminar, el equipo se queda unos 30 minutos con el público para saludar y firmar.",
+    "en": "After landing, the team spends about 30 minutes with the public, talking and signing autographs."
+   },
+   "src": [
+    "manual"
+   ]
+  }
+ ],
+ "aircraft": [
+  {
+   "title": {
+    "es": "Humo en lugar de cañón",
+    "en": "Smoke instead of a gun"
+   },
+   "text": {
+    "es": "Se retiran el cañón de 20 mm y su tambor de munición. En su lugar van el depósito de aceite para humo, las tuberías y los mandos.",
+    "en": "The 20 mm gun and its ammunition drum are removed. In their place go the smoke oil tank, plumbing and controls."
+   },
+   "src": [
+    "convert",
+    "wiki"
+   ]
+  },
+  {
+   "title": {
+    "es": "Cómo se hace el humo",
+    "en": "How the smoke is made"
+   },
+   "text": {
+    "es": "Un aceite a base de parafina se inyecta en el escape del motor y se vaporiza al instante. Un fin de semana normal gasta 24 barriles.",
+    "en": "A paraffin-based oil is pumped into the engine exhaust and vaporizes instantly. A standard weekend uses 24 drums."
+   },
+   "src": [
+    "afm50",
+    "manual"
+   ]
+  },
+  {
+   "title": {
+    "es": "Una pieza muy pesada",
+    "en": "A very heavy part"
+   },
+   "text": {
+    "es": "Donde iban los cañones se monta un soporte metálico pesado. Conserva el equilibrio del avión y mantiene la presión del aceite cuando vuela invertido.",
+    "en": "A heavy metal bracket sits where the gun barrels were. It preserves the aircraft's balance and keeps the smoke oil under pressure in inverted flight."
+   },
+   "src": [
+    "convert"
+   ]
+  },
+  {
+   "title": {
+    "es": "Listo para el combate en 72 horas",
+    "en": "Combat ready in 72 hours"
+   },
+   "text": {
+    "es": "Siguen siendo F-16 de combate. Según la Fuerza Aérea, en tres días se les puede volver a montar el cañón. En 2007 decían que nunca había hecho falta.",
+    "en": "They are still combat F-16s. According to the Air Force, the gun can be refitted within three days. As of 2007, it had never been necessary."
+   },
+   "src": [
+    "first52"
+   ]
+  },
+  {
+   "title": {
+    "es": "Block 52",
+    "en": "Block 52"
+   },
+   "text": {
+    "es": "Usan el motor Pratt & Whitney F100-PW-229, más potente que el de los Block 32 anteriores. El escuadrón tiene asignados 13 aviones.",
+    "en": "They use the Pratt & Whitney F100-PW-229 engine, more powerful than that of the earlier Block 32s. The squadron has 13 aircraft assigned."
+   },
+   "src": [
+    "aiaa",
+    "faa",
+    "block52"
+   ]
+  },
+  {
+   "title": {
+    "es": "La pintura",
+    "en": "The paint"
+   },
+   "text": {
+    "es": "Base blanca brillante con rojo y azul, y el pájaro del trueno en el vientre. La base de poliuretano se desarrolló para el F-4, porque la pintura anterior quedaba manchada sobre sus aleaciones.",
+    "en": "Glossy white with red and blue, and the thunderbird on the belly. The polyurethane base was developed for the F-4, because earlier paint looked blotchy on its alloys."
+   },
+   "src": [
+    "wiki",
+    "jets"
+   ]
+  },
+  {
+   "title": {
+    "es": "El 5 al revés",
+    "en": "The upside-down 5"
+   },
+   "text": {
+    "es": "El número 5 va pintado boca abajo. Su piloto pasa buena parte de la exhibición invertido, y así el público lo ve al derecho.",
+    "en": "The number 5 is painted upside down. Its pilot spends much of the show inverted, so the crowd sees it the right way up."
+   },
+   "src": [
+    "tampa",
+    "five"
+   ]
+  },
+  {
+   "title": {
+    "es": "De caza a Thunderbird",
+    "en": "From fighter to Thunderbird"
+   },
+   "text": {
+    "es": "La conversión suele hacerse en la base Hill, Utah, y tarda unos 335 días. En 2021 el propio equipo transformó un avión en Nellis en 212.",
+    "en": "Conversion is usually done at Hill AFB, Utah, and takes about 335 days. In 2021 the team converted one jet itself at Nellis in 212."
+   },
+   "src": [
+    "convert"
+   ]
+  }
+ ],
+ "formations": [
+  {
+   "id": "diamond",
+   "name": {
+    "es": "Rombo",
+    "en": "Diamond"
+   },
+   "text": {
+    "es": "Los números 1 a 4. El líder va delante, un avión a cada lado y otro detrás. Es la formación base del equipo.",
+    "en": "Numbers 1 to 4. The leader is in front, with one jet on each side and one behind. It is the team's basic formation."
+   },
+   "src": [
+    "wiki",
+    "faa"
+   ]
+  },
+  {
+   "id": "delta",
+   "name": {
+    "es": "Delta",
+    "en": "Delta"
+   },
+   "text": {
+    "es": "Los seis aviones juntos en triángulo. Los dos solistas se suman al rombo, y así cierran la exhibición.",
+    "en": "All six jets together in a triangle. The two solos join the diamond, and the show closes this way."
+   },
+   "src": [
+    "wiki",
+    "faa"
+   ]
+  }
+ ],
+ "trivia": [
+  {
+   "title": {
+    "es": "El uniforme del número 5",
+    "en": "Number 5's uniform"
+   },
+   "text": {
+    "es": "Los pilotos llevan su nombre y número bordados en el traje. El del piloto 5 también va cosido al revés, como en el avión.",
+    "en": "Pilots wear their name and number embroidered on the flight suit. Number 5's is sewn on upside down too, to match the jet."
+   },
+   "src": [
+    "wiki"
+   ]
+  },
+  {
+   "title": {
+    "es": "Tres versiones según las nubes",
+    "en": "Three versions, depending on the clouds"
+   },
+   "text": {
+    "es": "Con techo de 8.000 pies vuelan la versión alta, con rizos. Con 3.500, una con toneles y sin rizos. Con 2.000, una plana, sin ninguna de las dos cosas.",
+    "en": "With an 8,000-foot ceiling they fly the high show, with loops. At 3,500 feet, one with rolls but no loops. At 2,000 feet, a flat show with neither."
+   },
+   "src": [
+    "faa"
+   ]
+  },
+  {
+   "title": {
+    "es": "Treinta espectadores",
+    "en": "Thirty spectators"
+   },
+   "text": {
+    "es": "El público más pequeño registrado fue de unas 30 personas, en Alaska, durante los años del F-4.",
+    "en": "The smallest public crowd on record was only 30 people, in Alaska, during the F-4 years."
+   },
+   "src": [
+    "jets"
+   ]
+  },
+  {
+   "title": {
+    "es": "Un año sin volar para el público",
+    "en": "A year without shows"
+   },
+   "text": {
+    "es": "La temporada 2013 se canceló por recortes de presupuesto. El equipo volvió en 2014.",
+    "en": "The 2013 season was cancelled because of budget cuts. The team returned in 2014."
+   },
+   "src": [
+    "wiki"
+   ]
+  },
+  {
+   "title": {
+    "es": "Más viejo que el propio equipo",
+    "en": "Older than the team itself"
+   },
+   "text": {
+    "es": "En 1985 el escuadrón se unió en los registros al 30.º Escuadrón de Bombardeo. Por eso su linaje oficial empieza en 1917.",
+    "en": "In 1985 the squadron was consolidated on paper with the 30th Bombardment Squadron. Its official lineage therefore starts in 1917."
+   },
+   "src": [
+    "wiki",
+    "jets"
+   ]
+  },
+  {
+   "title": {
+    "es": "La cola negra",
+    "en": "The black tail"
+   },
+   "text": {
+    "es": "Durante años el avión número 4 llevó la cola ennegrecida por el escape de los demás. Con el T-38 empezaron a limpiarla y la costumbre terminó.",
+    "en": "For years, jet number 4 flew with its tail blackened by the others' exhaust. With the T-38 they began cleaning it and the custom ended."
+   },
+   "src": [
+    "wiki"
+   ]
+  },
+  {
+   "title": {
+    "es": "Prestado por hora y media",
+    "en": "On loan for an hour and a half"
+   },
+   "text": {
+    "es": "En el equipo bromean con que el avión es del jefe de avión. El piloto solo lo toma prestado una hora y media.",
+    "en": "The team jokes that the jet belongs to the crew chief. The pilot only borrows it for an hour and a half."
+   },
+   "src": [
+    "convert"
+   ]
+  }
+ ],
+ "gallery": []
+}

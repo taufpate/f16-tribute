@@ -1,0 +1,5 @@
+import { NodeIO } from '@gltf-transform/core'; import { ALL_EXTENSIONS } from '@gltf-transform/extensions'; import { dequantize } from '@gltf-transform/functions'; import { MeshoptDecoder } from 'meshoptimizer';
+await MeshoptDecoder.ready; const io=new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.decoder':MeshoptDecoder});
+const d=await io.read(process.argv[2]); const re=new RegExp(process.argv[3]||'.');
+for(const n of d.getRoot().listNodes()){ if(!n.getMesh()||!re.test(n.getName()))continue; const m=n.getWorldMatrix(); for(const p of n.getMesh().listPrimitives()){const a=p.getAttribute('POSITION'),u=p.getAttribute('TEXCOORD_0');const b=[9,9,9,-9,-9,-9],w=[9,9,-9,-9];const e=[],f=[];for(let i=0;i<a.getCount();i++){a.getElement(i,e);const v=[0,1,2].map(r=>m[r]*e[0]+m[4+r]*e[1]+m[8+r]*e[2]+m[12+r]);for(let k=0;k<3;k++){b[k]=Math.min(b[k],v[k]);b[k+3]=Math.max(b[k+3],v[k]);}if(u){u.getElement(i,f);w[0]=Math.min(w[0],f[0]);w[1]=Math.min(w[1],f[1]);w[2]=Math.max(w[2],f[0]);w[3]=Math.max(w[3],f[1]);}}
+console.log(n.getName(),p.getMaterial().getName(),b.map(x=>x.toFixed(3)).join(' '),'uv',w.map(x=>x.toFixed(2)).join(' '));}}

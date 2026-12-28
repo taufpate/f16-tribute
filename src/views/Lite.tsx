@@ -1,0 +1,11 @@
+import { LangProvider } from '@/components/Lang';
+import { Show } from '@/components/Show';
+import { maneuvers } from '@/data/show';
+import { Simulator } from '@/components/Simulator';
+import { Wallpaper } from '@/components/Wallpaper';
+import { liveries } from '@/data';
+import type { Lang } from '@/i18n';
+const lite = (lang: Lang) => liveries(lang).map(({ id, title, finish, iso3 }) => ({ id, title, finish, iso3 }));
+export const Fly = ({ lang }: { lang: Lang }) => <LangProvider lang={lang}><Simulator list={lite(lang)} /></LangProvider>;
+export const Desk = ({ lang }: { lang: Lang }) => <LangProvider lang={lang}><Wallpaper list={lite(lang)} /></LangProvider>;
+export const Air = ({ lang }: { lang: Lang }) => <LangProvider lang={lang}><Show list={maneuvers(lang)} finish={liveries(lang).find((l) => l.id === 'thunderbirds')!.finish} /></LangProvider>;

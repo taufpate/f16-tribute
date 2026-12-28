@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.remember
+*.tsbuildinfo
+next-env.d.ts
+desktop/build
+.DS_Store
+deploy/.destino
+.claude
+__pycache__

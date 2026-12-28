@@ -1,0 +1,538 @@
+[
+ {
+  "id": "bel",
+  "iso3": "BEL",
+  "unit": {
+   "es": "2.º escuadrón, Florennes",
+   "en": "2 Squadron, Florennes"
+  },
+  "text": {
+   "es": "Bélgica fue uno de los cuatro socios europeos del programa original. Mantuvo los grises de fábrica con la escarapela negra, amarilla y roja a todo color y una bandera pequeña en la deriva. La cometa roja es el emblema del 2.º escuadrón.",
+   "en": "Belgium was one of the four European partners in the original program. It kept the factory grays, with the black, yellow and red roundel in full color and a small flag on the fin. The red emblem belongs to 2 Squadron."
+  }
+ },
+ {
+  "id": "bel_tiger",
+  "iso3": "BEL",
+  "unit": {
+   "es": "31.er escuadrón, Kleine-Brogel",
+   "en": "31 Squadron, Kleine-Brogel"
+  },
+  "special": {
+   "es": "Rusty Tiger",
+   "en": "Rusty Tiger"
+  },
+  "text": {
+   "es": "El 31.er escuadrón es socio de la NATO Tiger Association, y sus aviones se pintan para los encuentros anuales. Este lleva el tigre en la deriva y óxido y remaches simulados.",
+   "en": "31 Squadron belongs to the NATO Tiger Association, and its jets are painted for the yearly meets. This one wears a tiger on the fin over imitation rust and rivets."
+  }
+ },
+ {
+  "id": "dnk",
+  "iso3": "DNK",
+  "unit": {
+   "es": "Escuadrón 727, Skrydstrup",
+   "en": "Squadron 727, Skrydstrup"
+  },
+  "text": {
+   "es": "Un solo gris oscuro para todo el avión, sin separación entre arriba y abajo. Sobre él destacan la escarapela roja y blanca y la bandera danesa de la deriva.",
+   "en": "One dark gray for the whole aircraft, with no split between top and bottom. The red and white roundel and the Danish flag on the fin stand out against it."
+  }
+ },
+ {
+  "id": "dnk_800",
+  "iso3": "DNK",
+  "unit": {
+   "es": "Escuadrón 727, Skrydstrup",
+   "en": "Squadron 727, Skrydstrup"
+  },
+  "special": {
+   "es": "800 años de la bandera",
+   "en": "800 years of the flag"
+  },
+  "text": {
+   "es": "El E-191 se cubrió con el Dannebrog para celebrar los 800 años de la bandera danesa, que la tradición sitúa en 1219.",
+   "en": "E-191 was wrapped in the Dannebrog to mark 800 years of the Danish flag, which tradition dates to 1219."
+  },
+  "finish": [
+   0.4,
+   0,
+   0.4
+  ]
+ },
+ {
+  "id": "nld",
+  "iso3": "NLD",
+  "unit": {
+   "es": "312.º escuadrón, Volkel",
+   "en": "312 Squadron, Volkel"
+  },
+  "text": {
+   "es": "Grises de fábrica con la escarapela tricolor y su centro naranja. El número con la letra J ocupa la deriva y el emblema del 312.º escuadrón va detrás.",
+   "en": "Factory grays with the tricolor roundel and its orange center. The J serial sits on the fin beside the emblem of 312 Squadron."
+  }
+ },
+ {
+  "id": "nld_lion",
+  "iso3": "NLD",
+  "unit": {
+   "es": "Equipo de demostración neerlandés",
+   "en": "Dutch solo display team"
+  },
+  "special": {
+   "es": "Orange Lion",
+   "en": "Orange Lion"
+  },
+  "text": {
+   "es": "El león naranja del J-015 fue la librea del equipo de demostración neerlandés. Cubre también la parte inferior, que es la que más ve el público.",
+   "en": "The orange lion on J-015 was the livery of the Dutch solo display team. It covers the underside too, the part the crowd sees most."
+  },
+  "finish": [
+   0.4,
+   0,
+   0.4
+  ]
+ },
+ {
+  "id": "nor",
+  "iso3": "NOR",
+  "unit": {
+   "es": "Escuadrón 331, Bodø",
+   "en": "331 Squadron, Bodø"
+  },
+  "text": {
+   "es": "Noruega voló sus aviones con un gris medio uniforme. La escarapela combina rojo, blanco y azul, y la flecha tricolor de la deriva identifica al escuadrón 331.",
+   "en": "Norway flew its jets in a uniform medium gray. The roundel combines red, white and blue, and the tricolor flash on the fin identifies 331 Squadron."
+  }
+ },
+ {
+  "id": "nor_40",
+  "iso3": "NOR",
+  "unit": {
+   "es": "Escuadrón 331, Bodø",
+   "en": "331 Squadron, Bodø"
+  },
+  "special": {
+   "es": "40 años de servicio",
+   "en": "40 years in service"
+  },
+  "text": {
+   "es": "La deriva negra del 664 celebró cuatro décadas del F-16 en Noruega, poco antes de su retiro en enero de 2022.",
+   "en": "The black fin of 664 marked four decades of the F-16 in Norway, shortly before its retirement in January 2022."
+  }
+ },
+ {
+  "id": "isr",
+  "iso3": "ISR",
+  "unit": {
+   "es": "115.º escuadrón",
+   "en": "115 Squadron"
+  },
+  "text": {
+   "es": "Arena, marrón y verde claro por encima, gris por debajo: el camuflaje israelí está pensado para confundirse con el desierto visto desde arriba. Este avión lleva el emblema del 115.º escuadrón.",
+   "en": "Sand, brown and pale green above, gray below: Israeli camouflage is meant to blend with the desert when seen from above. This jet carries the emblem of 115 Squadron."
+  }
+ },
+ {
+  "id": "isr_netz",
+  "iso3": "ISR",
+  "unit": {
+   "es": "140.º escuadrón",
+   "en": "140 Squadron"
+  },
+  "special": {
+   "es": "Netz",
+   "en": "Netz"
+  },
+  "text": {
+   "es": "Los primeros F-16A israelíes, llamados Netz, volaron con este contraste más fuerte entre marrón y arena, y la parte inferior azul verdosa. Se retiraron en 2015.",
+   "en": "The first Israeli F-16As, named Netz, flew with this stronger contrast of brown and sand over a blue-green underside. They were retired in 2015."
+  }
+ },
+ {
+  "id": "egy",
+  "iso3": "EGY",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea Egipcia",
+   "en": "Egyptian Air Force"
+  },
+  "text": {
+   "es": "Grises de fábrica con puntas de ala naranjas, que ayudan a distinguir el avión en el aire. La bandera va en la deriva y el número de este avión aparece en fotografías recientes.",
+   "en": "Factory grays with orange wingtips, which help tell the jet apart in the air. The flag sits on the fin, and this serial appears in recent photographs."
+  }
+ },
+ {
+  "id": "pak",
+  "iso3": "PAK",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea de Pakistán",
+   "en": "Pakistan Air Force"
+  },
+  "text": {
+   "es": "Dos grises, bandera en gris de baja visibilidad en la deriva y escarapela verde en las alas. Los escuadrones escriben su nombre en la banda superior, que aquí queda vacía.",
+   "en": "Two grays, a low-visibility gray flag on the fin and green roundels on the wings. Squadrons write their name in the band at the top, left blank here."
+  }
+ },
+ {
+  "id": "ven",
+  "iso3": "VEN",
+  "own": true,
+  "unit": {
+   "es": "Aviación Militar Bolivariana, Grupo 16",
+   "en": "Bolivarian Military Aviation, Group 16"
+  },
+  "text": {
+   "es": "Verde, verde oscuro y tierra sobre gris: Venezuela fue el único país que llevó este camuflaje de selva al F-16 desde sus primeras entregas. El triángulo rojo de la deriva es de los Dragones.",
+   "en": "Green, dark green and earth over gray: a jungle camouflage unlike that of any other F-16 fleet in this collection. The red triangle on the fin belongs to the Dragons."
+  }
+ },
+ {
+  "id": "kor",
+  "iso3": "KOR",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea de la República de Corea",
+   "en": "Republic of Korea Air Force"
+  },
+  "text": {
+   "es": "El KF-16 lleva los tres grises estadounidenses y las marcas reducidas a otro gris. La insignia es el taeguk entre dos barras.",
+   "en": "The KF-16 wears the three American grays, with markings reduced to one more gray. The insignia is the taegeuk between two bars."
+  }
+ },
+ {
+  "id": "tur",
+  "iso3": "TUR",
+  "unit": {
+   "es": "161.er escuadrón, Bandırma",
+   "en": "161 Squadron, Bandırma"
+  },
+  "text": {
+   "es": "Turquía montó casi todos sus F-16 en su propio territorio. Los más recientes llevan una zona oscura de contorno curvo sobre gris claro, con la bandera roja en la deriva.",
+   "en": "Turkey assembled almost all of its F-16s at home. The latest wear a dark, curved upper area over light gray, with the red flag on the fin."
+  }
+ },
+ {
+  "id": "tur_solo",
+  "iso3": "TUR",
+  "unit": {
+   "es": "132.º escuadrón, Konya",
+   "en": "132 Squadron, Konya"
+  },
+  "special": {
+   "es": "SoloTürk",
+   "en": "SoloTürk"
+  },
+  "text": {
+   "es": "La librea negra, dorada y plateada del equipo de demostración turco. Un águila ocupa la deriva y sus alas continúan sobre los estabilizadores.",
+   "en": "The black, gold and silver livery of the Turkish solo display team. An eagle fills the fin and its wings run onto the stabilators."
+  },
+  "finish": [
+   0.38,
+   0.05,
+   0.45
+  ]
+ },
+ {
+  "id": "sgp",
+  "iso3": "SGP",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea de la República de Singapur",
+   "en": "Republic of Singapore Air Force"
+  },
+  "text": {
+   "es": "Grises muy próximos entre sí, león en la escarapela y una banda de cuadros amarillos y negros en lo alto de la deriva.",
+   "en": "Grays very close in tone, a lion in the roundel, and a yellow and black checkered band at the top of the fin."
+  }
+ },
+ {
+  "id": "tha",
+  "iso3": "THA",
+  "own": true,
+  "unit": {
+   "es": "Real Fuerza Aérea Tailandesa",
+   "en": "Royal Thai Air Force"
+  },
+  "text": {
+   "es": "Un gris superior más oscuro de lo habitual y dos estrellas en la deriva, entre dos líneas claras. La escarapela repite los colores de la bandera.",
+   "en": "An upper gray darker than usual and two stars on the fin between two pale lines. The roundel repeats the colors of the flag."
+  }
+ },
+ {
+  "id": "grc",
+  "iso3": "GRC",
+  "unit": {
+   "es": "340.º escuadrón, Suda",
+   "en": "340 Squadron, Souda"
+  },
+  "text": {
+   "es": "El esquema Aegean Ghost usa grises azulados pensados para el mar Egeo. La escarapela y la bandera son azules y blancas.",
+   "en": "The Aegean Ghost scheme uses bluish grays chosen for the Aegean Sea. The roundel and flag are blue and white."
+  }
+ },
+ {
+  "id": "idn",
+  "iso3": "IDN",
+  "unit": {
+   "es": "3.er escuadrón, Iswahjudi",
+   "en": "3 Squadron, Iswahjudi"
+  },
+  "text": {
+   "es": "Verde muy pálido y gris verdoso, una combinación poco común en el F-16. Las letras TNI-AU son las iniciales de la fuerza aérea indonesia.",
+   "en": "Very pale green and greenish gray, an unusual pairing on the F-16. The letters TNI-AU are the initials of the Indonesian Air Force."
+  }
+ },
+ {
+  "id": "idn_blue",
+  "iso3": "IDN",
+  "unit": {
+   "es": "3.er escuadrón, Iswahjudi",
+   "en": "3 Squadron, Iswahjudi"
+  },
+  "special": {
+   "es": "camuflaje azul",
+   "en": "blue camouflage"
+  },
+  "text": {
+   "es": "Un segundo camuflaje indonesio, en azul noche, gris azulado y gris claro, que cubre el avión también por debajo.",
+   "en": "A second Indonesian camouflage in midnight blue, blue-gray and light gray, which covers the underside as well."
+  }
+ },
+ {
+  "id": "bhr",
+  "iso3": "BHR",
+  "own": true,
+  "unit": {
+   "es": "Real Fuerza Aérea de Baréin",
+   "en": "Royal Bahraini Air Force"
+  },
+  "text": {
+   "es": "Baréin fue el primer cliente del Block 70 nuevo. Usa grises claros, la bandera dentada y las letras RBAF en la deriva.",
+   "en": "Bahrain was the first customer for the new-build Block 70. It uses light grays, the serrated flag and the letters RBAF on the fin."
+  }
+ },
+ {
+  "id": "prt",
+  "iso3": "PRT",
+  "unit": {
+   "es": "Escuadrón 201, Monte Real",
+   "en": "201 Squadron, Monte Real"
+  },
+  "text": {
+   "es": "Grises estadounidenses con marcas portuguesas: la cruz de Cristo en alas y fuselaje, y la bandera verde y roja en la deriva. Se muestra gastado, como un avión de línea.",
+   "en": "American grays with Portuguese markings: the Cross of Christ on wings and fuselage, and the green and red flag on the fin. It is shown weathered, like a working jet."
+  }
+ },
+ {
+  "id": "twn",
+  "iso3": "TWN",
+  "unit": {
+   "es": "455.ª ala, Chiayi",
+   "en": "455th Wing, Chiayi"
+  },
+  "text": {
+   "es": "Los Block 20 se fabricaron para Taiwán. La insignia del sol blanco aparece en versión de baja visibilidad y las letras ROCAF identifican a la fuerza aérea.",
+   "en": "The Block 20 was built for Taiwan. The white sun insignia appears in low-visibility form, and the letters ROCAF identify the air force."
+  }
+ },
+ {
+  "id": "jor",
+  "iso3": "JOR",
+  "own": true,
+  "unit": {
+   "es": "Real Fuerza Aérea Jordana",
+   "en": "Royal Jordanian Air Force"
+  },
+  "text": {
+   "es": "Grises con la bandera jordana en la deriva y una banda negra encima. En los aviones reales esa banda lleva una inscripción en árabe y el número va en cifras árabes orientales.",
+   "en": "Grays with the Jordanian flag on the fin and a black band above it. On the real jets that band carries an Arabic inscription, and the number uses Eastern Arabic numerals."
+  }
+ },
+ {
+  "id": "ita",
+  "iso3": "ITA",
+  "unit": {
+   "es": "5.º Stormo, 23.er Gruppo, Cervia",
+   "en": "5° Stormo, 23° Gruppo, Cervia"
+  },
+  "special": {
+   "es": "Diana",
+   "en": "Diana"
+  },
+  "text": {
+   "es": "Italia arrendó 34 F-16 mientras esperaba el Eurofighter. Diana cazadora es el emblema del 5.º Stormo, que la llevó a la deriva para despedir el avión.",
+   "en": "Italy leased 34 F-16s while it waited for the Eurofighter. Diana the huntress is the emblem of 5° Stormo, which put her on the fin to say goodbye to the jet."
+  }
+ },
+ {
+  "id": "are",
+  "iso3": "ARE",
+  "unit": {
+   "es": "1.er escuadrón",
+   "en": "1 Squadron"
+  },
+  "text": {
+   "es": "Los Block 60 solo existen en los Emiratos. Combinan gris y arena en manchas grandes que siguen por la parte inferior.",
+   "en": "The Block 60 exists only in the Emirates. It combines gray and sand in large patches that continue on the underside."
+  }
+ },
+ {
+  "id": "omn",
+  "iso3": "OMN",
+  "own": true,
+  "unit": {
+   "es": "Real Fuerza Aérea de Omán",
+   "en": "Royal Air Force of Oman"
+  },
+  "text": {
+   "es": "El morro y la zona de la cabina son casi negros y el resto del avión es gris claro, un reparto poco habitual en el F-16.",
+   "en": "The nose and cockpit area are nearly black and the rest of the jet is light gray, an unusual split for an F-16."
+  }
+ },
+ {
+  "id": "pol",
+  "iso3": "POL",
+  "unit": {
+   "es": "6.º escuadrón, Poznań-Krzesiny",
+   "en": "6 Squadron, Poznań-Krzesiny"
+  },
+  "text": {
+   "es": "Polonia llama Jastrząb, azor, a sus Block 52+. Las manchas gris oscuro rompen el contorno y la insignia es el damero blanco y rojo.",
+   "en": "Poland calls its Block 52+ jets Jastrząb, goshawk. Dark gray patches break up the outline, and the insignia is the white and red checkerboard."
+  },
+  "finish": [
+   0.5,
+   0.2,
+   0.08
+  ]
+ },
+ {
+  "id": "pol_tiger",
+  "iso3": "POL",
+  "unit": {
+   "es": "6.º escuadrón, Poznań-Krzesiny",
+   "en": "6 Squadron, Poznań-Krzesiny"
+  },
+  "special": {
+   "es": "Tiger Meet 2014",
+   "en": "Tiger Meet 2014"
+  },
+  "text": {
+   "es": "Pintado para el encuentro de escuadrones tigre de 2014, con la cara de un tigre blanco en la deriva y rayas en los depósitos conformados.",
+   "en": "Painted for the 2014 gathering of tiger squadrons, with a white tiger face on the fin and stripes on the conformal tanks."
+  },
+  "finish": [
+   0.48,
+   0.1,
+   0.2
+  ]
+ },
+ {
+  "id": "chl",
+  "iso3": "CHL",
+  "unit": {
+   "es": "Grupo de Aviación N.º 3, Iquique",
+   "en": "Aviation Group No. 3, Iquique"
+  },
+  "text": {
+   "es": "Chile encargó diez Block 50 nuevos. Llevan un azul grisáceo propio sobre gris claro y la estrella blanca de la bandera en la deriva.",
+   "en": "Chile ordered ten new Block 50s. They wear a grayish blue of their own over light gray, with the white star of the flag on the fin."
+  }
+ },
+ {
+  "id": "mar",
+  "iso3": "MAR",
+  "unit": {
+   "es": "Base de Ben Guerir",
+   "en": "Ben Guerir air base"
+  },
+  "text": {
+   "es": "Arena y verde oliva sobre gris: uno de los pocos camuflajes de desierto en un Block 52 moderno. La insignia roja lleva la estrella verde marroquí.",
+   "en": "Sand and olive green over gray: one of the few desert camouflages on a modern Block 52. The red insignia carries the green Moroccan star."
+  }
+ },
+ {
+  "id": "irq",
+  "iso3": "IRQ",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea Iraquí",
+   "en": "Iraqi Air Force"
+  },
+  "text": {
+   "es": "Manchas de gris azulado sobre gris verdoso claro, con la bandera a todo color en la deriva.",
+   "en": "Blue-gray patches over a light greenish gray, with the flag in full color on the fin."
+  }
+ },
+ {
+  "id": "rou",
+  "iso3": "ROU",
+  "unit": {
+   "es": "Escuadrón 53, Borcea",
+   "en": "53 Squadron, Borcea"
+  },
+  "text": {
+   "es": "Rumania voló sus primeros F-16, comprados a Portugal, con dos grises en grandes manchas y escarapelas azul, amarillo y rojo.",
+   "en": "Romania flew its first F-16s, bought from Portugal, in two grays laid out in large patches, with blue, yellow and red roundels."
+  }
+ },
+ {
+  "id": "svk",
+  "iso3": "SVK",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea Eslovaca",
+   "en": "Slovak Air Force"
+  },
+  "text": {
+   "es": "El Block 70 eslovaco va en gris oscuro uniforme, con la doble cruz del escudo nacional en tono sobre tono.",
+   "en": "The Slovak Block 70 is a uniform dark gray, with the double cross of the national arms in a tone-on-tone finish."
+  },
+  "finish": [
+   0.46,
+   0.3,
+   0.1
+  ]
+ },
+ {
+  "id": "ukr",
+  "iso3": "UKR",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea de Ucrania",
+   "en": "Ukrainian Air Force"
+  },
+  "text": {
+   "es": "Los aviones donados conservan el gris de sus antiguos dueños. En la deriva llevan el tridente amarillo sobre escudo azul.",
+   "en": "The donated jets keep the gray of their former owners. The fin carries the yellow trident on a blue shield."
+  }
+ },
+ {
+  "id": "bgr",
+  "iso3": "BGR",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea Búlgara",
+   "en": "Bulgarian Air Force"
+  },
+  "text": {
+   "es": "Dos grises y una deriva más clara, donde destaca la escarapela blanca, verde y roja.",
+   "en": "Two grays and a lighter fin, where the white, green and red roundel stands out."
+  }
+ },
+ {
+  "id": "arg",
+  "iso3": "ARG",
+  "own": true,
+  "unit": {
+   "es": "Fuerza Aérea Argentina",
+   "en": "Argentine Air Force"
+  },
+  "text": {
+   "es": "Argentina compró 24 aviones daneses. Conservan su gris uniforme, y para la presentación oficial recibieron franjas celestes y blancas en la deriva.",
+   "en": "Argentina bought 24 Danish jets. They keep their uniform gray, and for the official presentation they gained sky blue and white bands on the fin."
+  }
+ }
+]
