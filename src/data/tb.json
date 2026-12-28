@@ -106,7 +106,404 @@
    "url": "https://www.netflix.com/tudum/articles/thunderbirds-air-force-elite-release-date-news"
   }
  },
- "photos": {},
+ "photos": {
+  "tb-galeao": {
+   "w": 1600,
+   "h": 1212,
+   "title": {
+    "es": "Demostración sobre la base aérea de Galeão, Río de Janeiro, 1954",
+    "en": "Display over Galeão Air Base, Rio de Janeiro, 1954"
+   },
+   "credit": "Agência Nacional / Arquivo Nacional (Brasil), autor desconocido",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Demonstra%C3%A7%C3%A3o_dos_avi%C3%B5es_a_jato_dos_Estados_Unidos_na_Base_A%C3%A9rea_do_Gale%C3%A3o,_Rio_de_Janeiro,_RJ_03.tif"
+  },
+  "tb-f84g": {
+   "w": 1600,
+   "h": 857,
+   "title": {
+    "es": "F-84G Thunderjet del equipo, 1954",
+    "en": "The team's F-84G Thunderjet, 1954"
+   },
+   "credit": "U.S. Air Force",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Republic_F-84G-26-RE_Thunderjet_51-16719.jpg"
+  },
+  "tb-f84f": {
+   "w": 1600,
+   "h": 1233,
+   "title": {
+    "es": "Cuatro F-84F Thunderstreak en formación, 1955 o 1956",
+    "en": "Four F-84F Thunderstreaks in formation, 1955 or 1956"
+   },
+   "credit": "USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:F-84F_Thunderbirds.jpg"
+  },
+  "tb-f100c": {
+   "w": 1600,
+   "h": 694,
+   "title": {
+    "es": "Cinco F-100C del equipo alineados en tierra",
+    "en": "Five of the team's F-100Cs lined up on the ground"
+   },
+   "credit": "Bill Larkins",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ThunderbirdsF100Cgroup_(13970518762).jpg"
+  },
+  "tb-f100d": {
+   "w": 1600,
+   "h": 1067,
+   "title": {
+    "es": "F-100D con los colores del equipo, expuesto en Palmdale, California",
+    "en": "F-100D in team colors, on display in Palmdale, California"
+   },
+   "credit": "Alan Wilson",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:North_American_F-100D_Super_Sabre_(54-2299)_(27601794431).jpg"
+  },
+  "tb-f4e": {
+   "w": 1484,
+   "h": 1600,
+   "title": {
+    "es": "Un piloto del equipo junto a su F-4E Phantom II, 1973",
+    "en": "A team pilot beside his F-4E Phantom II, 1973"
+   },
+   "credit": "USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:USAF_Thunderbirds_pilot_with_F-4E_in_1973.jpg"
+  },
+  "tb-t38": {
+   "w": 1600,
+   "h": 1075,
+   "title": {
+    "es": "Cuatro T-38 en Wilmington, Carolina del Norte, 1980",
+    "en": "Four T-38s at Wilmington, North Carolina, 1980"
+   },
+   "credit": "Bill Stephenson, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:T-38s_USAF_Thunderbirds_Wilmington_NC_1980.JPEG"
+  },
+  "tb-t38-crew": {
+   "w": 1600,
+   "h": 1088,
+   "title": {
+    "es": "Los jefes de avión corren hacia los T-38, 1980",
+    "en": "Crew chiefs run to the T-38s, 1980"
+   },
+   "credit": "TSgt. John L. Marine, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunderbirds_T-38As_1980.jpeg"
+  },
+  "tb-f16a": {
+   "w": 1600,
+   "h": 1082,
+   "title": {
+    "es": "Cuatro F-16 en formación de punta de flecha, abril de 1983",
+    "en": "Four F-16s in arrowhead formation, April 1983"
+   },
+   "credit": "SSgt. Bob Simons, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:An_air-to-air_left_underside_view_of_four_F-16_Fighting_Falcon_aircraft_in_an_arrowhead_formation,_as_the_Air_Force_Thunderbirds_Flight_Demonstration_Team_uses_them_for_the_first_ti_-_DPLA_-_575342a2755e5c55e2a4777fdf0967ad.jpeg"
+  },
+  "tb-b32": {
+   "w": 1600,
+   "h": 1074,
+   "title": {
+    "es": "El número 5 se aparta tras repostar sobre Alemania, junio de 1996",
+    "en": "Number 5 breaks away after refueling over Germany, June 1996"
+   },
+   "credit": "Tech. Sgt. Brad Fallin, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:DF-SC-97-02400.jpg"
+  },
+  "tb-b52": {
+   "w": 1600,
+   "h": 1065,
+   "title": {
+    "es": "Dos F-16 frente a Fort Lauderdale, Florida, mayo de 2016",
+    "en": "Two F-16s off Fort Lauderdale, Florida, May 2016"
+   },
+   "credit": "Tech. Sgt. Christopher Boitz, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunderbirds_soar_at_Ft._Lauderdale_160505-F-HA566-353.jpg"
+  },
+  "tb-malachowski": {
+   "w": 1280,
+   "h": 1600,
+   "title": {
+    "es": "Nicole Malachowski, primera mujer piloto de demostración del equipo",
+    "en": "Nicole Malachowski, the team's first woman demonstration pilot"
+   },
+   "credit": "U.S. Air Force",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Maj_Nicole_Malachowski,_USAF_Thunderbirds.jpg"
+  },
+  "tb-newton": {
+   "w": 1000,
+   "h": 1244,
+   "title": {
+    "es": "Lloyd «Fig» Newton en la cabina, 1976",
+    "en": "Lloyd \"Fig\" Newton in the cockpit, 1976"
+   },
+   "credit": "U.S. Air Force",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Lloyd_W._Newton_Thunderbirds_photo.jpg"
+  },
+  "tb-eject": {
+   "w": 1180,
+   "h": 1368,
+   "title": {
+    "es": "Eyección en Mountain Home, Idaho, 14 de septiembre de 2003. El piloto sobrevivió",
+    "en": "Ejection at Mountain Home, Idaho, September 14, 2003. The pilot survived"
+   },
+   "credit": "Staff Sgt. Bennie J. Davis III, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:2003_Thunderbirds_Mountain_Home_airshow_crash_ejection.jpg"
+  },
+  "tb-marcha": {
+   "w": 1600,
+   "h": 1064,
+   "title": {
+    "es": "El equipo de tierra en la ceremonia de Mountain Home, 2014",
+    "en": "Ground crew in the ceremony at Mountain Home, 2014"
+   },
+   "credit": "Tech. Sgt. Manuel J. Martinez, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:140920-F-RR679-365_(15154117810).jpg"
+  },
+  "tb-academia": {
+   "w": 1600,
+   "h": 1065,
+   "title": {
+    "es": "Graduación de la Academia de la Fuerza Aérea, mayo de 2022",
+    "en": "Air Force Academy graduation, May 2022"
+   },
+   "credit": "Joshua Armstrong, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:The_U.S._Air_Force_Academy_Class_of_2022_graduates_toss_their_hats_into_the_sky_as_the_U.S._Air_Force_Air_Demonstration_Squadron%E2%80%9CThunderbirds%E2%80%9D_roar_overhead_during_the_graduation_ceremony_in_Colorado_Springs,_Colo.,_May_25,_2022.jpg"
+  },
+  "tb-arrowhead": {
+   "w": 1600,
+   "h": 1064,
+   "title": {
+    "es": "Rizo en punta de flecha, Daytona Beach, 2014",
+    "en": "Arrowhead loop, Daytona Beach, 2014"
+   },
+   "credit": "Tech. Sgt. Manuel J. Martinez, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:141012-F-RR679-145_(14934903854).jpg"
+  },
+  "tb-bomba": {
+   "w": 1600,
+   "h": 1065,
+   "title": {
+    "es": "Bomba alta en la base Creech, Nevada, 2014",
+    "en": "High bomb burst at Creech AFB, Nevada, 2014"
+   },
+   "credit": "Airman 1st Class Christian Clausen, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:ISAD_2014_140311-F-YX485-037.jpg"
+  },
+  "tb-rocosas": {
+   "w": 1600,
+   "h": 1096,
+   "title": {
+    "es": "Sobre las Montañas Rocosas tras repostar, mayo de 2015",
+    "en": "Over the Rocky Mountains after refueling, May 2015"
+   },
+   "credit": "Capt. Zach Anderson, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Above_the_snowy_mountain_(17615605574).jpg"
+  },
+  "tb-cisterna": {
+   "w": 1600,
+   "h": 973,
+   "title": {
+    "es": "Tres F-16 vistos desde un avión cisterna KC-135, febrero de 2017",
+    "en": "Three F-16s seen from a KC-135 tanker, February 2017"
+   },
+   "credit": "Airman 1st Class Erin McClellan, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Three_F-16_Fighting_Falcons_fly_in_formation_after_receiving_fuel_from_a_KC-135_Stratotanker_(31919536274).jpg"
+  },
+  "tb-calzos": {
+   "w": 1600,
+   "h": 1064,
+   "title": {
+    "es": "Un jefe de avión asistente corre a poner los calzos, Nellis, 2012",
+    "en": "An assistant crew chief runs in with the wheel chocks, Nellis, 2012"
+   },
+   "credit": "Staff Sgt. Larry E. Reid Jr., USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:120327-F-KA253-036_(7026683483).jpg"
+  },
+  "tb-carrera": {
+   "w": 1600,
+   "h": 1067,
+   "title": {
+    "es": "Los jefes de avión corren a su puesto antes del despegue, 2016",
+    "en": "Crew chiefs run to their positions before takeoff, 2016"
+   },
+   "credit": "Staff Sgt. Amber Grimm, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunderbirds_visit_Peterson_(2685431).jpeg"
+  },
+  "tb-lavado": {
+   "w": 1042,
+   "h": 1599,
+   "title": {
+    "es": "Lavado de los F-16 en la base McChord, Washington, 2005",
+    "en": "Washing the F-16s at McChord AFB, Washington, 2005"
+   },
+   "credit": "Kevin J. Tosh Jr., USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_050730-F-0158T-002.jpg"
+  },
+  "tb-cola": {
+   "w": 1600,
+   "h": 1065,
+   "title": {
+    "es": "Un jefe de avión limpia la cola de su F-16, Turquía, 2011",
+    "en": "A crew chief wipes down the tail of his F-16, Turkey, 2011"
+   },
+   "credit": "Staff Sgt. Larry Reid Jr., USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Maintenance_before_practice_show_at_Cigli_Air_Base_110603-F-KA253-054.jpg"
+  },
+  "tb-cabina": {
+   "w": 1600,
+   "h": 1096,
+   "title": {
+    "es": "Revisión de la cabina del número 1 antes de una práctica, Turquía, 2011",
+    "en": "Checking the cockpit of number 1 before a practice, Turkey, 2011"
+   },
+   "credit": "Staff Sgt. Larry Reid Jr., USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Maintenance_before_practice_show_at_Cigli_Air_Base_110603-F-KA253-024.jpg"
+  },
+  "tb-trail": {
+   "w": 1600,
+   "h": 1065,
+   "title": {
+    "es": "De la columna al rombo sobre Nellis, 2012",
+    "en": "From trail to diamond over Nellis, 2012"
+   },
+   "credit": "Senior Airman Daniel Hughes, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunderbirds_at_2012_Aviation_Nation.jpg"
+  },
+  "tb-echelon": {
+   "w": 1600,
+   "h": 1143,
+   "title": {
+    "es": "Pasada en escalón, Carolina del Norte, 2015",
+    "en": "Echelon pass, North Carolina, 2015"
+   },
+   "credit": "Senior Airman Rachel Maxwell, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Seymour_Johnson_AFB_Airshow_150516-F-AN818-274.jpg"
+  },
+  "tb-five": {
+   "w": 1600,
+   "h": 1065,
+   "title": {
+    "es": "Formación cinco de naipes, Arizona, 2016",
+    "en": "Five card formation, Arizona, 2016"
+   },
+   "credit": "Senior Airman Chris Massey, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Thunder_and_Lightning_over_Arizona_Open_House_2016_160312-F-ZT877-1005.jpg"
+  },
+  "tb-calypso": {
+   "w": 1600,
+   "h": 1143,
+   "title": {
+    "es": "Pasada Calypso de los dos solistas, estado de Washington, 2016",
+    "en": "Calypso Pass by the two solos, Washington State, 2016"
+   },
+   "credit": "Tech. Sgt. Christopher Boitz, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:The_Thunderbirds_Perform_at_Joint_Base_Lewis-McChord_160827-F-HA566-297.jpg"
+  },
+  "tb-ceremonia": {
+   "w": 1600,
+   "h": 1067,
+   "title": {
+    "es": "Antes del despegue frente al público, San José, Misuri, 2021",
+    "en": "Before takeoff in front of the crowd, St. Joseph, Missouri, 2021"
+   },
+   "credit": "Tech. Sgt. Patrick Evenson, U.S. Air National Guard",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:210502-Z-YI114-1014_(51192227383).jpg"
+  },
+  "tb-linea": {
+   "w": 1600,
+   "h": 1143,
+   "title": {
+    "es": "Rizo en línea con cinco aviones, Cheyenne, 2015",
+    "en": "Line break loop with five jets, Cheyenne, 2015"
+   },
+   "credit": "Senior Airman Jason Couillard, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Cheyenne_Frontier_Days_Airshow_150722-F-TT327-373.jpg"
+  },
+  "tb-pasada": {
+   "w": 1600,
+   "h": 1120,
+   "title": {
+    "es": "El número 6 despega en el estado de Washington, 2012",
+    "en": "Number 6 takes off in Washington State, 2012"
+   },
+   "credit": "Staff Sgt. Larry E. Reid Jr., USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:MPOTY_2012_Thunderbird_6_Joint_Base_Lewis-McChord_Air_Expo.jpg"
+  },
+  "tb-montanas": {
+   "w": 1600,
+   "h": 920,
+   "title": {
+    "es": "Un solista frente a las montañas de Nellis, marzo de 2015",
+    "en": "A solo in front of the mountains at Nellis, March 2015"
+   },
+   "credit": "Senior Airman Thomas Spangler, USAF",
+   "lic": "Public domain",
+   "licurl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Flying_high_(16776865936).jpg"
+  }
+ },
  "numbers": [
   {
    "value": "45 cm",
@@ -154,8 +551,8 @@
   {
    "value": "72 h",
    "label": {
-    "es": "Tiempo para devolver uno de sus F-16 al combate",
-    "en": "Time needed to return one of their F-16s to combat"
+    "es": "Tiempo para devolver uno de sus F-16 al combate, según la Fuerza Aérea en 2007",
+    "en": "Time to return one of their F-16s to combat, according to the Air Force in 2007"
    },
    "src": [
     "first52"
@@ -184,7 +581,7 @@
     "es": "El equipo se activa en la base Luke, Arizona, como 3600.º Equipo de Demostración Aérea. Las fuentes dan dos fechas: 25 de mayo y 1 de junio. En sus seis primeras exhibiciones se llamó Stardusters; después tomó el nombre del pájaro del trueno de las tradiciones nativas de Norteamérica.",
     "en": "The team is activated at Luke AFB, Arizona, as the 3600th Air Demonstration Team. Sources give two dates: May 25 and June 1. For its first six shows it was called the Stardusters; it then took the name of the thunderbird of Native American tradition."
    },
-   "photo": null,
+   "photo": "tb-f84g",
    "src": [
     "wiki",
     "jets",
@@ -201,7 +598,7 @@
     "es": "El equipo viaja por Sudamérica y Centroamérica. Ese año también incorpora un solista permanente a la rutina.",
     "en": "The team tours South and Central America. That year it also adds a permanent solo to the routine."
    },
-   "photo": null,
+   "photo": "tb-galeao",
    "src": [
     "wiki",
     "afm50"
@@ -217,7 +614,7 @@
     "es": "Con el F-100C, los Thunderbirds son el primer equipo acrobático del mundo con un avión supersónico. En junio se mudan a la base Nellis, Nevada, que sigue siendo su casa.",
     "en": "With the F-100C, the Thunderbirds become the world's first aerobatic team to fly a supersonic aircraft. In June they move to Nellis AFB, Nevada, still their home today."
    },
-   "photo": null,
+   "photo": "tb-f100c",
    "src": [
     "jets",
     "wiki",
@@ -267,7 +664,7 @@
     "es": "El Phantom se presenta en Colorado Springs con el presidente Nixon entre el público. Es el primer avión del equipo pintado con base blanca en lugar de metal desnudo.",
     "en": "The Phantom is introduced in Colorado Springs with President Nixon in attendance. It is the team's first aircraft with a white base coat instead of bare metal."
    },
-   "photo": null,
+   "photo": "tb-f4e",
    "src": [
     "jets"
    ]
@@ -282,7 +679,7 @@
     "es": "El equipo cambia el F-4 por el T-38 Talon, un entrenador supersónico mucho más económico. Cinco T-38 gastaban el mismo combustible que un F-4.",
     "en": "The team swaps the F-4 for the T-38 Talon, a far more economical supersonic trainer. Five T-38s used the same fuel as one F-4."
    },
-   "photo": null,
+   "photo": "tb-t38-crew",
    "src": [
     "wiki",
     "jets",
@@ -299,7 +696,7 @@
     "es": "Lloyd «Fig» Newton entra en otoño, después de tres solicitudes rechazadas. Fue narrador, cola del rombo y ala derecha, y más tarde llegó a general de cuatro estrellas.",
     "en": "Lloyd \"Fig\" Newton joins in the fall, after three rejected applications. He served as narrator, slot and right wing, and later became a four-star general."
    },
-   "photo": null,
+   "photo": "tb-newton",
    "src": [
     "newton"
    ]
@@ -312,7 +709,7 @@
    },
    "text": {
     "es": "Cuatro T-38 chocan contra el desierto de Nevada mientras practican un rizo en línea. Mueren Norman Lowry, Willie Mays, Joseph Peterson y Mark Melancon. El informe oficial no pudo fijar la causa con certeza: la más probable fue un fallo en el estabilizador del avión líder.",
-    "en": "Four T-38s strike the Nevada desert while practising a line abreast loop. Norman Lowry, Willie Mays, Joseph Peterson and Mark Melancon are killed. The official report could not fix the cause with certainty: the most probable was a stabilizer malfunction in the lead aircraft."
+    "en": "Four T-38s strike the Nevada desert while practicing a line abreast loop. Norman Lowry, Willie Mays, Joseph Peterson and Mark Melancon are killed. The official report could not fix the cause with certainty: the most probable was a stabilizer malfunction in the lead aircraft."
    },
    "photo": null,
    "src": [
@@ -330,7 +727,7 @@
     "es": "Tras una temporada sin exhibiciones, el equipo se reconstruye con el F-16A. Empezó con vuelos de dos aviones y fue sumando uno a uno hasta llegar a seis.",
     "en": "After a season without shows, the team is rebuilt on the F-16A. Training began with two aircraft and added one at a time until all six were flying."
    },
-   "photo": null,
+   "photo": "tb-f16a",
    "src": [
     "wiki",
     "jets",
@@ -361,9 +758,9 @@
    },
    "text": {
     "es": "El F-16 número 6 se estrella en Idaho por un error al calcular la altitud de una maniobra tras el despegue. El piloto se eyecta menos de un segundo antes del impacto y sobrevive. Después se cambió el procedimiento.",
-    "en": "F-16 number 6 crashes in Idaho after an altitude miscalculation in a manoeuvre following takeoff. The pilot ejects less than a second before impact and survives. The procedure was changed afterwards."
+    "en": "F-16 number 6 crashes in Idaho after an altitude miscalculation in a maneuver following takeoff. The pilot ejects less than a second before impact and survives. The procedure was changed afterwards."
    },
-   "photo": null,
+   "photo": "tb-eject",
    "src": [
     "wiki"
    ]
@@ -378,7 +775,7 @@
     "es": "Nicole Malachowski, seleccionada en junio de 2005, vuela el avión número 3, ala derecha. Antes había volado el F-15E, también en Irak.",
     "en": "Nicole Malachowski, selected in June 2005, flies jet number 3, right wing. She had previously flown the F-15E, including a tour in Iraq."
    },
-   "photo": null,
+   "photo": "tb-malachowski",
    "src": [
     "woman",
     "wiki"
@@ -394,7 +791,7 @@
     "es": "El equipo estrena diez F-16 Block 52, que sustituyen a los Block 32. Traen aviónica más moderna y un motor Pratt & Whitney más potente. Llegaron un año antes de lo previsto.",
     "en": "The team begins the season with ten Block 52 F-16s, replacing its Block 32s. They bring newer avionics and a more powerful Pratt & Whitney engine. They arrived a year ahead of schedule."
    },
-   "photo": null,
+   "photo": "tb-rocosas",
    "src": [
     "block52",
     "wiki"
@@ -441,7 +838,7 @@
     "es": "El primer avión del equipo, un caza de ala recta que había combatido en Corea. Como era monoplaza, el narrador volaba en un T-33 biplaza.",
     "en": "The team's first aircraft, a straight-wing fighter that had seen combat in Korea. Because it was a single-seater, the narrator flew a two-seat T-33."
    },
-   "photo": null,
+   "photo": "tb-f84g",
    "src": [
     "jets",
     "wiki"
@@ -455,7 +852,7 @@
     "es": "La versión de ala en flecha. Se le añadieron depósitos de humo y paracaídas de frenado rojos, blancos y azules.",
     "en": "The swept-wing version. It was fitted with smoke tanks and red, white and blue drag parachutes."
    },
-   "photo": null,
+   "photo": "tb-f84f",
    "src": [
     "wiki",
     "jets"
@@ -469,7 +866,7 @@
     "es": "El primer avión supersónico de un equipo acrobático. Al principio incluían pasadas supersónicas, hasta que la FAA las prohibió.",
     "en": "The first supersonic aircraft flown by an aerobatic team. Early shows included supersonic passes, until the FAA banned them."
    },
-   "photo": null,
+   "photo": "tb-f100c",
    "src": [
     "jets",
     "wiki"
@@ -497,7 +894,7 @@
     "es": "El regreso al Super Sabre tras el accidente del F-105. Entre las versiones C y D, el F-100 acompañó al equipo unos 13 años.",
     "en": "The return to the Super Sabre after the F-105 accident. Between the C and D models, the F-100 stayed with the team for about 13 years."
    },
-   "photo": null,
+   "photo": "tb-f100d",
    "src": [
     "jets",
     "afm50",
@@ -512,7 +909,7 @@
     "es": "Hizo 518 exhibiciones. Fue la única época en que los Thunderbirds y los Blue Angels volaron el mismo tipo de avión.",
     "en": "It flew 518 demonstrations. This was the only period when the Thunderbirds and the Blue Angels flew the same type of aircraft."
    },
-   "photo": null,
+   "photo": "tb-f4e",
    "src": [
     "jets",
     "afm50"
@@ -526,7 +923,7 @@
     "es": "Un entrenador supersónico, más ligero y barato de operar. No podía repostar en vuelo, así que no hubo giras a otros continentes.",
     "en": "A supersonic trainer, lighter and cheaper to run. It could not refuel in flight, which ruled out overseas shows."
    },
-   "photo": null,
+   "photo": "tb-t38",
    "src": [
     "jets",
     "wiki"
@@ -540,7 +937,7 @@
     "es": "Devolvió al equipo a un caza de primera línea. Eran aviones Block 15, con algún F-16B biplaza para instrucción e invitados.",
     "en": "It put the team back in a front-line fighter. These were Block 15 jets, with two-seat F-16Bs for training and guests."
    },
-   "photo": null,
+   "photo": "tb-f16a",
    "src": [
     "wiki",
     "afm50"
@@ -554,7 +951,7 @@
     "es": "Aviones fabricados en 1986 y 1987. Al retirarse estaban entre los F-16 en activo más antiguos de la Fuerza Aérea.",
     "en": "Aircraft built in 1986 and 1987. When they were retired they were among the oldest operational F-16s in the Air Force."
    },
-   "photo": null,
+   "photo": "tb-b32",
    "src": [
     "wiki"
    ]
@@ -567,7 +964,7 @@
     "es": "El avión actual, con motor F100-PW-229. Con el empuje extra, el rombo puede enlazar el despegue con un rizo.",
     "en": "The current aircraft, with the F100-PW-229 engine. The extra thrust lets the diamond go straight from takeoff into a loop."
    },
-   "photo": null,
+   "photo": "tb-b52",
    "src": [
     "wiki",
     "aiaa",
@@ -1059,7 +1456,7 @@
    },
    "text": {
     "es": "Cuatro aviones en fila, uno detrás de otro. De ahí pasan al rombo en plena maniobra.",
-    "en": "Four jets in single file, one behind the other. From here they change into the diamond in mid-manoeuvre."
+    "en": "Four jets in single file, one behind the other. From here they change into the diamond in mid-maneuver."
    },
    "src": [
     "faa",
@@ -1073,8 +1470,8 @@
     "en": "Line abreast"
    },
    "text": {
-    "es": "Cuatro aviones ala con ala, a la misma altura. Es difícil porque cada piloto tiene que mirar de lado para seguir al líder.",
-    "en": "Four jets side by side, level with each other. It is hard because each pilot has to look sideways to follow the leader."
+    "es": "Cuatro o cinco aviones ala con ala, a la misma altura. Es difícil porque cada piloto tiene que mirar de lado para seguir al líder.",
+    "en": "Four or five jets side by side, level with each other. It is hard because each pilot has to look sideways to follow the leader."
    },
    "src": [
     "faa",
@@ -1144,7 +1541,7 @@
    },
    "text": {
     "es": "La temporada 2013 se canceló por recortes de presupuesto. El equipo volvió en 2014.",
-    "en": "The 2013 season was cancelled because of budget cuts. The team returned in 2014."
+    "en": "The 2013 season was canceled because of budget cuts. The team returned in 2014."
    },
    "src": [
     "wiki"
@@ -1191,5 +1588,26 @@
    ]
   }
  ],
- "gallery": []
+ "gallery": [
+  "tb-ceremonia",
+  "tb-marcha",
+  "tb-carrera",
+  "tb-cabina",
+  "tb-cola",
+  "tb-calzos",
+  "tb-lavado",
+  "tb-b52",
+  "tb-rocosas",
+  "tb-cisterna",
+  "tb-trail",
+  "tb-echelon",
+  "tb-five",
+  "tb-arrowhead",
+  "tb-linea",
+  "tb-bomba",
+  "tb-calypso",
+  "tb-pasada",
+  "tb-montanas",
+  "tb-academia"
+ ]
 }

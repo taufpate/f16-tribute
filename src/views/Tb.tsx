@@ -23,10 +23,10 @@ function Frame({ lang, route, children }: P & { route: Route; children: ReactNod
   return <Page lang={lang} route={route} at="tb" next={n && { href: path(n.r, lang), img: HERO, name: n.name }}><div className="tbs"><nav className="tbs-nav" aria-label="Thunderbirds"><a href={path('tb', lang)} aria-current={route === 'tb' ? 'page' : undefined}>Thunderbirds</a>{L.map((x) => <a key={x.r} href={path(x.r, lang)} aria-current={x.r === route ? 'page' : undefined}>{x.name}</a>)}</nav>{children}</div></Page>;
 }
 const Cite = ({ lang, keys }: P & { keys: string[] }) => { const D = tb(lang); const u = [...new Set(keys)].filter((k) => D.sources[k]); return u.length ? <p className="cite">{tr(lang)('Fuentes', 'Sources')}: {u.map((k, i) => <span key={k}>{i > 0 && ', '}<a href={D.sources[k].url} rel="noopener">{D.sources[k].title}</a></span>)}.</p> : null; };
-const Pic = ({ p, sizes = '100vw' }: { p: Photo; sizes?: string }) => <figure><img src={`/fotos/${p.id}-1600.webp`} srcSet={`/fotos/${p.id}-800.webp 800w, /fotos/${p.id}-1600.webp 1600w`} sizes={sizes} width={p.w} height={p.h} alt={p.title} loading="lazy" /><figcaption>{p.title}. <a href={p.page} rel="noopener">{p.credit}</a>, {p.licurl ? <a href={p.licurl} rel="noopener">{p.lic}</a> : p.lic}</figcaption></figure>;
+const Pic = ({ p, sizes = '100vw' }: { p: Photo; sizes?: string }) => <figure className={p.h > p.w ? 'tall' : undefined}><img src={`/fotos/${p.id}-1600.webp`} srcSet={`/fotos/${p.id}-800.webp 800w, /fotos/${p.id}-1600.webp 1600w`} sizes={sizes} width={p.w} height={p.h} alt={p.title} loading="lazy" /><figcaption>{p.title}. <a href={p.page} rel="noopener">{p.credit}</a>, {p.licurl ? <a href={p.licurl} rel="noopener">{p.lic}</a> : p.lic}</figcaption></figure>;
 
 export function TbHome({ lang }: P) {
-  const t = tr(lang), D = tb(lang), M = maneuvers(lang), show = path('air', lang), team = D.gallery[0];
+  const t = tr(lang), D = tb(lang), M = maneuvers(lang), show = path('air', lang), team = D.photo('tb-b52');
   return <Frame lang={lang} route="tb">
     {/* los enlaces antiguos a una figura (/thunderbirds/#high-burst) abren el espectáculo */}
     <script dangerouslySetInnerHTML={{ __html: `(function(){var h=location.hash.slice(1);if(${JSON.stringify(M.map((m) => m.id))}.indexOf(h)>=0)location.replace(${JSON.stringify(show)}+location.search+'#'+h)})()` }} />
@@ -46,7 +46,7 @@ export function TbHist({ lang }: P) {
     <div className="wrap"><Cite lang={lang} keys={D.history.flatMap((n) => n.src)} /></div></Frame>;
 }
 export function TbTeam({ lang }: P) {
-  const t = tr(lang), D = tb(lang), fly = D.positions.filter((p) => p.n <= 6), ground = D.positions.filter((p) => p.n > 6), pic = D.gallery[1];
+  const t = tr(lang), D = tb(lang), fly = D.positions.filter((p) => p.n <= 6), ground = D.positions.filter((p) => p.n > 6), pic = D.photo('tb-ceremonia');
   return <Frame lang={lang} route="tbTeam"><div className="wrap tbs-top"><h1>{t('El equipo', 'The team')}</h1><p>{t('El número pintado en el avión dice qué lugar ocupa en la formación y qué trabajo hace.', 'The number painted on each jet says where it flies in the formation and what its job is.')}</p></div>
     <ol className="tbs-pos wrap">{fly.map((p) => <li key={p.n}><b aria-hidden>{p.n}</b><div><h2>{p.name}</h2><p>{p.text}</p></div></li>)}</ol>
     <section className="tbs-blue"><div className="wrap"><h2>{t('Cómo se colocan', 'How they line up')}</h2><Formation list={D.formations} /><p className="cite">{t('Esquema visto desde arriba. Las distancias están ampliadas para que se distinga cada avión.', 'Diagram seen from above. Distances are enlarged so each jet can be told apart.')}</p></div></section>
@@ -59,7 +59,7 @@ export function TbJet({ lang }: P) {
   return <Frame lang={lang} route="tbJet"><div className="wrap tbs-top"><h1>{t('Casi un ', 'Almost a regular ')}<span className="nb">F-16</span>{t(' cualquiera', '')}</h1><p className="row"><a className="btn ink" href={`${path('livery', lang)}?librea=thunderbirds`}>{t('Ver su pintura en 3D', 'See its paint in 3D')}</a></p></div>
     <img className="tbs-side" src="/posters/liv-thunderbirds.webp" alt={t('F-16C con la pintura de los Thunderbirds', 'F-16C in Thunderbirds paint')} />
     <section className="wrap tbs-triv first"><div>{D.aircraft.map((x) => <article key={x.title}><h3>{x.title}</h3><p>{x.text}</p></article>)}</div></section>
-    <section className="tbs-jets"><div className="wrap"><h2>{t('Todos los aviones del equipo', 'Every jet the team has flown')}</h2><ol>{D.jets.map((j) => <li key={j.name}>{j.photo ? <Pic p={j.photo} sizes="(max-width:900px) 100vw, 45vw" /> : <figure />}<div><p className="yr">{j.from}{j.to ? (j.to === j.from ? '' : `–${j.to}`) : t(' a hoy', ' to today')}</p><h3>{j.name}</h3><p>{j.text}</p></div></li>)}</ol><Cite lang={lang} keys={[...D.aircraft, ...D.jets].flatMap((n) => n.src)} /></div></section></Frame>;
+    <section className="tbs-jets"><div className="wrap"><h2>{t('Todos los aviones del equipo', 'Every jet the team has flown')}</h2><ol>{D.jets.map((j) => <li key={j.name} className={j.photo ? '' : 'solo'}>{j.photo ? <Pic p={j.photo} sizes="(max-width:900px) 100vw, 45vw" /> : null}<div><p className="yr">{j.from}{j.to ? (j.to === j.from ? '' : `–${j.to}`) : t(' a hoy', ' to today')}</p><h3>{j.name}</h3><p>{j.text}</p></div></li>)}</ol><Cite lang={lang} keys={[...D.aircraft, ...D.jets].flatMap((n) => n.src)} /></div></section></Frame>;
 }
 export function TbMoves({ lang }: P) {
   const t = tr(lang), show = path('air', lang), L = maneuvers(lang).filter((m) => m.img);

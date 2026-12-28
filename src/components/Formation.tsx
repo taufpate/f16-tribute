@@ -10,6 +10,7 @@ const POS: Record<string, [number, number][]> = {
   echelon: [[17, 6], [6, 18], [-5, 30], [-16, 42]],
   trail: [[0, -4], [0, 14], [0, 32], [0, 50]],
   line: [[0, 20], [-15, 20], [15, 20], [-30, 20], [30, 20]],
+  five: [[0, 20], [-14, 6], [14, 6], [-14, 34], [14, 34]],
 };
 export function Formation({ list }: { list: { id: string; name: string; text: string }[] }) {
   const t = useT(); const L = list.filter((f) => POS[f.id]); const [at, setAt] = useState(L[0]?.id); const cur = L.find((f) => f.id === at); if (!cur) return null; const q = POS[cur.id]; const xs = q.map((p) => p[0]), ys = q.map((p) => p[1]); const x0 = Math.min(...xs) - 6, x1 = Math.max(...xs) + 6, y0 = Math.min(...ys) - 9, y1 = Math.max(...ys) + 9; const k = Math.min(84 / (x1 - x0), 52 / (y1 - y0));
