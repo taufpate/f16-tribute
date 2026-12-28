@@ -20,11 +20,6 @@
    "publisher": "U.S. Air Force",
    "url": "https://www.airforce.com/content/dam/airforce/en/pdf/2026_Thunderbirds_Support_Manual.pdf"
   },
-  "overview": {
-   "title": "Thunderbirds: Overview",
-   "publisher": "U.S. Air Force",
-   "url": "https://www.airforce.com/thunderbirds/overview"
-  },
   "afm50": {
    "title": "Thunderbirds at 50 (June 2003)",
    "publisher": "Air Force Magazine",
@@ -79,6 +74,16 @@
    "title": "Thunderbirds practice at Edwards AFB",
    "publisher": "DVIDS",
    "url": "https://www.dvidshub.net/image/8245613/thunderbirds-practice-edwards-afb"
+  },
+  "case82": {
+   "title": "Case Study: T-38 Thunderbirds",
+   "publisher": "Code 7700",
+   "url": "https://www.code7700.com/case_study_t-38_thunderbirds.htm"
+  },
+  "newton": {
+   "title": "Thunderbird's First Black Pilot Becomes Four-Star General",
+   "publisher": "DVIDS",
+   "url": "https://www.dvidshub.net/news/528185/thunderbirds-first-black-pilot-becomes-four-star-general"
   },
   "woman": {
    "title": "First Woman Thunderbird Pilot Proud to Serve",
@@ -285,19 +290,34 @@
    ]
   },
   {
+   "date": "1974",
+   "title": {
+    "es": "Primer piloto negro del equipo",
+    "en": "The team's first Black pilot"
+   },
+   "text": {
+    "es": "Lloyd «Fig» Newton entra en otoño, después de tres solicitudes rechazadas. Fue narrador, cola del rombo y ala derecha, y más tarde llegó a general de cuatro estrellas.",
+    "en": "Lloyd \"Fig\" Newton joins in the fall, after three rejected applications. He served as narrator, slot and right wing, and later became a four-star general."
+   },
+   "photo": null,
+   "src": [
+    "newton"
+   ]
+  },
+  {
    "date": "1982-01-18",
    "title": {
     "es": "Accidente de Indian Springs",
     "en": "The Indian Springs accident"
    },
    "text": {
-    "es": "Cuatro T-38 chocan contra el desierto de Nevada mientras practican un rizo en línea. Mueren Norman Lowry, Willie Mays, Joseph Peterson y Mark Melancon. La Fuerza Aérea atribuyó la causa a un fallo en el estabilizador del avión líder.",
-    "en": "Four T-38s strike the Nevada desert while practising a line abreast loop. Norman Lowry, Willie Mays, Joseph Peterson and Mark Melancon are killed. The Air Force attributed the cause to a stabilizer malfunction in the lead aircraft."
+    "es": "Cuatro T-38 chocan contra el desierto de Nevada mientras practican un rizo en línea. Mueren Norman Lowry, Willie Mays, Joseph Peterson y Mark Melancon. El informe oficial no pudo fijar la causa con certeza: la más probable fue un fallo en el estabilizador del avión líder.",
+    "en": "Four T-38s strike the Nevada desert while practising a line abreast loop. Norman Lowry, Willie Mays, Joseph Peterson and Mark Melancon are killed. The official report could not fix the cause with certainty: the most probable was a stabilizer malfunction in the lead aircraft."
    },
    "photo": null,
    "src": [
     "wiki82",
-    "wiki"
+    "case82"
    ]
   },
   {
@@ -1014,6 +1034,66 @@
    "src": [
     "wiki",
     "faa"
+   ]
+  },
+  {
+   "id": "echelon",
+   "name": {
+    "es": "Escalón",
+    "en": "Echelon"
+   },
+   "text": {
+    "es": "Los números 1 a 4, escalonados hacia un lado, cada uno algo más atrás que el anterior. Pasan así frente al público en un viraje suave.",
+    "en": "Numbers 1 to 4 stepped back to one side, each a little behind the last. They fly past the crowd this way in a gentle turn."
+   },
+   "src": [
+    "faa",
+    "wiki"
+   ]
+  },
+  {
+   "id": "trail",
+   "name": {
+    "es": "Columna",
+    "en": "Trail"
+   },
+   "text": {
+    "es": "Cuatro aviones en fila, uno detrás de otro. De ahí pasan al rombo en plena maniobra.",
+    "en": "Four jets in single file, one behind the other. From here they change into the diamond in mid-manoeuvre."
+   },
+   "src": [
+    "faa",
+    "wiki"
+   ]
+  },
+  {
+   "id": "line",
+   "name": {
+    "es": "Línea",
+    "en": "Line abreast"
+   },
+   "text": {
+    "es": "Cuatro aviones ala con ala, a la misma altura. Es difícil porque cada piloto tiene que mirar de lado para seguir al líder.",
+    "en": "Four jets side by side, level with each other. It is hard because each pilot has to look sideways to follow the leader."
+   },
+   "src": [
+    "faa",
+    "case82"
+   ]
+  },
+  {
+   "id": "five",
+   "name": {
+    "es": "Cinco de naipes",
+    "en": "Five card"
+   },
+   "text": {
+    "es": "Cinco aviones colocados como los puntos del cinco en una baraja: cuatro en las esquinas y uno en el centro. La vuelan en rizo o en pasada recta.",
+    "en": "Five jets placed like the pips on a five in a deck of cards: four at the corners and one in the middle. It is flown as a loop or a straight pass."
+   },
+   "src": [
+    "faa",
+    "wiki"
    ]
   }
  ],
