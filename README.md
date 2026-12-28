@@ -2,6 +2,8 @@
 
 Sitio en español (`/`) e inglés (`/en/`) con el avión en 3D, 56 libreas de 31 países, fichas por variante, galería, 18 videos, simulador de vuelo sobre 14 lugares reales, armamento, 45 acrobacias de los Thunderbirds en 3D y un fondo de escritorio para Mac.
 
+Idea y dirección: [taufpate](https://github.com/taufpate). Diseño, programación, investigación y textos: [Claude](https://claude.com/claude-code), de Anthropic.
+
 ## Uso
 
 ```bash
