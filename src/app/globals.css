@@ -195,3 +195,9 @@ button,select,input{font:inherit;color:inherit}button{background:none;border:0;c
 .tbs-jets li.solo{grid-template-columns:1fr}.tbs-jets li.solo p{max-width:60ch}
 .tbs figure.tall img{width:auto;max-width:100%;max-height:78vh;object-fit:contain}.tbs-line li.ph{align-items:start}
 .made{margin:0 0 56px;max-width:70ch}.made h3{font-size:clamp(28px,2.6vw,40px);margin-bottom:14px}.made p{font-size:18px;line-height:1.55;margin-top:8px}
+/* salida del simulador: siempre visible, en cualquier momento del vuelo */
+.sim-exit{position:absolute;z-index:6;left:var(--pad);top:20px;min-height:44px;display:flex;align-items:center;gap:8px;padding:0 17px 0 13px;background:rgb(11 14 18/.72);color:var(--white);border-radius:2px;font-weight:600;font-size:15px;text-decoration:none}.sim-exit span{font-size:22px;line-height:1;margin-top:-3px}.sim-exit:hover{background:rgb(11 14 18/.95)}
+.sim-panel{padding-top:clamp(84px,11vh,110px)}.sim-lang{top:20px;padding:12px 14px;background:rgb(11 14 18/.55);border-radius:2px}.sim-panel .row a.btn{display:inline-flex;align-items:center}
+@media (max-width:900px){.sim-exit{left:12px;top:12px}.sim-lang{right:12px;top:12px}}
+@media (max-width:900px) and (orientation:portrait){.sim-arm{flex-direction:row;bottom:166px;right:12px}}
+@media (orientation:landscape) and (max-height:500px){.sim-panel{padding-top:66px}}

@@ -2,12 +2,13 @@ import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import { IBM_Plex_Mono, Saira } from 'next/font/google';
 import '@/app/globals.css';
+import { ELEGIR } from '@/idioma';
 import { alternates, tr, type Lang, type Route } from '@/i18n';
 import { liveries } from '@/data';
 const saira = Saira({ subsets: ['latin'], axes: ['wdth'], variable: '--font-display', display: 'swap' });
 const plex = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-mono', display: 'swap' });
 export const viewport: Viewport = { themeColor: '#0b0e12', colorScheme: 'dark', viewportFit: 'cover' };
-export function Shell({ lang, children }: { lang: Lang; children: ReactNode }) { return <html lang={lang} className={`${saira.variable} ${plex.variable}`}><body>{children}</body></html>; }
+export function Shell({ lang, children }: { lang: Lang; children: ReactNode }) { return <html lang={lang} className={`${saira.variable} ${plex.variable}`}><body><script dangerouslySetInnerHTML={{ __html: ELEGIR }} />{children}</body></html>; }
 export function meta(route: Route, lang: Lang): Metadata {
   const t = tr(lang); const n = liveries(lang); const countries = new Set(n.map((l) => l.iso3)).size;
   const [title, description] = { home: [t('F-16 Fighting Falcon, un tributo interactivo', 'F-16 Fighting Falcon, an interactive tribute'), t(`Explora el F-16 en 3D: gira el avión, mueve sus superficies, vístelo con ${n.length} libreas de ${countries} países, siéntate en la cabina y recorre su historia con cifras documentadas.`, `Explore the F-16 in 3D: turn the jet, move its surfaces, dress it in ${n.length} liveries from ${countries} countries, sit in the cockpit and follow its history with documented figures.`)],
